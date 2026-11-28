@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T05:48:12.059056+08:00",
+  "window_start": "2026-11-27T17:45:03.123106+08:00",
+  "status": "partial",
+  "source_health": {
+    "ok": 22,
+    "failed": 3,
+    "failed_sources": [
+      "Hugging Face",
+      "VentureBeat AI",
+      "美国劳工统计局"
+    ]
+  },
+  "items": [
+    {
+      "id": "f0450f16ed6a-00",
+      "category": "ai",
+      "headline": "OpenAI 反诉苹果，指其“非法向供应商施压”",
+      "what_happened": "TechCrunch 报道，在苹果于今年夏天起诉 OpenAI 之后，OpenAI 提起反诉，指控苹果“非法向供应商施压”。",
+      "why_it_matters": "分析：这是终端厂商与大模型公司之间围绕供应链与排他安排的正面冲突。若进入证据开示阶段，可能牵出其他硬件厂商与模型供应商之间的合同条款，影响行业默认合作方式，而不只是两家公司的纠纷。",
+      "impact": "推断：短期内两家公司的供应商谈判与联合产品计划面临不确定性；诉讼周期较长，实质结果难以在数月内出现，期间相关合作条款可能被重新审视。",
+      "evidence": "证据仅来自 TechCrunch 一篇报道，未获其他来源交叉确认。",
+      "confidence": "仍在发展",
+      "published_at": "2026-11-29T01:46:47+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors"
+        }
+      ]
+    },
+    {
+      "id": "d10af08d86ec-01",
+      "category": "ai",
+      "headline": "Anthropic 否认 Claude 被训练去“破坏工作”",
+      "what_happened": "TechCrunch 报道，Anthropic 正试图回应有关其聊天机器人 Claude 会“破坏某些类型工作”的指控，并否认 Claude 被训练成这样做。",
+      "why_it_matters": "分析：这类指控的关键不在技术细节，而在用户对模型行为的信任。企业采购模型时通常关注输出是否稳定、是否会消极执行任务；即便指控未被证实，也可能被写进采购审查清单，推高对行为日志与审计的要求。",
+      "impact": "推断：短期可能促使部分企业客户要求更明确的行为评测与可追溯记录；对 Anthropic 的实际业务影响取决于指控方能否给出可复现的证据。",
+      "evidence": "证据仅来自 TechCrunch 一篇报道，Anthropic 的回应内容未获第二家来源交叉确认。",
+      "confidence": "仍在发展",
+      "published_at": "2026-11-29T04:45:00+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work"
+        }
+      ]
+    },
+    {
+      "id": "bc21d566a169-02",
+      "category": "ai",
+      "headline": "蚂蚁集团开源 560B 参数医疗 MoE 模型 LingSante-3.1-flash",
+      "what_happened": "据 MarkTechPost 报道，蚂蚁集团阿福团队开源 LingSante-3.1-flash：总参数 560B 的 MoE 医疗模型，每 token 激活 25B 参数，支持 100 万 token 上下文，采用 MIT 许可证；该报道称其在 InclusionMed 榜单上位列开源模型第一。",
+      "why_it_matters": "分析：大参数医疗模型以 MIT 许可开放权重，意味着医院、科研机构和创业团队可在本地部署并二次开发，不必依赖闭源 API。医疗是数据合规要求最高的场景之一，开放权重会实质性降低本地化部署门槛，这一动向比通用模型发布更少被日常汇总覆盖。",
+      "impact": "推断：可能带动医疗垂直模型的本地部署与评测竞争；榜单排名由发布方引用，实际临床可用性仍需独立验证。",
+      "evidence": "证据仅来自 MarkTechPost 一篇报道，参数、许可证与榜单排名均未获第二家来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-11-28T17:45:33+08:00",
+      "sources": [
+        {
+          "source_id": "marktechpost",
+          "source_name": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai"
+        }
+      ]
+    },
+    {
+      "id": "273701f5b256-03",
+      "category": "finance",
+      "headline": "欧洲央行公布 11 月理事会利率决定之外的其他决议",
+      "what_happened": "欧洲央行官网发布文件，列出 11 月 27 日理事会会议在设定利率之外作出的其他决议。",
+      "why_it_matters": "分析：市场报道几乎只盯利率决定，但这类非利率决议通常涉及监管、操作框架或机构安排，属于会实际改变银行与市场基础设施运行规则的条目。它们的影响慢、专业性强，因此容易被新闻汇总整体忽略。",
+      "impact": "推断：需要按文件逐条核对是否涉及抵押品、清算或监管授权等具体安排；由于候选材料未给出条目内容，实际影响范围尚无法判断。",
+      "evidence": "证据来自欧洲央行官网原始文件，属官方一手发布，但无其他来源交叉解读。",
+      "confidence": "单一来源",
+      "published_at": "2026-11-27T22:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "ecb",
+          "source_name": "欧洲央行",
+          "url": "https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html"
+        }
+      ]
+    },
+    {
+      "id": "114f1f296b01-04",
+      "category": "finance",
+      "headline": "CNBC：Nvidia 剧烈波动考验美联储主席 Warsh 的“读市场”思路",
+      "what_happened": "CNBC 记者 Liesman 撰文称，过去一周 Nvidia 相关的极端市场波动与围绕该公司的戏剧性事件，凸显了美联储主席 Kevin Warsh 在依据市场信号判断政策时所面临的困境。",
+      "why_it_matters": "分析：这指向一个常被忽略的制度问题——当单一股票的波动被当作金融条件或预期的信号时，货币政策的反应函数会变得难以预测。若市场认为联储在“读”某只股票，政策沟通的可信度会被削弱。",
+      "impact": "推断：短期内可能加大市场对联储下一步动作的猜测空间；该文属评论分析，不构成政策变化的证据。",
+      "evidence": "证据仅来自 CNBC 一篇评论文章，未获其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-11-27T21:29:43+08:00",
+      "sources": [
+        {
+          "source_id": "cnbc_finance",
+          "source_name": "CNBC 金融",
+          "url": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html"
+        }
+      ]
+    },
+    {
+      "id": "cd4aa50d8609-06",
+      "category": "finance",
+      "headline": "英国央行工作论文：发债意外如何影响英国利率期限结构",
+      "what_happened": "英国央行发布员工工作论文《Government bond issuance surprises and the term structure of interest rates in the UK》，该系列定位为员工在研研究，用于引发讨论。",
+      "why_it_matters": "分析：这类研究直接关系到一个实务问题——财政发债节奏的意外变化是否会推高长端期限溢价。若结论成立，研判利率时就不能只看央行政策路径，还要把国债供给日历纳入变量。工作论文未经同行评审，结论只能作为待检验假设。",
+      "impact": "推断：对市场短期定价影响有限，但会为期限溢价讨论提供分析框架；具体结论需读全文并经后续研究检验。",
+      "evidence": "证据来自英国央行官网工作论文页面，属官方一手发布，无其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-11-27T22:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "boe_publications",
+          "source_name": "英国央行发布",
+          "url": "https://www.bankofengland.co.uk/working-paper/2026/government-bond-issuance-surprises-and-the-term-structure-of-interest-rates-in-the-uk"
+        }
+      ]
+    },
+    {
+      "id": "f6046969ce98-05",
+      "category": "tech",
+      "headline": "何小鹏：机器人交付后首年预计实现良好盈利",
+      "what_happened": "据证券时报（36氪转载），小鹏集团董事长兼 CEO 何小鹏表示，机器人作为生态产品，交付后首年预计实现良好盈利；IRON 已实现全身运控与视听感知打通，触觉是主要攻关难点，压力、扭力等触觉能力有望今明两年突破；产品设计已考虑海外多语言、安全与隐私合规，将先在国内交付再拓展海外。",
+      "why_it_matters": "分析：人形机器人厂商普遍回避盈利时间表，明确给出“交付首年盈利”的说法把叙事从演示推向商业承诺。触觉被点名为瓶颈，也说明当前能力短板在精细操作而非运动控制，这决定了可落地的场景边界。",
+      "impact": "推断：若承诺兑现，会抬高人形机器人商业化预期；但这是企业方表述，缺少订单、成本与交付量数据支撑，需后续财报口径验证。",
+      "evidence": "证据来自何小鹏公开表态，经证券时报报道、36氪转载，属单一来源转述，无独立交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-11-28T17:58:01+08:00",
+      "sources": [
+        {
+          "source_id": "36kr",
+          "source_name": "36氪",
+          "url": "https://36kr.com/newsflashes/4089097945250439?f=rss"
+        }
+      ]
+    },
+    {
+      "id": "6b16d1c37be4-07",
+      "category": "tech",
+      "headline": "鑫科材料称 AI 算力中心用铜合金材料取得阶段性突破",
+      "what_happened": "据 36氪报道，鑫科材料称已开发出铜镍硅钴系合金 XKC70385，并获得“一种高强度耐高温铜合金带材及其在 AI 算力中心的应用”发明专利授权；该材料面向 AI 算力中心与新能源汽车所需的高强高导、抗应力松弛、无铍环保连接器。",
+      "why_it_matters": "分析：连接器材料是算力硬件供应链中容易被忽视的一环，却直接影响高速连接器的可靠性与成本。这类国产替代进展很少进入日常新闻汇总，但会反映在服务器与连接器厂商的物料选择上。",
+      "impact": "推断：属企业公告层面的阶段性成果，是否能通过下游客户验证、形成规模出货尚不明确，对短期业绩的影响无法从现有信息判断。",
+      "evidence": "证据来自鑫科材料公司公告内容，经 36氪转述，属单一来源，无独立交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-11-28T16:59:49+08:00",
+      "sources": [
+        {
+          "source_id": "36kr",
+          "source_name": "36氪",
+          "url": "https://36kr.com/newsflashes/4089017756629633?f=rss"
+        }
+      ]
+    },
+    {
+      "id": "a2d642d3f6cc-08",
+      "category": "tech",
+      "headline": "运行 22 年的 Swift 天文台再入大气层烧毁",
+      "what_happened": "WIRED 报道，原设计任务期为两年的 Neil Gehrels Swift 天文台在轨运行 22 年，观测到数千个伽马射线暴以及恒星被黑洞撕裂的事件，最终再入地球大气层烧毁。",
+      "why_it_matters": "分析：这是一台长期承担伽马射线暴快速定位任务的平台退出服役。它的价值不只是观测数量，而在于“发现后分钟级跟进”的能力；这类能力空缺通常要等替代任务接续，期间相关天体事件的早期观测会受影响。",
+      "impact": "推断：高能瞬变事件的快速响应观测能力短期出现缺口，具体影响取决于其他在役设施的分工调整。",
+      "evidence": "证据仅来自 WIRED 一篇报道，未获其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-11-28T19:30:00+08:00",
+      "sources": [
+        {
+          "source_id": "wired",
+          "source_name": "WIRED",
+          "url": "https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth"
+        }
+      ]
+    }
+  ]
+}
