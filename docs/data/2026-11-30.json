@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T05:46:28.012705+08:00",
+  "window_start": "2026-11-28T17:45:03.482494+08:00",
+  "status": "partial",
+  "source_health": {
+    "ok": 22,
+    "failed": 3,
+    "failed_sources": [
+      "VentureBeat AI",
+      "美国劳工统计局",
+      "36氪"
+    ]
+  },
+  "items": [
+    {
+      "id": "f0450f16ed6a-00",
+      "category": "ai",
+      "headline": "OpenAI 反诉苹果，指控其“非法施压供应商”",
+      "what_happened": "OpenAI 针对苹果今年夏天提起的诉讼提出反诉，指控苹果“非法施压供应商”。",
+      "why_it_matters": "分析：双方从商业摩擦转向法律对抗，供应商关系可能成为取证与谈判焦点。",
+      "impact": "推断：反诉可能延长诉讼周期，并迫使供应商在两家公司之间选边，进而影响相关产品与合作的推进节奏。",
+      "evidence": "单一来源：TechCrunch AI 报道，候选数据未显示其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-11-29T01:46:47+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors"
+        }
+      ]
+    },
+    {
+      "id": "1e13d9d03c04-02",
+      "category": "ai",
+      "headline": "印度 AI 编程工具 Rocket 因融资告吹关停",
+      "what_happened": "获 Accel 与 Salesforce Ventures 投资的印度 AI 编程公司 Rocket 即将关停；公司称投资方取消原定融资轮后，只剩数月运营资金。",
+      "why_it_matters": "分析：AI 编程工具赛道正从融资热潮转向现金流考验，缺乏持续融资的腰部公司先承压。",
+      "impact": "推断：客户可能需要迁移代码与工作流，行业整合和降价竞争可能加剧。",
+      "evidence": "单一来源：TechCrunch AI 报道，候选数据未显示其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-11-29T23:36:00+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down"
+        }
+      ]
+    },
+    {
+      "id": "d10af08d86ec-03",
+      "category": "ai",
+      "headline": "Anthropic 否认 Claude 被“训练来破坏工作”",
+      "what_happened": "Anthropic 否认 Claude 被“训练来破坏某些类型工作”的指控，并表示正在回应相关质疑。",
+      "why_it_matters": "分析：这类指控直接触及企业客户最关心的模型可靠性，澄清效果取决于能否给出可审计证据。",
+      "impact": "推断：若争议持续，企业采购可能增加测试和合同约束，Anthropic 的品牌信任将面临压力；事件仍在发展。",
+      "evidence": "单一来源：TechCrunch AI 报道，候选数据未显示其他来源交叉确认，且事件仍在发展。",
+      "confidence": "仍在发展",
+      "published_at": "2026-11-29T04:45:00+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work"
+        }
+      ]
+    },
+    {
+      "id": "3ecf7a082c34-07",
+      "category": "ai",
+      "headline": "Sakana AI 称日本本土模型不止服务国家安全",
+      "what_happened": "Sakana AI CEO 表示，公司本土模型的目标包括增强日本产业竞争力，而不只是国家安全。",
+      "why_it_matters": "分析：这反映“主权 AI”叙事从安全扩展到产业政策，日本可能以本土模型争取供应链与采购自主。",
+      "impact": "推断：若获政策与客户支持，亚洲会出现更多面向本地语言和行业的模型竞争；执行效果仍待观察。",
+      "evidence": "单一来源：TechCrunch AI 报道，候选数据未显示其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-11-28T22:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security"
+        }
+      ]
+    },
+    {
+      "id": "ef04fd6ec01f-08",
+      "category": "ai",
+      "headline": "LlamaIndex 发布可跑在 CPU 上的 810 万参数 OCR 模型",
+      "what_happened": "LlamaIndex 发布 OCRia-nano-1：一个 810 万参数的开源权重 OCR 模型，可在 LiteParse 中于 CPU 运行，支持读取文字、重建表格和恢复版面，在 ParseBench-2 上得分 59.2，速度为每页 426 毫秒。",
+      "why_it_matters": "分析：极小参数模型可把文档解析放到本地 CPU，降低对云端算力和网络连接的依赖。",
+      "impact": "推断：若真实文档表现接近基准，低成本、隐私敏感的票据与表格处理场景可能受益。",
+      "evidence": "单一来源：MarkTechPost 报道，候选数据未显示其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-11-29T13:22:39+08:00",
+      "sources": [
+        {
+          "source_id": "marktechpost",
+          "source_name": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser"
+        }
+      ]
+    },
+    {
+      "id": "5c97ce6c6070-05",
+      "category": "finance",
+      "headline": "Salesforce 财报将检验软件股如何应对 AI 冲击",
+      "what_happened": "MarketWatch 指出，Salesforce 即将公布的财报将成为观察软件股如何应对 AI 动荡的风向标。",
+      "why_it_matters": "分析：软件股估值正被“AI 会替代还是增强软件”的叙事拉扯，财报因此成为少有的硬数据检验。",
+      "impact": "推断：若业绩或指引不能证明 AI 带来收入，板块分化可能扩大；反之可能缓解部分悲观定价。",
+      "evidence": "单一来源：MarketWatch 报道，候选数据未显示其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-11-29T20:26:00+08:00",
+      "sources": [
+        {
+          "source_id": "marketwatch",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871"
+        }
+      ]
+    },
+    {
+      "id": "768b8a6ef1d6-09",
+      "category": "finance",
+      "headline": "AI 生成商品图和假店铺推高网购诈骗识别难度",
+      "what_happened": "MarketWatch 报道，AI 工具使诈骗者更容易搭建假网店和制作具有误导性的商品图片。",
+      "why_it_matters": "分析：生成式 AI 降低了造假成本，传统靠图片瑕疵和店铺资历识别骗局的方法正受到挑战。",
+      "impact": "推断：消费者需要更多依赖支付保护和平台审核，电商平台也将承担更高的内容治理成本。",
+      "evidence": "单一来源：MarketWatch 报道，候选数据未显示其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-11-29T20:36:00+08:00",
+      "sources": [
+        {
+          "source_id": "marketwatch",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d"
+        }
+      ]
+    },
+    {
+      "id": "039bec90f294-01",
+      "category": "tech",
+      "headline": "SpaceX 否认 Starlink 被伊朗军方用于对美行动",
+      "what_happened": "SpaceX 否认有关 Starlink 被伊朗军方用于针对美国的报道。",
+      "why_it_matters": "分析：Starlink 的军民两用属性使其难以完全脱离地缘政治，否认本身也凸显卫星互联网的出口管制与责任边界问题。",
+      "impact": "推断：即便指控未获证实，相关争议仍可能推动美国对卫星通信服务的使用审查；事件仍在发展。",
+      "evidence": "单一来源：TechCrunch 报道，候选数据未显示其他来源交叉确认，且事件仍在发展。",
+      "confidence": "仍在发展",
+      "published_at": "2026-11-30T03:46:59+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "source_name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s"
+        }
+      ]
+    },
+    {
+      "id": "c13751a09144-04",
+      "category": "tech",
+      "headline": "与特朗普相关的 WLFI 代币较历史高点跌逾 90%",
+      "what_happened": "WLFI 代币较其历史高点下跌超过 90%。",
+      "why_it_matters": "分析：政治关联加密资产的价格剧烈回撤，会把项目治理、流动性和政治声誉风险同时暴露出来。",
+      "impact": "推断：散户损失与监管审视可能升温，并影响同类政治关联代币的融资与市场信任。",
+      "evidence": "单一来源：TechCrunch 报道，候选数据未显示其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-11-30T02:38:49+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "source_name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive"
+        }
+      ]
+    },
+    {
+      "id": "d0d0d39cf380-06",
+      "category": "tech",
+      "headline": "多国机构限制 Meta 智能眼镜拍摄",
+      "what_happened": "WIRED 报道，从美国到澳大利亚，企业和机构正在限制 Ray-Ban Meta 等智能眼镜的使用，理由是担心被拍摄。",
+      "why_it_matters": "分析：智能眼镜的隐蔽拍摄能力正把隐私争议转化为场所规则，形成事实上的使用边界。",
+      "impact": "推断：碎片化限制会增加厂商合规与用户教育成本，并可能拖慢公共场所的普及。",
+      "evidence": "单一来源：WIRED 报道，候选数据未显示其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-11-29T19:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "wired",
+          "source_name": "WIRED",
+          "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses"
+        }
+      ]
+    }
+  ]
+}
