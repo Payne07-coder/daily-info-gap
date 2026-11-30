@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T05:46:36.293880+08:00",
+  "window_start": "2026-11-29T17:45:03.408421+08:00",
+  "status": "partial",
+  "source_health": {
+    "ok": 22,
+    "failed": 3,
+    "failed_sources": [
+      "VentureBeat AI",
+      "美国劳工统计局",
+      "36氪"
+    ]
+  },
+  "items": [
+    {
+      "id": "c5247f0d5635-00",
+      "category": "ai",
+      "headline": "Anthropic 将下一代模型预训练推迟六周，同时呼吁立法给前沿 AI 限速",
+      "what_happened": "据 TechCrunch 报道，Anthropic 把下一代模型的预训练推迟了六周，CEO Dario Amodei 同期公开呼吁通过法律为前沿 AI 的发展设定节奏。Ars Technica 也报道了这次训练推迟，并将其与安全及“自我改进”方面的担忧联系起来，还提到一项 14 天等待期安排。",
+      "why_it_matters": "分析：头部实验室主动放慢训练、同时推动监管，会动摇“能力竞赛只能加速”的默认假设。但报道也提到该公司的游说活动和一份泄露的法案草案，因此“真心减速”和“用规则设置门槛”两种解读都站得住。",
+      "impact": "推断：如果其他实验室跟进类似的等待期，前沿模型的发布节奏和算力采购计划可能被拉长；依赖新模型能力的下游产品，交付时间表会变得不确定。",
+      "evidence": "TechCrunch 与 Ars Technica 分别报道了训练推迟，事件本身可以交叉确认；“六周”和“14 天等待期”这两个数字各自只出现在一家报道中。",
+      "confidence": "已确认",
+      "published_at": "2026-11-30T23:59:45+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier"
+        }
+      ]
+    },
+    {
+      "id": "c7152588c15f-01",
+      "category": "ai",
+      "headline": "OpenAI 提出“人应掌控未来”的 AI 安全标准起点，但未给执行机制",
+      "what_happened": "OpenAI 官网发布文章，提出一套共享 AI 安全标准的起点框架，目标是让 AI 能力提升时人仍保持控制。TechCrunch 同日报道，Sam Altman 与 Greg Brockman 呼吁对超级智能设限，但没有说明政府应扮演什么角色，也没有说明如何执行。",
+      "why_it_matters": "分析：把安全标准写成原则而非可执行规则，短期约束力有限，更像是抢先定调、为后续立法谈判设基线。原则性文件的真正作用，往往体现在谁参与起草、谁被排除在外。",
+      "impact": "推断：如果监管讨论以此类框架为底稿，合规成本可能更多落在中小开发者身上，而非提出框架的实验室；关注 AI 治理的企业，应跟踪后续是否出现具体条文和执法安排。",
+      "evidence": "证据来自 OpenAI 官方页面；TechCrunch 同日报道了同一表态，但属评论性解读，不构成对细节的交叉确认。",
+      "confidence": "已确认",
+      "published_at": "2026-11-30T08:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "openai_news",
+          "source_name": "OpenAI",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        }
+      ]
+    },
+    {
+      "id": "9058ff996891-02",
+      "category": "ai",
+      "headline": "Google 给搜索历史加“不用于 AI 训练”开关",
+      "what_happened": "Google 官方博客称，为 Search Services History 推出新的模型训练控制，用户可以退出 AI 训练，同时保留 Search、Maps 和 Shopping 的历史记录。TechCrunch 把这一变化描述为 Google 在争议后对 AI 训练政策的回退，并提到消费者团体的批评和一家律所的调查。",
+      "why_it_matters": "分析：把“保留历史”和“用于训练”拆成两个开关，意味着数据授权正在从捆绑式转向分项同意。这既是对监管和诉讼压力的回应，也可能变成其他平台的默认做法。",
+      "impact": "推断：实际效果取决于默认值。如果默认仍为参与训练，主动关闭的用户比例可能很低，隐私争议不会因此消失。",
+      "evidence": "Google 官方博客是原始来源，TechCrunch 的报道提供了争议背景，两者指向同一项政策变化。",
+      "confidence": "已确认",
+      "published_at": "2026-11-30T23:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "google_ai",
+          "source_name": "Google AI",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
+        }
+      ]
+    },
+    {
+      "id": "cf4b1e15cfde-06",
+      "category": "ai",
+      "headline": "英伟达增聘人手并引入追踪要求，收紧芯片流向管控",
+      "what_happened": "据 TechCrunch 报道，英伟达通过新增招聘和追踪要求加强对芯片流向的管控，公司称期待与国会和政府合作打击走私与转运。",
+      "why_it_matters": "分析：出口管制正在从“政府去查”转向“厂商自证”，企业需要为每批货的最终去向留下记录。这会增加合规成本，也可能成为其他芯片厂商照搬的模板。",
+      "impact": "推断：如果追踪要求扩展到代理商与云服务环节，灰色转运的空间会被压缩；但报道未说明具体执行细则和覆盖范围。",
+      "evidence": "仅 TechCrunch 报道，引用了英伟达的公开表态，没有第二来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-01T00:15:45+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements"
+        }
+      ]
+    },
+    {
+      "id": "7e7128cc93d8-08",
+      "category": "ai",
+      "headline": "苹果与新闻出版方签约，为 Siri 的 AI 补内容来源",
+      "what_happened": "据 TechCrunch 报道，苹果正与大型媒体品牌和地方媒体达成合作，让 Siri 的 AI 功能更有用；报道把这与其他 AI 公司因使用新闻内容被起诉的背景并列。",
+      "why_it_matters": "分析：付费授权而非“先抓取再应诉”，是一条不同的内容获取路径。若苹果把授权做成标准做法，新闻机构在谈判中的位置可能改善；若只是个别协议，则影响有限。",
+      "impact": "推断：对出版方，短期收入增量可能不大，但能提供谈判先例；对苹果，Siri 回答质量取决于授权范围，具体合作条款未公开。",
+      "evidence": "仅 TechCrunch 一家报道，无其他来源交叉确认，合作规模与条款均未披露。",
+      "confidence": "单一来源",
+      "published_at": "2026-11-30T23:05:53+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful"
+        }
+      ]
+    },
+    {
+      "id": "ae84f4cfd604-05",
+      "category": "finance",
+      "headline": "债市交易员开始押注 12 月之后还会继续加息",
+      "what_happened": "据 MarketWatch 报道，债券交易员正在押注美联储在 12 月之后继续加息，报道给出的理由是即将公布的 11 月就业报告和股票市场更稳定的背景。",
+      "why_it_matters": "分析：这与“加息周期已结束、下一步是降息”的主流叙事相反。如果仓位真按这个方向摆布，说明部分资金在为“利率更高更久”做准备，而这类分歧通常不会出现在头条里。",
+      "impact": "推断：利率预期上移会压低长久期债券价格，也会给依赖低利率估值的资产带来压力；但这是交易员的仓位与预期，不等同于美联储的政策决定。",
+      "evidence": "仅 MarketWatch 一篇报道，引用交易员仓位与预期，没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-01T04:03:00+08:00",
+      "sources": [
+        {
+          "source_id": "marketwatch",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e"
+        }
+      ]
+    },
+    {
+      "id": "803f992806ad-07",
+      "category": "finance",
+      "headline": "英国央行就 Bank Sepah International 发布声明",
+      "what_happened": "英国央行官网发布了关于 Bank Sepah International Plc 的声明，候选人摘要仅给出标题，未提供声明正文内容。",
+      "why_it_matters": "分析：央行针对单一家银行发声明，通常涉及牌照、制裁或处置安排。对做跨境结算和合规的机构，这类公告的优先级往往高于宏观数据，但必须读原文才能判断措施性质。",
+      "impact": "推断：涉事机构的相关业务和代理行关系可能直接受影响；本条不据此推断任何制裁结论，具体措施以声明原文为准。",
+      "evidence": "仅英国央行官方声明一处来源，未提供正文细节，也没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-11-30T17:30:00+08:00",
+      "sources": [
+        {
+          "source_id": "boe_news",
+          "source_name": "英国央行新闻",
+          "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc"
+        }
+      ]
+    },
+    {
+      "id": "d41771ab736e-10",
+      "category": "finance",
+      "headline": "美国消费信贷豁免门槛上调至 7.63 万美元",
+      "what_happened": "美联储与消费者金融保护局在联邦公报发布最终规则，把《诚实借贷法》下豁免消费信贷交易的金额门槛从 73,400 美元上调至 76,300 美元，2027 年 1 月 1 日生效，依据是 CPI-W 的年度涨幅。",
+      "why_it_matters": "分析：这类年度指数化调整很少上头条，但直接决定哪些贷款不必按 TILA 的披露要求处理，是合规流程里的硬性变化。",
+      "impact": "推断：落在新旧门槛之间的信贷业务会失去豁免，披露与留档流程需要在生效日前调整；这不涉及利率或产品定价本身。",
+      "evidence": "来自美国联邦公报的最终规则原文，属官方一手来源；同批发布的《消费者租赁》规则采用相同门槛，可以互相印证。",
+      "confidence": "已确认",
+      "published_at": "2026-11-30T13:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "federal_register_fed",
+          "source_name": "美国联邦公报·美联储",
+          "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z"
+        }
+      ]
+    },
+    {
+      "id": "4a8af8fa8ad7-11",
+      "category": "finance",
+      "headline": "高价抵押贷款评估豁免门槛升至 3.55 万美元",
+      "what_happened": "OCC、美联储与消费者金融保护局发布最终规则，把高价抵押贷款（HPML）评估要求的豁免门槛从 34,200 美元上调至 35,500 美元，2027 年 1 月 1 日生效。",
+      "why_it_matters": "分析：小额抵押贷款的评估流程可以简化，影响的是具体放贷操作而非市场总量；门槛按 CPI-W 调整，属例行但容易被忽略的合规细节。",
+      "impact": "推断：小额 HPML 业务的评估成本与周期可能下降；定价跨越门槛的产品需要重新核对适用规则。",
+      "evidence": "来自美国联邦公报的最终规则原文，属官方一手来源，未见到其他来源报道。",
+      "confidence": "已确认",
+      "published_at": "2026-11-30T13:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "federal_register_fed",
+          "source_name": "美国联邦公报·美联储",
+          "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold"
+        }
+      ]
+    },
+    {
+      "id": "e85fa60519a4-03",
+      "category": "tech",
+      "headline": "英国称针对福利部门的网络攻击具有“AI 赋能”特征",
+      "what_happened": "据 TechCrunch 报道，英国方面表示针对英国福利部门的网络攻击是“AI 赋能”的，首相 Andy Burnham 对议员称这是一起“严重事件”。报道未给出 AI 在攻击链中具体承担什么角色的技术细节，事件仍在发展。",
+      "why_it_matters": "分析：官方把攻击定性为“AI 赋能”，可能推动把 AI 风险纳入关键基础设施的安全审计口径。但“AI 赋能”本身是模糊表述，既可指自动化钓鱼，也可指漏洞挖掘，含义差别很大。",
+      "impact": "推断：公共部门供应商可能面临更严的攻击面评估和事件披露要求；同时这一说法也可能被用来争取预算或推动监管，需等后续技术披露再判断。",
+      "evidence": "仅 TechCrunch 一家报道，引用的是政府公开表态，没有第二来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-01T01:28:24+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "source_name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled"
+        }
+      ]
+    },
+    {
+      "id": "f90eb952980a-04",
+      "category": "tech",
+      "headline": "英伟达 CEO 将赴国会作证，议员要求先交出与特朗普相关的记录",
+      "what_happened": "据 Ars Technica 报道，英伟达 CEO 黄仁勋将面对国会议员的质询，部分议员怀疑他为公司利益在对华问题上作出让步；报道称有人要求他在作证前公开与特朗普相关的谈话记录。",
+      "why_it_matters": "分析：这场听证把出口管制、对华销售和企业政治关系绑在一起，结果会影响英伟达对华供货的政策空间，而不只是公关形象问题。",
+      "impact": "推断：若国会推动更严格的披露或供货限制，AI 芯片供应链和算力采购成本都可能受影响；目前仍处于听证前的政治施压阶段。",
+      "evidence": "仅 Ars Technica 报道，依据的是国会与公司方面的公开动作，没有第二家来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-01T02:28:09+08:00",
+      "sources": [
+        {
+          "source_id": "ars_technica",
+          "source_name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties"
+        }
+      ]
+    },
+    {
+      "id": "188245ef94d5-09",
+      "category": "tech",
+      "headline": "Google 扩大短信验证，用于解锁被自动封禁的账号",
+      "what_happened": "据 Ars Technica 报道，Google 宣布把短信验证扩展到用于解决自动化账号封禁；TechCrunch 同日报道了同一措施。",
+      "why_it_matters": "分析：自动化风控误封长期是账号体系里的黑箱问题，增加手机号申诉通道提高了可恢复性，但也把手机号变成访问账号的单点依赖。",
+      "impact": "推断：依赖 Google 账号的开发者与企业，误封的恢复时间可能缩短；同时短信拦截、号码回收复用带来的账号接管风险需要单独评估。",
+      "evidence": "Ars Technica 与 TechCrunch 分别报道同一措施，可以交叉确认。",
+      "confidence": "已确认",
+      "published_at": "2026-12-01T01:39:34+08:00",
+      "sources": [
+        {
+          "source_id": "ars_technica",
+          "source_name": "Ars Technica",
+          "url": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts"
+        }
+      ]
+    }
+  ]
+}
