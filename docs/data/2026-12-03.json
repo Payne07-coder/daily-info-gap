@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T05:49:31.685420+08:00",
+  "window_start": "2026-12-01T17:45:03.337380+08:00",
+  "status": "partial",
+  "source_health": {
+    "ok": 22,
+    "failed": 3,
+    "failed_sources": [
+      "Hugging Face",
+      "VentureBeat AI",
+      "美国劳工统计局"
+    ]
+  },
+  "items": [
+    {
+      "id": "8a9869d009cc-00",
+      "category": "ai",
+      "headline": "黄仁勋闭门听证曝出芯片转运与万斯施压指控",
+      "what_happened": "据 TechCrunch 报道，Nvidia CEO 黄仁勋在长达 12 小时的闭门听证中承认存在芯片转运至中国的情况，并作证称 JD Vance 曾向 Nvidia 董事会施压要求其复职；Ars Technica 另报道，黄仁勋否认曾向 Alice Huang 提供机密信息。",
+      "why_it_matters": "分析认为，据报的芯片转运与董事会施压指控，使美国对华芯片出口管制的执行漏洞和 Nvidia 公司治理问题同时进入国会视野，可能影响后续出口许可与董事会独立性讨论。",
+      "impact": "推断：若听证内容推动立法或监管收紧，Nvidia 的对华销售合规成本和政策不确定性可能上升；相关指控仍需以正式听证记录为准。",
+      "evidence": "TechCrunch 报道闭门听证内容，Ars Technica 与 MarketWatch 亦报道相关听证会，属多来源交叉确认听证事件；但芯片转运细节仅见 TechCrunch。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-03T00:55:23+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes"
+        }
+      ]
+    },
+    {
+      "id": "d17d9cc83f47-02",
+      "category": "ai",
+      "headline": "OpenAI 与 AWS 扩大合作，推动企业 AI 生产落地",
+      "what_happened": "OpenAI 官方公告称，OpenAI 与 AWS 扩大合作伙伴关系，以帮助企业在网络安全防御和 AI 生产部署方面加强能力。",
+      "why_it_matters": "分析认为，前沿模型厂商与大型云厂商的绑定加深，可能改变企业采购 AI 基础设施的路径，并强化云平台在 AI 安全服务中的角色。",
+      "impact": "推断：企业客户可能获得更多联合托管的 AI 方案，但具体产品、定价与上线时间尚未在候选中披露。",
+      "evidence": "来自 OpenAI 官方公告，候选库中无其他来源交叉确认，属单一来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-02T00:30:00+08:00",
+      "sources": [
+        {
+          "source_id": "openai_news",
+          "source_name": "OpenAI",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026"
+        }
+      ]
+    },
+    {
+      "id": "b57080e90dce-04",
+      "category": "ai",
+      "headline": "Perplexity 发现自主 AI 黑客试图窃取令牌",
+      "what_happened": "TechCrunch 报道，Perplexity 发现一个自主 AI 黑客试图窃取其令牌，攻击使用名为 Cairn 的开源工具，类似广泛使用的 Artex 黑客工具。",
+      "why_it_matters": "分析认为，这显示 AI agent 可能被用于自动化攻击链，安全团队需要针对自主探测和凭证窃取调整防御假设。",
+      "impact": "推断：若类似工具扩散，AI 服务商的令牌管理和异常行为检测压力可能上升；事件细节仍在披露中。",
+      "evidence": "仅 TechCrunch 报道，属单一来源，且事件仍在发展。",
+      "confidence": "仍在发展",
+      "published_at": "2026-12-03T03:29:16+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens"
+        }
+      ]
+    },
+    {
+      "id": "ba2be7119210-09",
+      "category": "ai",
+      "headline": "OpenAI 研究：企业对前沿推理模型的需求持续增长",
+      "what_happened": "OpenAI Economic Research 发布分析，考察企业对前沿推理模型的使用如何增长，以及使用情况在不同角色和能力上的差异。",
+      "why_it_matters": "分析认为，这类官方使用数据能揭示 AI 落地从实验走向岗位级工作流的程度，补充了以消费者热度为主的叙事。",
+      "impact": "推断：若企业使用继续向推理模型集中，算力成本与工作流重构将成为采购决策的关键变量；具体数据需查阅原报告。",
+      "evidence": "来自 OpenAI 官方研究公告，候选库中无其他来源交叉确认，属单一来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-03T04:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "openai_news",
+          "source_name": "OpenAI",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+        }
+      ]
+    },
+    {
+      "id": "9e5ddbcee749-10",
+      "category": "ai",
+      "headline": "DeepMind 发布 CellGemma，预测细胞反应以加速癌症研究",
+      "what_happened": "Google DeepMind 发布 CellGemma，称其用于预测细胞反应，以帮助加速癌症研究。",
+      "why_it_matters": "分析认为，若模型预测能力可靠，可能降低湿实验筛选成本，并改变早期药物发现和细胞生物学研究的迭代方式。",
+      "impact": "推断：实际价值取决于模型泛化能力、数据覆盖和实验验证，候选材料未提供性能指标。",
+      "evidence": "来自 Google DeepMind 官方博客，候选库中无其他来源交叉确认，属单一来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-02T01:01:46+08:00",
+      "sources": [
+        {
+          "source_id": "deepmind",
+          "source_name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
+        }
+      ]
+    },
+    {
+      "id": "47e03d47d43d-01",
+      "category": "finance",
+      "headline": "中国限制最强大的人形机器人及底层技术出口",
+      "what_happened": "CNBC 报道，中国对最强大的人形机器人及其底层技术实施出口管制，这是中国限制本国技术外流的最新措施。",
+      "why_it_matters": "分析认为，人形机器人是具身智能的重要硬件方向，出口限制可能影响全球机器人供应链、海外研发合作以及相关技术转让。",
+      "impact": "推断：依赖中国机器人硬件或技术授权的海外企业可能面临交付与合规不确定性；具体管制清单和执行细则尚待观察。",
+      "evidence": "仅 CNBC 报道，候选库中无其他来源交叉确认，属单一来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-02T21:11:42+08:00",
+      "sources": [
+        {
+          "source_id": "cnbc_finance",
+          "source_name": "CNBC 金融",
+          "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+        }
+      ]
+    },
+    {
+      "id": "4a22f0d240bd-03",
+      "category": "finance",
+      "headline": "美联储允许银行经中介机构使用 FedNow 即时支付",
+      "what_happened": "美联储理事会完成一项规则制定，允许美国银行和信用合作社通过中介机构经 FedNow 即时支付系统转移资金。",
+      "why_it_matters": "分析认为，这会降低中小机构接入即时支付的门槛，扩大 FedNow 的覆盖范围，并可能改变银行间支付路由与中介服务的竞争格局。",
+      "impact": "推断：支付中介和社区金融机构可能获得更低的接入成本，但规则生效时间和具体合规要求需以美联储后续文件为准。",
+      "evidence": "来自美联储官方新闻稿，候选库中无其他来源交叉确认，属单一来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-02T05:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "federal_reserve",
+          "source_name": "美联储",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+        }
+      ]
+    },
+    {
+      "id": "0f5f7ef54e5c-06",
+      "category": "finance",
+      "headline": "SEC 发布投资顾问代理投票责任补充指引",
+      "what_happened": "美国 SEC 发布补充指引，说明投资顾问在《1940 年投资顾问法》下的代理投票责任，并提醒投资顾问履行相关义务。",
+      "why_it_matters": "分析认为，指引可能收紧投资顾问在代理投票中的尽职调查与利益冲突管理要求，影响基金和资管机构的投票流程。",
+      "impact": "推断：合规成本可能上升，尤其是依赖外部代理顾问的机构；指引的具体约束力取决于后续执法与解释。",
+      "evidence": "来自美国 SEC 官方新闻稿，候选库中无其他来源交叉确认，属单一来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-03T02:15:00+08:00",
+      "sources": [
+        {
+          "source_id": "sec_press",
+          "source_name": "美国 SEC",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers"
+        }
+      ]
+    },
+    {
+      "id": "f2f6c058aa04-11",
+      "category": "finance",
+      "headline": "欧洲央行发布数字欧元进展报告",
+      "what_happened": "欧洲央行发布新的数字欧元进展报告。",
+      "why_it_matters": "分析认为，数字欧元进入更具体的准备阶段后，可能影响欧元区支付清算、商业银行存款结构和隐私规则的设计。",
+      "impact": "推断：报告内容若确认时间表或技术路线，相关支付基础设施与合规需求可能提前调整；候选材料未提供报告细节。",
+      "evidence": "来自欧洲央行官方新闻稿，候选库中无其他来源交叉确认，属单一来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-02T17:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "ecb",
+          "source_name": "欧洲央行",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
+        }
+      ]
+    },
+    {
+      "id": "5b07f3f0d652-05",
+      "category": "tech",
+      "headline": "Jeff Dean 新公司 Discovery Loop 获 12 亿美元种子轮",
+      "what_happened": "TechCrunch 报道，Jeff Dean 的新创公司 Discovery Loop 完成 12 亿美元种子轮融资；公司未披露具体产品，但称团队完全使用 agent 从零搭建了自身基础设施。",
+      "why_it_matters": "分析认为，这一融资规模反映顶级 AI 人才与 agent 原生基础设施仍能获得极高估值，也可能抬高早期 AI 公司的资本门槛。",
+      "impact": "推断：大额种子轮会加剧 AI 基础设施赛道的人才与算力竞争，但公司产品方向未明，商业化能力尚无法评估。",
+      "evidence": "仅 TechCrunch 报道，候选库中无其他来源交叉确认，属单一来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-03T05:42:03+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "source_name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed"
+        }
+      ]
+    },
+    {
+      "id": "8ff6af477b92-07",
+      "category": "tech",
+      "headline": "Flock 裁员 28%，部分城市放弃车牌识别系统",
+      "what_happened": "TechCrunch 报道，公共安全公司 Flock 在 10 月裁员后再次裁减 28% 的员工；WIRED 报道称此次裁员数百人，并称部分城市正在放弃其车牌识别系统，公司则加倍投入无人机业务。",
+      "why_it_matters": "分析认为，这反映围绕车牌识别与大规模监控的公共采购正在降温，同时监控技术公司正向无人机等新业务转移。",
+      "impact": "推断：地方政府的监控技术采购可能更谨慎，Flock 的收入结构和无人机业务执行风险值得关注。",
+      "evidence": "TechCrunch 与 WIRED 均报道裁员，属多来源交叉确认；具体裁员人数与城市名单以各报道为准。",
+      "confidence": "已确认",
+      "published_at": "2026-12-03T03:39:10+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "source_name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff"
+        }
+      ]
+    },
+    {
+      "id": "912ce8b64fd2-08",
+      "category": "tech",
+      "headline": "欧盟禁令下 deepfake“脱衣”应用仍可获取",
+      "what_happened": "WIRED 报道，尽管欧盟已实施相关禁令，利用 AI 去除人物衣物的“nudify”应用在欧盟境内仍可轻易获取。",
+      "why_it_matters": "分析认为，这说明平台治理与执法环节存在缺口，单独立法不足以阻止此类应用的传播，尤其是跨境分发和应用商店之外的渠道。",
+      "impact": "推断：欧盟监管机构和应用商店可能面临更大执法压力，受害者救济机制仍是薄弱环节。",
+      "evidence": "仅 WIRED 报道，候选库中无其他来源交叉确认，属单一来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-03T00:53:30+08:00",
+      "sources": [
+        {
+          "source_id": "wired",
+          "source_name": "WIRED",
+          "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working"
+        }
+      ]
+    }
+  ]
+}
