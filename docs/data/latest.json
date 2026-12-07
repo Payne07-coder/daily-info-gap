@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T05:49:31.685420+08:00",
-  "window_start": "2026-12-01T17:45:03.337380+08:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T14:06:32.715594+08:00",
+  "window_start": "2026-12-06T02:03:21.505875+08:00",
   "status": "partial",
   "source_health": {
     "ok": 22,
@@ -15,218 +15,200 @@
   },
   "items": [
     {
-      "id": "8a9869d009cc-00",
+      "id": "7b2c09455fa2-00",
       "category": "ai",
-      "headline": "黄仁勋闭门听证曝出芯片转运与万斯施压指控",
-      "what_happened": "据 TechCrunch 报道，Nvidia CEO 黄仁勋在长达 12 小时的闭门听证中承认存在芯片转运至中国的情况，并作证称 JD Vance 曾向 Nvidia 董事会施压要求其复职；Ars Technica 另报道，黄仁勋否认曾向 Alice Huang 提供机密信息。",
-      "why_it_matters": "分析认为，据报的芯片转运与董事会施压指控，使美国对华芯片出口管制的执行漏洞和 Nvidia 公司治理问题同时进入国会视野，可能影响后续出口许可与董事会独立性讨论。",
-      "impact": "推断：若听证内容推动立法或监管收紧，Nvidia 的对华销售合规成本和政策不确定性可能上升；相关指控仍需以正式听证记录为准。",
-      "evidence": "TechCrunch 报道闭门听证内容，Ars Technica 与 MarketWatch 亦报道相关听证会，属多来源交叉确认听证事件；但芯片转运细节仅见 TechCrunch。",
+      "headline": "步数上限排行榜可致排名反转：同一批运行，冠军换人",
+      "what_happened": "该论文在 150 个 SWE-bench Verified 任务、两种 agent 框架下，把 GPT-5.4-mini 与 MiniMax-M3 停在真实的 30 步上限，并对同一批运行采用两种计分：只把“在步数内提交通过答案”算作解决时，GPT-5.4-mini 领先 22 和 32 个百分点；改按停止时留下的代码评分，MiniMax-M3 反超 13 个百分点（摘要在此处截断）。实验为预注册设计。",
+      "why_it_matters": "这是分析：SWE-bench 榜单的“减少步数会得多少分”曲线，是用一次长运行的缩短段外推出来的，因此评分口径直接决定结论。只看“是否提交”，会系统性地忽略那些步数用尽、但留下的代码已经通过隐藏测试的运行，从而低估“慢而有效”的 agent。",
+      "impact": "这是推断：按 completion-only 曲线做选型或采购，可能选到在真实步数预算下更差的模型；评估应同时报告停止态得分（stopped-state score），并说明步数预算。",
+      "evidence": "证据来自 arXiv 预印本 2612.06816，候选记录中无其他来源转载，属单一来源、未经同行评审。",
       "confidence": "单一来源",
-      "published_at": "2026-12-03T00:55:23+08:00",
+      "published_at": "2026-12-07T13:00:00+08:00",
       "sources": [
         {
-          "source_id": "techcrunch_ai",
-          "source_name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes"
+          "source_id": "arxiv_ai",
+          "source_name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.06816"
         }
       ]
     },
     {
-      "id": "d17d9cc83f47-02",
+      "id": "460a35a50272-03",
       "category": "ai",
-      "headline": "OpenAI 与 AWS 扩大合作，推动企业 AI 生产落地",
-      "what_happened": "OpenAI 官方公告称，OpenAI 与 AWS 扩大合作伙伴关系，以帮助企业在网络安全防御和 AI 生产部署方面加强能力。",
-      "why_it_matters": "分析认为，前沿模型厂商与大型云厂商的绑定加深，可能改变企业采购 AI 基础设施的路径，并强化云平台在 AI 安全服务中的角色。",
-      "impact": "推断：企业客户可能获得更多联合托管的 AI 方案，但具体产品、定价与上线时间尚未在候选中披露。",
-      "evidence": "来自 OpenAI 官方公告，候选库中无其他来源交叉确认，属单一来源。",
+      "headline": "9 个模型对事件隐含的偏好修订识别率仅 2.2%–13.3%",
+      "what_happened": "该论文提出一个诊断框架，把“从生活事件推断偏好变化”与常规记忆检索分开测试。在 27,720 个条目上评测 9 个模型，结果显示：对于用户明确声明的偏好修订，助手几乎全部正确执行；对于只能由事件隐含的修订，识别率仅 2.2%–13.3%，显著低于随机水平；而人类标注者能够读懂这些隐含信号。",
+      "why_it_matters": "这是分析：产品失效点更可能出在“事件到偏好的推理”，而不是记忆存储与召回。只做记忆库的助手，会知道用户以前说过什么，但不会因为用户换了工作、生病或搬家而更新建议。",
+      "impact": "这是推断：个人助理类产品需要事件级的偏好推理和主动确认（“你最近换了城市，通勤偏好要不要改？”）；评测应把隐式更新单列，而不是混在记忆召回准确率里。",
+      "evidence": "证据来自 arXiv 预印本 2612.06323，候选记录中无其他来源转载，属单一来源、未经同行评审。",
       "confidence": "单一来源",
-      "published_at": "2026-12-02T00:30:00+08:00",
+      "published_at": "2026-12-07T13:00:00+08:00",
       "sources": [
         {
-          "source_id": "openai_news",
-          "source_name": "OpenAI",
-          "url": "https://openai.com/index/openai-aws-reinvent-2026"
+          "source_id": "arxiv_ai",
+          "source_name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.06323"
         }
       ]
     },
     {
-      "id": "b57080e90dce-04",
+      "id": "84be647d0154-04",
       "category": "ai",
-      "headline": "Perplexity 发现自主 AI 黑客试图窃取令牌",
-      "what_happened": "TechCrunch 报道，Perplexity 发现一个自主 AI 黑客试图窃取其令牌，攻击使用名为 Cairn 的开源工具，类似广泛使用的 Artex 黑客工具。",
-      "why_it_matters": "分析认为，这显示 AI agent 可能被用于自动化攻击链，安全团队需要针对自主探测和凭证窃取调整防御假设。",
-      "impact": "推断：若类似工具扩散，AI 服务商的令牌管理和异常行为检测压力可能上升；事件细节仍在披露中。",
-      "evidence": "仅 TechCrunch 报道，属单一来源，且事件仍在发展。",
-      "confidence": "仍在发展",
-      "published_at": "2026-12-03T03:29:16+08:00",
-      "sources": [
-        {
-          "source_id": "techcrunch_ai",
-          "source_name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens"
-        }
-      ]
-    },
-    {
-      "id": "ba2be7119210-09",
-      "category": "ai",
-      "headline": "OpenAI 研究：企业对前沿推理模型的需求持续增长",
-      "what_happened": "OpenAI Economic Research 发布分析，考察企业对前沿推理模型的使用如何增长，以及使用情况在不同角色和能力上的差异。",
-      "why_it_matters": "分析认为，这类官方使用数据能揭示 AI 落地从实验走向岗位级工作流的程度，补充了以消费者热度为主的叙事。",
-      "impact": "推断：若企业使用继续向推理模型集中，算力成本与工作流重构将成为采购决策的关键变量；具体数据需查阅原报告。",
-      "evidence": "来自 OpenAI 官方研究公告，候选库中无其他来源交叉确认，属单一来源。",
+      "headline": "LLM 做决策分析：直接作答 39% 正确，写代码计算 82%",
+      "what_happened": "该论文在经典 Oil Wildcatter 影响图上测试来自 4 家提供商的 7 个模型。直接作答时，完全正确的自顶向下答案占 39%（放宽容差后为 60%）；改为让模型写程序计算，7 个模型平均有 82% 的运行得到完全正确的答案。在上下文内计算时，修正一个此前未被识别的结构化输出缺陷（必须先输出推理字段，再给数值答案）后，单步任务变得可靠，但跨步骤整合仍以几种不同机制失败；某一种表示方式还会让某一步在数值上变成病态问题。",
+      "why_it_matters": "这是分析：LLM 做决策分析的边界，更多落在跨步骤积分和数值条件上，而不是单点知识。把计算外包给代码，同时固定输出字段顺序，是成本很低的改进。",
+      "impact": "这是推断：决策分析、风险测算类应用应默认采用“模型编排、代码计算、结果回填”的结构，并把结构化输出格式当作正确性的一部分来测试，而不是当成格式问题。",
+      "evidence": "证据来自 arXiv 预印本 2612.06327，候选记录中无其他来源转载，属单一来源、未经同行评审。",
       "confidence": "单一来源",
-      "published_at": "2026-12-03T04:00:00+08:00",
+      "published_at": "2026-12-07T13:00:00+08:00",
       "sources": [
         {
-          "source_id": "openai_news",
-          "source_name": "OpenAI",
-          "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+          "source_id": "arxiv_ai",
+          "source_name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.06327"
         }
       ]
     },
     {
-      "id": "9e5ddbcee749-10",
+      "id": "c7e2ed5db7da-06",
       "category": "ai",
-      "headline": "DeepMind 发布 CellGemma，预测细胞反应以加速癌症研究",
-      "what_happened": "Google DeepMind 发布 CellGemma，称其用于预测细胞反应，以帮助加速癌症研究。",
-      "why_it_matters": "分析认为，若模型预测能力可靠，可能降低湿实验筛选成本，并改变早期药物发现和细胞生物学研究的迭代方式。",
-      "impact": "推断：实际价值取决于模型泛化能力、数据覆盖和实验验证，候选材料未提供性能指标。",
-      "evidence": "来自 Google DeepMind 官方博客，候选库中无其他来源交叉确认，属单一来源。",
+      "headline": "MeterPrint 用 prompt 侧 token 计数识别 API 背后的真实模型版本",
+      "what_happened": "该论文把“黑盒识别 API 背后究竟是哪个模型版本”形式化，并提出 MeterPrint：只用普通 API 返回的 prompt 侧 token 计数，对同一段英文及其中文译文构造“语言指纹”，把端点缩小到少数候选模型版本，通常能限定在同一个 LLM 家族内。论文称该信号对重复查询稳定，且与供应商自身的计费挂钩。",
+      "why_it_matters": "这是分析：商业 LLM 访问越来越常经过转售商与路由层，客户通常无法确认端点服务的究竟是宣称的版本，还是被静默替换成更便宜的那个。计费侧信道提供了一种不需要读响应文本、成本很低的核验方式。",
+      "impact": "这是推断：企业采购与合规可以用它做定期抽查；但它的分辨力来自 tokenizer 差异，对同一 tokenizer 的微调版本或跨家族模型可能区分不开，只能作为线索，不能作为唯一证据。",
+      "evidence": "证据来自 arXiv 预印本 2612.06667，候选记录中无其他来源转载，属单一来源、未经同行评审。",
       "confidence": "单一来源",
-      "published_at": "2026-12-02T01:01:46+08:00",
+      "published_at": "2026-12-07T13:00:00+08:00",
       "sources": [
         {
-          "source_id": "deepmind",
-          "source_name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
+          "source_id": "arxiv_ai",
+          "source_name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.06667"
         }
       ]
     },
     {
-      "id": "47e03d47d43d-01",
+      "id": "6f12eeef2e57-07",
+      "category": "ai",
+      "headline": "600 场景基准测试 agent 记忆控制：删除源记录不等于信息消失",
+      "what_happened": "该论文提出一个 600 个场景的基准，覆盖三种历史类型与删除、失效、替代、隔离四类操作，包含 1900 个常规任务和 4550 个独立诊断查询，用行为违规率、任务完成率和联合成功率比较四种记忆管理方案。结果显示 Letta 的总体行为违规率最低；研究还考察了摘要、计划和任务输出对变更的残留。",
+      "why_it_matters": "这是分析：改一条源记录之后，旧信息可能仍留在摘要、计划和历史输出里，这构成“记忆控制”与“任务连续性”之间的结构性矛盾。对需要响应删除请求或更正要求的场景，这决定了合规能否真正落地。",
+      "impact": "这是推断：企业部署 agent 时，需要把“派生内容同步清理或作废”写进设计，并把违规率当作与准确率同等级的指标；只删原始记录，很可能仍然保留可被重新引用的旧结论。",
+      "evidence": "证据来自 arXiv 预印本 2612.06827，候选记录中无其他来源转载，属单一来源、未经同行评审。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-07T13:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "arxiv_ai",
+          "source_name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.06827"
+        }
+      ]
+    },
+    {
+      "id": "536b5d8e5679-02",
       "category": "finance",
-      "headline": "中国限制最强大的人形机器人及底层技术出口",
-      "what_happened": "CNBC 报道，中国对最强大的人形机器人及其底层技术实施出口管制，这是中国限制本国技术外流的最新措施。",
-      "why_it_matters": "分析认为，人形机器人是具身智能的重要硬件方向，出口限制可能影响全球机器人供应链、海外研发合作以及相关技术转让。",
-      "impact": "推断：依赖中国机器人硬件或技术授权的海外企业可能面临交付与合规不确定性；具体管制清单和执行细则尚待观察。",
-      "evidence": "仅 CNBC 报道，候选库中无其他来源交叉确认，属单一来源。",
+      "headline": "中国约 3 万亿美元规模的代际交接考验“共同富裕”框架",
+      "what_happened": "CNBC 报道称，中国现代第一代企业家正面临企业交接，报道把这一过程描述为规模约 3 万亿美元的传承规划考验，并称其与北京“共同富裕”的政策取向相关。候选摘要只有一句概括，未给出统计口径或数据出处。",
+      "why_it_matters": "这是分析：大规模代际交接同时涉及股权结构、税务安排与公司治理，可能改变一批民营企业的控制权稳定性，也会影响一级市场的并购与退出供给。",
+      "impact": "这是推断：值得跟踪的方向是家族信托与境内外持股架构、接班期的股权交易和并购机会；但“3 万亿美元”是媒体给出的规模判断，未见官方口径，需先核实再引用。不构成投资建议。",
+      "evidence": "证据来自 CNBC 单篇报道，摘要极简且未标注数据来源，候选记录中无其他来源交叉确认。",
       "confidence": "单一来源",
-      "published_at": "2026-12-02T21:11:42+08:00",
+      "published_at": "2026-12-07T08:52:54+08:00",
       "sources": [
         {
           "source_id": "cnbc_finance",
           "source_name": "CNBC 金融",
-          "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+          "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html"
         }
       ]
     },
     {
-      "id": "4a22f0d240bd-03",
+      "id": "a45a7b067de8-08",
       "category": "finance",
-      "headline": "美联储允许银行经中介机构使用 FedNow 即时支付",
-      "what_happened": "美联储理事会完成一项规则制定，允许美国银行和信用合作社通过中介机构经 FedNow 即时支付系统转移资金。",
-      "why_it_matters": "分析认为，这会降低中小机构接入即时支付的门槛，扩大 FedNow 的覆盖范围，并可能改变银行间支付路由与中介服务的竞争格局。",
-      "impact": "推断：支付中介和社区金融机构可能获得更低的接入成本，但规则生效时间和具体合规要求需以美联储后续文件为准。",
-      "evidence": "来自美联储官方新闻稿，候选库中无其他来源交叉确认，属单一来源。",
+      "headline": "交易时段向 23 小时延伸，隔夜时段的流动性问题浮出水面",
+      "what_happened": "MarketWatch 报道，美股交易正在向一天接近 23 小时的安排延伸，文章以个人投资者视角记录了隔夜时段实际如何成交。",
+      "why_it_matters": "这是分析：交易时长延长不是简单地“多开几小时”，它会重新分配日内流动性，改变隔夜风险的定价方式与做市成本。在低流动性时段，零售订单的点差和成交质量通常更差。",
+      "impact": "这是推断：券商、做市商与清算方需要同步扩展风控、保证金和运维安排；普通投资者需要注意隔夜时段价格发现更薄、滑点更大的问题。",
+      "evidence": "证据来自 MarketWatch 单篇特稿，没有其他来源交叉确认具体时间表与覆盖范围。",
       "confidence": "单一来源",
-      "published_at": "2026-12-02T05:00:00+08:00",
+      "published_at": "2026-12-07T01:32:00+08:00",
       "sources": [
         {
-          "source_id": "federal_reserve",
-          "source_name": "美联储",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+          "source_id": "marketwatch",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9"
         }
       ]
     },
     {
-      "id": "0f5f7ef54e5c-06",
+      "id": "67ac443f8c51-10",
       "category": "finance",
-      "headline": "SEC 发布投资顾问代理投票责任补充指引",
-      "what_happened": "美国 SEC 发布补充指引，说明投资顾问在《1940 年投资顾问法》下的代理投票责任，并提醒投资顾问履行相关义务。",
-      "why_it_matters": "分析认为，指引可能收紧投资顾问在代理投票中的尽职调查与利益冲突管理要求，影响基金和资管机构的投票流程。",
-      "impact": "推断：合规成本可能上升，尤其是依赖外部代理顾问的机构；指引的具体约束力取决于后续执法与解释。",
-      "evidence": "来自美国 SEC 官方新闻稿，候选库中无其他来源交叉确认，属单一来源。",
+      "headline": "Bernstein：美光对传统 DRAM 的高敞口可能反转成劣势",
+      "what_happened": "MarketWatch 报道，Bernstein 分析师警告称，美光对传统动态随机存取存储器（DRAM）相对较高的敞口此前对其有利，但很快可能转为不利，并预计股价承压。候选摘要未披露具体的产品结构数据或测算过程。",
+      "why_it_matters": "这是分析：该论点的核心是产品结构在周期切换时会反向作用，而不是需求总量已经转弱。这类“结构反转”判断往往先于财报数据体现。",
+      "impact": "这是推断：可以作为观察存储周期结构变化的一个点位，但它是单一卖方的判断，缺少支撑数据和交叉验证，不应被当作趋势结论使用。不构成投资建议。",
+      "evidence": "证据来自 MarketWatch 转述的 Bernstein 分析师观点，属单一来源，且未提供原始报告细节。",
       "confidence": "单一来源",
-      "published_at": "2026-12-03T02:15:00+08:00",
+      "published_at": "2026-12-07T10:37:00+08:00",
       "sources": [
         {
-          "source_id": "sec_press",
-          "source_name": "美国 SEC",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers"
+          "source_id": "marketwatch",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5"
         }
       ]
     },
     {
-      "id": "f2f6c058aa04-11",
-      "category": "finance",
-      "headline": "欧洲央行发布数字欧元进展报告",
-      "what_happened": "欧洲央行发布新的数字欧元进展报告。",
-      "why_it_matters": "分析认为，数字欧元进入更具体的准备阶段后，可能影响欧元区支付清算、商业银行存款结构和隐私规则的设计。",
-      "impact": "推断：报告内容若确认时间表或技术路线，相关支付基础设施与合规需求可能提前调整；候选材料未提供报告细节。",
-      "evidence": "来自欧洲央行官方新闻稿，候选库中无其他来源交叉确认，属单一来源。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-02T17:00:00+08:00",
-      "sources": [
-        {
-          "source_id": "ecb",
-          "source_name": "欧洲央行",
-          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
-        }
-      ]
-    },
-    {
-      "id": "5b07f3f0d652-05",
+      "id": "53b1bfe9a050-01",
       "category": "tech",
-      "headline": "Jeff Dean 新公司 Discovery Loop 获 12 亿美元种子轮",
-      "what_happened": "TechCrunch 报道，Jeff Dean 的新创公司 Discovery Loop 完成 12 亿美元种子轮融资；公司未披露具体产品，但称团队完全使用 agent 从零搭建了自身基础设施。",
-      "why_it_matters": "分析认为，这一融资规模反映顶级 AI 人才与 agent 原生基础设施仍能获得极高估值，也可能抬高早期 AI 公司的资本门槛。",
-      "impact": "推断：大额种子轮会加剧 AI 基础设施赛道的人才与算力竞争，但公司产品方向未明，商业化能力尚无法评估。",
-      "evidence": "仅 TechCrunch 报道，候选库中无其他来源交叉确认，属单一来源。",
+      "headline": "英特尔称完成三大 HBM 厂商认证，9 倍光罩封装启动首批生产",
+      "what_happened": "英特尔代工先进封装与后道制造执行副总裁李锡熙表示，英特尔已完成三家主流存储厂商 HBM 产品的认证，相关产品均通过测试（业内猜测三星电子、SK 海力士、美光）；一款 9 倍光罩尺寸、约 120mm×120mm、使用 20 多颗 EMIB-T 硅桥连接计算芯片、I/O 芯片与 HBM 的先进封装产品已完成客户流片并启动首批生产；他称良率超过年底目标，未发现可靠性瓶颈。",
+      "why_it_matters": "这是分析：把 HBM 与计算、I/O 芯片装进同一封装，是 AI 加速器产能的关键瓶颈之一。若上述表态属实，英特尔代工在超大尺寸封装上提供了第二条可选路径，而不只是比拼制程节点。",
+      "impact": "这是推断：可能影响 AI 芯片封装产能分配与 HBM 供应商的议价结构，也让“封装能力”成为代工竞争中的独立卖点；“三家厂商”的具体名单仍是业内猜测，未获官方点名确认。",
+      "evidence": "证据来自第一财经（经36氪转载）对李锡熙表态的报道，候选记录中无第二来源交叉确认。",
       "confidence": "单一来源",
-      "published_at": "2026-12-03T05:42:03+08:00",
+      "published_at": "2026-12-07T13:36:26+08:00",
       "sources": [
         {
-          "source_id": "techcrunch",
-          "source_name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed"
+          "source_id": "36kr",
+          "source_name": "36氪",
+          "url": "https://36kr.com/newsflashes/4101695653839878?f=rss"
         }
       ]
     },
     {
-      "id": "8ff6af477b92-07",
+      "id": "fae72d3d5853-05",
       "category": "tech",
-      "headline": "Flock 裁员 28%，部分城市放弃车牌识别系统",
-      "what_happened": "TechCrunch 报道，公共安全公司 Flock 在 10 月裁员后再次裁减 28% 的员工；WIRED 报道称此次裁员数百人，并称部分城市正在放弃其车牌识别系统，公司则加倍投入无人机业务。",
-      "why_it_matters": "分析认为，这反映围绕车牌识别与大规模监控的公共采购正在降温，同时监控技术公司正向无人机等新业务转移。",
-      "impact": "推断：地方政府的监控技术采购可能更谨慎，Flock 的收入结构和无人机业务执行风险值得关注。",
-      "evidence": "TechCrunch 与 WIRED 均报道裁员，属多来源交叉确认；具体裁员人数与城市名单以各报道为准。",
-      "confidence": "已确认",
-      "published_at": "2026-12-03T03:39:10+08:00",
-      "sources": [
-        {
-          "source_id": "techcrunch",
-          "source_name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff"
-        }
-      ]
-    },
-    {
-      "id": "912ce8b64fd2-08",
-      "category": "tech",
-      "headline": "欧盟禁令下 deepfake“脱衣”应用仍可获取",
-      "what_happened": "WIRED 报道，尽管欧盟已实施相关禁令，利用 AI 去除人物衣物的“nudify”应用在欧盟境内仍可轻易获取。",
-      "why_it_matters": "分析认为，这说明平台治理与执法环节存在缺口，单独立法不足以阻止此类应用的传播，尤其是跨境分发和应用商店之外的渠道。",
-      "impact": "推断：欧盟监管机构和应用商店可能面临更大执法压力，受害者救济机制仍是薄弱环节。",
-      "evidence": "仅 WIRED 报道，候选库中无其他来源交叉确认，属单一来源。",
+      "headline": "Tidal 清理 2900 万首 AI 歌曲，并封禁此类上传",
+      "what_happened": "WIRED 报道，Tidal 将从平台清除 2900 万首 AI 生成歌曲，并禁止今后上传这类内容，报道称此举意在安抚艺人与听众。",
+      "why_it_matters": "这是分析：头部平台选择“批量下架加一刀切禁令”，而不是“打标签加分区”，这等于把 AI 音乐从默认内容池里整体剔除。它会改变分发端对 AI 音频的默认态度，也可能引出关于识别标准、训练数据与版权归属的争议。",
+      "impact": "这是推断：依赖批量上传的 AI 音乐账号和分发工具会直接受到冲击；同时“如何稳定识别 AI 音频”会变成平台侧的基础设施问题，误杀申诉的成本也会上升。",
+      "evidence": "证据来自 WIRED 单篇报道，援引 Tidal 的说法，候选记录中无其他来源交叉确认。",
       "confidence": "单一来源",
-      "published_at": "2026-12-03T00:53:30+08:00",
+      "published_at": "2026-12-06T20:00:00+08:00",
       "sources": [
         {
           "source_id": "wired",
           "source_name": "WIRED",
-          "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working"
+          "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop"
+        }
+      ]
+    },
+    {
+      "id": "b81df7e9d259-09",
+      "category": "tech",
+      "headline": "Meta 在澳封禁 150 万个青少年账号，主要靠识别加事后封禁",
+      "what_happened": "Meta 声明称，2025 年 12 月至 2026 年 11 月 30 日期间，公司在澳大利亚封禁了逾 150 万个被认定属于 16 岁以下人群的 Facebook、Instagram 账号；最新累计数量为 153 万余个，较 8 月披露的（统计截至 6 月 30 日）75 万个大幅上升。Meta 称其强化了 AI 识别能力、简化了举报渠道，并完善了防止重复注册的措施。",
+      "why_it_matters": "这是分析：这组数字是澳大利亚 16 岁以下社交媒体禁令的执行侧数据，也说明当前的年龄管控主要依靠行为识别加事后封禁，而不是严格的身份核验。",
+      "impact": "这是推断：主要代价是误封申诉和规避注册的反复对抗；若其他司法辖区跟进类似立法，平台需要可审计的年龄推断机制，并披露误判率。",
+      "evidence": "证据来自新浪财经（经36氪转载）引述的 Meta 声明，候选记录中无其他来源独立核实。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-07T12:25:41+08:00",
+      "sources": [
+        {
+          "source_id": "36kr",
+          "source_name": "36氪",
+          "url": "https://36kr.com/newsflashes/4101642819617794?f=rss"
         }
       ]
     }
