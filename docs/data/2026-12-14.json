@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T10:19:57.232542+08:00",
+  "window_start": "2026-12-12T22:16:32.045714+08:00",
+  "status": "partial",
+  "source_health": {
+    "ok": 21,
+    "failed": 4,
+    "failed_sources": [
+      "Microsoft AI",
+      "Hugging Face",
+      "VentureBeat AI",
+      "美国劳工统计局"
+    ]
+  },
+  "items": [
+    {
+      "id": "925529a92d91-01",
+      "category": "ai",
+      "headline": "报道称 OpenAI 11月大部分收入目标未达成",
+      "what_happened": "TechCrunch 12月12日至13日的报道援引消息称，OpenAI 在11月未能完成大部分收入目标，出现明显收入放缓；候选材料中未见 OpenAI 的回应。",
+      "why_it_matters": "这是分析：OpenAI 的收入曲线长期被当作 AI 资本开支周期的领先指标，一旦增速放缓，云厂商和芯片厂商的订单预期就需要重新校准。",
+      "impact": "这是推断：短期影响集中在 AI 基础设施的融资叙事与估值上；对普通用户更可能体现为订阅定价和免费额度的调整，而不是模型能力下降。消息来自二手转述，需等官方数据。",
+      "evidence": "来源是 TechCrunch 对既有报道的复述，候选库中没有第二家来源，属单一来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-13T01:27:55+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown"
+        }
+      ]
+    },
+    {
+      "id": "23cbfd9ceda1-06",
+      "category": "ai",
+      "headline": "OpenAI 与 Anthropic 前安全人员转向国会，试图用立法约束前东家",
+      "what_happened": "TechCrunch 12月13日报道称，OpenAI 和 Anthropic 的前安全员工正在推动立法以放缓前沿 AI 开发，理由是实验室内部的竞争压力削弱了安全投入。",
+      "why_it_matters": "这是分析：安全议题的推手从公司内部合规部门转到外部立法渠道，意味着 AI 治理的压力点正从“企业自律”移向“外部规则”，这会改变模型发布节奏的约束条件。",
+      "impact": "这是推断：若立法推进，发布前评估、披露义务和算力门槛可能增加，中小开发者与大厂之间的合规成本差距会拉大。目前仍处倡议阶段，候选材料中没有立法文本。",
+      "evidence": "只有 TechCrunch 一篇报道，属单一来源，议题仍在发展。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-13T02:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers"
+        }
+      ]
+    },
+    {
+      "id": "0040c8baa2ef-07",
+      "category": "ai",
+      "headline": "DeepMind 发布 AlphaFold Kinome：跨6物种1.547亿条激酶预测",
+      "what_happened": "MarkTechPost 12月13日报道称，Google DeepMind 发布了基于 AlphaFold 3 的 AlphaFold Kinome 模型，用于判断哪种丝氨酸/苏氨酸激酶会磷酸化特定蛋白位点，并在 AlphaFold 数据库中提供覆盖6个物种的1.547亿条预测。",
+      "why_it_matters": "这是分析：激酶信号通路是药物靶点发现的核心地图，把“谁磷酸化谁”做成可大规模查询的预测库，等于给基础研究和早期药物筛选建了一套公共基础设施，这类发布通常进不了大众新闻。",
+      "impact": "这是推断：受益方是学术实验室和早期药物发现团队，可降低试错成本；但预测结果仍需湿实验验证，不能直接当结论用。",
+      "evidence": "只有 MarkTechPost 一篇报道，属单一来源，候选材料中没有对应的官方数据库条目作为直接佐证。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-13T18:25:40+08:00",
+      "sources": [
+        {
+          "source_id": "marktechpost",
+          "source_name": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions"
+        }
+      ]
+    },
+    {
+      "id": "c00c4b9904d5-08",
+      "category": "ai",
+      "headline": "报道称谷歌可能已暂停与数据标注公司 Mercor 的合作",
+      "what_happened": "TechCrunch 12月13日报道称，谷歌可能已暂停与数据标注初创公司 Mercor 的合作；报道同时称，此事表面上与针对 Mercor 在华业务的指控无关。",
+      "why_it_matters": "这是分析：数据标注是模型能力的隐性供应链，头部客户的一次暂停会迅速传导到中小标注商的现金流；而“表面无关”的说法本身暗示，采购决策可能已经开始把地缘和合规风险算进去。",
+      "impact": "这是推断：若消息属实，Mercor 的收入和扩产计划会受压，其他标注供应商可能接到转移订单；由于用词是“可能”，影响范围仍待确认。",
+      "evidence": "只有 TechCrunch 一篇报道，用词为“可能已暂停”，属单一来源，且未获当事方确认。",
+      "confidence": "仍在发展",
+      "published_at": "2026-12-13T04:50:56+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor"
+        }
+      ]
+    },
+    {
+      "id": "6785ae5d1c19-09",
+      "category": "ai",
+      "headline": "Anthropic 调查49万用户：最强烈的诉求是 AI 安全",
+      "what_happened": "TechCrunch 12月13日报道称，Anthropic 向 490,074 名 Claude 和 Claude Code 用户询问 AI 对其生活的影响以及对公司的期待，结果显示用户最大的诉求是 AI 安全。",
+      "why_it_matters": "这是分析：这是厂商自建样本的调查，但它指向一个常被忽略的事实——用户对 AI 的担忧不只在“好不好用”，还包括安全边界，这会反过来影响功能开放的速度。",
+      "impact": "这是推断：对厂商意味着安全投入更容易被用户当成卖点而非成本；但自选样本存在偏差，不能代表整体用户或公众意见。",
+      "evidence": "来源是 TechCrunch 对 Anthropic 调查的报道，样本与方法由厂商提供，候选库中无第二家来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-14T03:33:17+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety"
+        }
+      ]
+    },
+    {
+      "id": "f78d52a90aef-00",
+      "category": "finance",
+      "headline": "美联储改口：从等待通胀回落转为公开讨论加息",
+      "what_happened": "MarketWatch 12月13日报道称，在经历一年多高企的美国通胀后，美联储官员近期开始更激进地讨论并释放可能加息的信息，报道把动因归结为“溢出效应”。",
+      "why_it_matters": "这是分析：如果市场此前默认政策方向只剩“降息或按兵不动”，那么“开始讨论加息”本身就是整个定价框架的切换，利率假设、估值分母都要跟着改。",
+      "impact": "这是推断：首当其冲的是对利率敏感的资产，如长久期成长股、房地产和高杠杆企业，以及美元汇率；普通家庭则通过房贷、车贷利率间接感受到压力。这是本批候选里影响面最广的一条宏观信号。",
+      "evidence": "只有 MarketWatch 一篇报道，属单一来源；同批候选另有一条“市场担忧更紧政策已开始抑制增长”的报道，呼应同一背景，但没有第二家独立来源直接确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-13T23:56:00+08:00",
+      "sources": [
+        {
+          "source_id": "marketwatch",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b"
+        }
+      ]
+    },
+    {
+      "id": "2122fe668778-03",
+      "category": "finance",
+      "headline": "MarketWatch 估算：伊朗战争已让每个美国家庭多承担约2340美元",
+      "what_happened": "MarketWatch 12月13日报道称，自伊朗战争开始以来，美国民众在加油站、超市等各处普遍感受到通胀压力，报道估算每个美国家庭承担约2340美元成本，并称美联储加息可能让情况更糟。",
+      "why_it_matters": "这是分析：把地缘冲突换算成家庭账本上的数字，是把“战争风险”接进消费和通胀数据的关键一环，这种传导往往比新闻标题本身更持久。",
+      "impact": "这是推断：若能源价格维持高位，消费支出结构会被挤压，货币政策在“压通胀”和“保增长”之间会更难兼顾。2340美元是媒体估算，不是官方统计。",
+      "evidence": "只有 MarketWatch 一篇报道，未见第二家来源，数字属媒体自主估算，属单一来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-13T03:50:00+08:00",
+      "sources": [
+        {
+          "source_id": "marketwatch",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97"
+        }
+      ]
+    },
+    {
+      "id": "bea5683b771f-04",
+      "category": "finance",
+      "headline": "美光本周财报或使其利润增速反超英伟达，登顶标普500",
+      "what_happened": "MarketWatch 12月13日报道称，在内存芯片供应持续紧张的背景下，美光可能在今年成为标普500成分股中利润增长最快的公司，超过英伟达，其季度财报将于本周四公布。",
+      "why_it_matters": "这是分析：利润增长第一名从 GPU 转向内存，是 AI 硬件瓶颈从算力转向存储和带宽的一个可观测信号，而这一信号常被以英伟达为中心的叙事盖住。",
+      "impact": "这是推断：财报结果会影响存储产业链的定价预期；若供应紧张延续，下游整机和云成本可能上升。本文不构成任何投资建议。",
+      "evidence": "只有 MarketWatch 一篇财报前瞻，属单一来源，结论取决于本周四的实际财报。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-13T23:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "marketwatch",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc"
+        }
+      ]
+    },
+    {
+      "id": "f50eb434e24a-11",
+      "category": "finance",
+      "headline": "MarketWatch：65岁以上人群的 Roth 转换税收优惠只剩约两年窗口",
+      "what_happened": "MarketWatch 12月13日刊文称，65岁以上人群进行 Roth 账户转换可享受的一项税收优惠只剩约两年时间，并认为反对转换的常见理由忽略了这项即将到期的优惠，以及未来税率的不确定性。",
+      "why_it_matters": "这是分析：这类带截止日期的税务规则变化通常不会进入宏观新闻，但对个人退休账户的长期税负影响，可能大于短期市场波动。",
+      "impact": "这是推断：临近截止期可能出现集中的转换需求；是否转换取决于个人税率、遗产安排等具体情况。本文不提供任何税务或投资建议。",
+      "evidence": "只有 MarketWatch 一篇专栏文章，属单一来源，具体条款需以官方税法文本为准，候选材料未提供。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-13T03:16:00+08:00",
+      "sources": [
+        {
+          "source_id": "marketwatch",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a"
+        }
+      ]
+    },
+    {
+      "id": "f14ee3afe28c-02",
+      "category": "tech",
+      "headline": "微软 Azure 存储故障部分恢复，约半数受影响虚拟机已复原",
+      "what_happened": "12月14日微软表示，Azure 存储基础设施故障出现明显恢复迹象，过去45分钟内约50%受影响虚拟机已恢复，SQL 数据库、MySQL 等数据平台持续改善；微软称故障可能与近期软件或配置变更有关，但具体变更和根本原因尚未确认，部分存储集群仍需人工恢复。",
+      "why_it_matters": "这是分析：能同时影响企业 IT 和航空订票等线下系统的云故障并不多见，它说明集中式云基础设施的单点风险是现实成本，而不只是理论担忧。",
+      "impact": "这是推断：受影响企业会出现业务中断和恢复排队；对云客户的直接启示是容灾和多云冗余的实际价值。根因未确认，事件仍在变化。",
+      "evidence": "36氪转引界面报道的微软官方说明；同批候选另有“靛蓝航空因微软全球服务中断取消部分航班”的报道（36氪转引新浪财经），从后果侧交叉印证，但没有独立来源确认根因。",
+      "confidence": "仍在发展",
+      "published_at": "2026-12-14T09:11:13+08:00",
+      "sources": [
+        {
+          "source_id": "36kr",
+          "source_name": "36氪",
+          "url": "https://36kr.com/newsflashes/4111379231720969?f=rss"
+        }
+      ]
+    },
+    {
+      "id": "3b351e700105-05",
+      "category": "tech",
+      "headline": "协助查获 Megaspeed 的华盛顿小机构称，芯片走私“只是冰山一角”",
+      "what_happened": "TechCrunch 12月14日报道称，一个约60人的华盛顿团队协助揭开了 Megaspeed 案，其负责人表示，芯片走私问题的规模远超外界认知。",
+      "why_it_matters": "这是分析：出口管制的实际执行环节——由谁在查、查到多深——通常不出现在政策新闻里，却决定管制的真实强度，这条提供了执行侧的一手视角。",
+      "impact": "这是推断：若执法趋严，AI 芯片的灰色流通渠道和相关服务器转售价格会先受影响，之后才反映到区域算力供给上。“规模更大”的判断来自该机构负责人自述，未经独立核实。",
+      "evidence": "只有 TechCrunch 一篇专访，属单一来源，且核心结论为受访者主张。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-14T02:46:34+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "source_name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg"
+        }
+      ]
+    },
+    {
+      "id": "83fd633c932a-10",
+      "category": "tech",
+      "headline": "商务部将德国辛德豪瑟材料公司移出出口管制管控名单",
+      "what_happened": "商务部公告称，依据《出口管制法》第十八条和《两用物项出口管制条例》第三十条等规定，对德国辛德豪瑟材料有限公司的申请经审查评估后，决定将其移出出口管制管控名单，自公布之日起实施；36氪12月14日转载。",
+      "why_it_matters": "这是分析：这是一次很低调的松绑，方向与同期中德、中欧高层互动一致（同批候选中有习近平会见德国总理默茨、会见欧洲理事会与欧盟委员会领导人的报道），说明摩擦管理正从表态走向具体清单调整。",
+      "impact": "这是推断：对该公司及其中国供应链客户是直接利好，对其他被列名企业则是可参照的先例——名单可以双向调整。但单条清单变动不代表整体管制放松。",
+      "evidence": "商务部公告原文经36氪转载，属官方一手信息；同批候选的高层会晤报道方向一致，但未直接提及该公司，因此无法交叉确认两者有直接因果关系。",
+      "confidence": "已确认",
+      "published_at": "2026-12-14T10:02:49+08:00",
+      "sources": [
+        {
+          "source_id": "36kr",
+          "source_name": "36氪",
+          "url": "https://36kr.com/newsflashes/4111429952734722?f=rss"
+        }
+      ]
+    }
+  ]
+}

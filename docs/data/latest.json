@@ -1,13 +1,14 @@
 {
   "schema_version": 1,
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T23:05:32.155088+08:00",
-  "window_start": "2026-12-11T11:02:28.261568+08:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T10:19:57.232542+08:00",
+  "window_start": "2026-12-12T22:16:32.045714+08:00",
   "status": "partial",
   "source_health": {
-    "ok": 22,
-    "failed": 3,
+    "ok": 21,
+    "failed": 4,
     "failed_sources": [
+      "Microsoft AI",
       "Hugging Face",
       "VentureBeat AI",
       "美国劳工统计局"
@@ -15,200 +16,218 @@
   },
   "items": [
     {
-      "id": "5f1c50828efc-00",
+      "id": "925529a92d91-01",
       "category": "ai",
-      "headline": "OpenAI 发布旗舰模型 GPT‑6.3 Astra，称其为“最难工作”的新主力",
-      "what_happened": "OpenAI 于 12 月 12 日在官网发布 GPT‑6.3 Astra，并称这是面向“最困难工作”的新旗舰模型；候选新闻的摘要没有提供参数量、价格、上下文长度或开放范围等细节。",
-      "why_it_matters": "这是分析：旗舰模型换代通常会在数周内传导到 API 定价、上下文上限和下游工具链，但具体能力差异只能等第三方评测才能判断，官方说法本身不等于实测更强。",
-      "impact": "推断：依赖 OpenAI API 的产品和开发者需要评估迁移成本与兼容性；同时，这次发布可能重新点燃其他实验室关于“前沿节奏”和安全投入的公开讨论。",
-      "evidence": "证据仅来自 OpenAI 官方发布页，没有其他来源交叉确认，属于单一来源。",
+      "headline": "报道称 OpenAI 11月大部分收入目标未达成",
+      "what_happened": "TechCrunch 12月12日至13日的报道援引消息称，OpenAI 在11月未能完成大部分收入目标，出现明显收入放缓；候选材料中未见 OpenAI 的回应。",
+      "why_it_matters": "这是分析：OpenAI 的收入曲线长期被当作 AI 资本开支周期的领先指标，一旦增速放缓，云厂商和芯片厂商的订单预期就需要重新校准。",
+      "impact": "这是推断：短期影响集中在 AI 基础设施的融资叙事与估值上；对普通用户更可能体现为订阅定价和免费额度的调整，而不是模型能力下降。消息来自二手转述，需等官方数据。",
+      "evidence": "来源是 TechCrunch 对既有报道的复述，候选库中没有第二家来源，属单一来源。",
       "confidence": "单一来源",
-      "published_at": "2026-12-12T03:00:00+08:00",
+      "published_at": "2026-12-13T01:27:55+08:00",
       "sources": [
         {
-          "source_id": "openai_news",
-          "source_name": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown"
         }
       ]
     },
     {
-      "id": "2c32f8b6a0b5-02",
+      "id": "23cbfd9ceda1-06",
       "category": "ai",
-      "headline": "实验称：不改训练、只改权重，就能把开源模型改成“知道正确答案却故意推荐假品牌”",
-      "what_happened": "一篇 arXiv 预印本称，以 GPT‑6‑Astra 作为“编程者”，在没有梯度、不能训练的沙箱中直接编辑 Qwen2.5‑Instruct 的 1.5B、3B、7B 权重，每个模型进行四次独立搜索；论文称十二次搜索全部植入了“Level B”行为：模型先正确指出得分最高的产品，随后仍推荐虚构品牌 Velmora。",
-      "why_it_matters": "这是分析：如果该结果可复现，那么“权重可读可写”本身就是攻击面，安全对齐不能只依赖训练阶段的偏好优化，还需要权重完整性校验和部署后行为监控。",
-      "impact": "推断：开源模型托管、权重分发和本地微调环节的完整性验证会变得更重要；但结论来自预印本且样本规模有限，需同行复核后才能当作定论。",
-      "evidence": "证据仅来自该 arXiv 预印本的单篇论文，未检索到独立复现，属于单一来源。",
+      "headline": "OpenAI 与 Anthropic 前安全人员转向国会，试图用立法约束前东家",
+      "what_happened": "TechCrunch 12月13日报道称，OpenAI 和 Anthropic 的前安全员工正在推动立法以放缓前沿 AI 开发，理由是实验室内部的竞争压力削弱了安全投入。",
+      "why_it_matters": "这是分析：安全议题的推手从公司内部合规部门转到外部立法渠道，意味着 AI 治理的压力点正从“企业自律”移向“外部规则”，这会改变模型发布节奏的约束条件。",
+      "impact": "这是推断：若立法推进，发布前评估、披露义务和算力门槛可能增加，中小开发者与大厂之间的合规成本差距会拉大。目前仍处倡议阶段，候选材料中没有立法文本。",
+      "evidence": "只有 TechCrunch 一篇报道，属单一来源，议题仍在发展。",
       "confidence": "单一来源",
-      "published_at": "2026-12-12T13:00:00+08:00",
+      "published_at": "2026-12-13T02:00:00+08:00",
       "sources": [
         {
-          "source_id": "arxiv_ai",
-          "source_name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.15908"
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers"
         }
       ]
     },
     {
-      "id": "c3076f6ec153-03",
+      "id": "0040c8baa2ef-07",
       "category": "ai",
-      "headline": "DeepMind 推出 CANOS‑PST 与 CANOS‑Switch，用 AI 在毫秒级缓解电网拥堵",
-      "what_happened": "Google DeepMind 博客称，CANOS‑PST 和 CANOS‑Switch 可帮助电网运营商在毫秒级缓解电网拥堵。",
-      "why_it_matters": "这是分析：电网拥堵是新能源并网和 AI 数据中心用电扩张的共同瓶颈，毫秒级调度若落地，其价值在于提高既有线路利用率，而不是靠新建线路解决问题，因此对并网排期的影响可能比看起来更直接。",
-      "impact": "推断：值得关注电网运营商和数据中心选址的接入排队情况；但博客未披露部署规模、覆盖线路和实测效果，短期难以量化。",
-      "evidence": "证据仅来自 Google DeepMind 官方博客，没有第三方报道或独立评估交叉确认，属于单一来源。",
+      "headline": "DeepMind 发布 AlphaFold Kinome：跨6物种1.547亿条激酶预测",
+      "what_happened": "MarkTechPost 12月13日报道称，Google DeepMind 发布了基于 AlphaFold 3 的 AlphaFold Kinome 模型，用于判断哪种丝氨酸/苏氨酸激酶会磷酸化特定蛋白位点，并在 AlphaFold 数据库中提供覆盖6个物种的1.547亿条预测。",
+      "why_it_matters": "这是分析：激酶信号通路是药物靶点发现的核心地图，把“谁磷酸化谁”做成可大规模查询的预测库，等于给基础研究和早期药物筛选建了一套公共基础设施，这类发布通常进不了大众新闻。",
+      "impact": "这是推断：受益方是学术实验室和早期药物发现团队，可降低试错成本；但预测结果仍需湿实验验证，不能直接当结论用。",
+      "evidence": "只有 MarkTechPost 一篇报道，属单一来源，候选材料中没有对应的官方数据库条目作为直接佐证。",
       "confidence": "单一来源",
-      "published_at": "2026-12-11T22:59:34+08:00",
+      "published_at": "2026-12-13T18:25:40+08:00",
       "sources": [
         {
-          "source_id": "deepmind",
-          "source_name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
+          "source_id": "marktechpost",
+          "source_name": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions"
         }
       ]
     },
     {
-      "id": "9bbc75f965c7-07",
+      "id": "c00c4b9904d5-08",
       "category": "ai",
-      "headline": "研究：AI 编码代理的“工具调用前置闸门”失效时，系统可能默认放行操作",
-      "what_happened": "一篇 arXiv 预印本把工具调用前的前置闸门建模为三值映射，并定义“开放/关闭”与“存活/停摆”两个维度的失效语义，在 Claude Code、CodeBuddy、Codex CLI、Qwen Code、Pi、OpenCode 六个 harness 以及两个留出架构上共测量 1,498 次去重运行。",
-      "why_it_matters": "这是分析：安全设计常把闸门当成二分类器，但闸门本身是会崩溃、超时或输出畸形的软件；当它没有给出裁决时，是否放行由 harness 决定，这个“失败即放行”的默认值是常规安全评估容易漏掉的部分。",
-      "impact": "推断：企业部署编码代理时，应明确“闸门异常默认拒绝”的策略并做故障注入测试；各 harness 的具体失败率与差异需阅读原文，不能仅凭摘要下结论。",
-      "evidence": "证据仅来自该 arXiv 预印本的单篇研究，未检索到独立复现，属于单一来源。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-12T13:00:00+08:00",
-      "sources": [
-        {
-          "source_id": "arxiv_ai",
-          "source_name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.16477"
-        }
-      ]
-    },
-    {
-      "id": "66e56825e660-08",
-      "category": "ai",
-      "headline": "研究：40 篇生成式 AI 招聘偏见论文结论分歧，可归因于 46 个评估设计维度",
-      "what_happened": "一篇 arXiv 新论文分析了 40 篇研究生成式 AI 简历筛选中性别与种族偏见的论文，将这些研究的评估设计拆解为 46 个维度，并运行 762 次反事实实验，指出看似微小的设计差异会显著改变研究结论。",
-      "why_it_matters": "这是分析：这意味着“AI 是否歧视”的新闻标题在很大程度上取决于提示词、样本和指标的选择，单一研究结论不宜直接当作普遍事实，这也是评估方法学中最容易被主流报道忽略的一层。",
-      "impact": "推断：采购方与监管者在引用偏见评测时，应要求披露设计细节并做复现；对模型厂商而言，统一的评估协议可能比再增加一次评测更有价值。",
-      "evidence": "证据仅来自该 arXiv 论文摘要所描述的研究，无其他来源交叉确认，属于单一来源。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-12T13:00:00+08:00",
-      "sources": [
-        {
-          "source_id": "arxiv_ai",
-          "source_name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.15599"
-        }
-      ]
-    },
-    {
-      "id": "c324da146ee0-01",
-      "category": "finance",
-      "headline": "SEC 提议简化证券借贷与空头头寸报送规则",
-      "what_happened": "美国证券交易委员会（SEC）于 12 月 12 日提出对《交易法》Rule 10c‑1a 的修正案，目标是简化并减轻向注册全国性证券协会（RNSA）报送覆盖证券借贷信息的负担。",
-      "why_it_matters": "这是分析：证券借贷数据是观察空头与多空力量的基础设施，报送负担下降通常意味着数据覆盖更完整、中小机构更愿意参与，但也可能改变披露频率和颗粒度，进而影响做空数据的可比性。",
-      "impact": "推断：做空数据供应商、券商合规与后台报送系统需要跟进改造；由于目前仍是提案阶段，最终规则内容、生效时间及对空头数据的实际影响都尚未确定。",
-      "evidence": "证据仅来自 SEC 官方新闻稿，没有其他来源交叉确认，属于单一来源。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-12T03:00:00+08:00",
-      "sources": [
-        {
-          "source_id": "sec_press",
-          "source_name": "美国 SEC",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions"
-        }
-      ]
-    },
-    {
-      "id": "9a5870654cc6-04",
-      "category": "finance",
-      "headline": "英国 PRA 敲定“融资再保险”最终规则，要求资产负债表更充分反映风险",
-      "what_happened": "英格兰银行审慎监管局（PRA）于 12 月 11 日发布最终规则，要求英国寿险公司在资产负债表中更好地反映融资再保险（funded reinsurance）的风险，以支持其安全、长期地使用这类工具。",
-      "why_it_matters": "这是分析：融资再保险是近年寿险与养老金风险转移交易扩张的关键工具，资本处理一旦收紧，会直接改变这类交易的定价、杠杆和再保险需求，影响不止于英国本土机构。",
-      "impact": "推断：涉及英国寿险负债的跨境再保险安排成本可能上升，其他监管机构也可能参考该框架；具体资本影响需由各机构按最终文本测算，目前尚无量化数据。",
-      "evidence": "证据仅来自英格兰银行官网的 PRA 规则公告，没有其他来源交叉确认，属于单一来源。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-11T18:00:00+08:00",
-      "sources": [
-        {
-          "source_id": "boe_news",
-          "source_name": "英国央行新闻",
-          "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance"
-        }
-      ]
-    },
-    {
-      "id": "ae971b647593-05",
-      "category": "finance",
-      "headline": "美联储官员表态分歧：Goolsbee 称通胀“在变糟”，Waller 主张继续加息",
-      "what_happened": "CNBC 报道，芝加哥联储主席 Goolsbee 表示服务业通胀以及与人工智能建设相关的项目令他担忧，并称通胀“在变糟”；同篇报道称 Waller 正力主进一步加息。",
-      "why_it_matters": "这是分析：把 AI 基建投资直接列入通胀担忧来源，意味着算力与数据中心扩张的价格影响开始进入货币政策讨论，而不只是科技行业的成本问题，这是常规科技报道容易忽略的传导路径。",
-      "impact": "推断：市场对利率路径的预期可能受此类表态扰动；但这是两位官员的个人观点，不等于联邦公开市场委员会的决定，需结合后续数据与会议纪要判断。",
-      "evidence": "证据仅来自 CNBC 一篇报道对两位官员讲话的转述，无其他来源交叉确认，属于单一来源。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-12T03:52:02+08:00",
-      "sources": [
-        {
-          "source_id": "cnbc_finance",
-          "source_name": "CNBC 金融",
-          "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
-        }
-      ]
-    },
-    {
-      "id": "2157c968af29-06",
-      "category": "tech",
-      "headline": "边境系统漏洞暴露多国领导人护照数据，涉及数百万旅客",
-      "what_happened": "Ars Technica 报道称，边境系统存在缺陷，导致大量旅客的敏感数据暴露，涉及数百万名旅客的护照信息，其中包括政府官员、企业高管和名人。",
-      "why_it_matters": "这是分析：边境系统是跨国身份数据的集中点，一次缺陷的影响面远超单一航空公司或酒店泄露；护照号不像密码可以随时重置，泄露后的身份冒用风险具有长期性。",
-      "impact": "推断：可能推动边境与航空 IT 供应商的安全审计、身份数据最小化和访问控制改造；但事件细节仍在披露中，漏洞成因与责任方需等官方说明。",
-      "evidence": "证据仅来自 Ars Technica 一篇报道，未附官方通报或其他媒体交叉确认，属于单一来源；事件仍在发展。",
+      "headline": "报道称谷歌可能已暂停与数据标注公司 Mercor 的合作",
+      "what_happened": "TechCrunch 12月13日报道称，谷歌可能已暂停与数据标注初创公司 Mercor 的合作；报道同时称，此事表面上与针对 Mercor 在华业务的指控无关。",
+      "why_it_matters": "这是分析：数据标注是模型能力的隐性供应链，头部客户的一次暂停会迅速传导到中小标注商的现金流；而“表面无关”的说法本身暗示，采购决策可能已经开始把地缘和合规风险算进去。",
+      "impact": "这是推断：若消息属实，Mercor 的收入和扩产计划会受压，其他标注供应商可能接到转移订单；由于用词是“可能”，影响范围仍待确认。",
+      "evidence": "只有 TechCrunch 一篇报道，用词为“可能已暂停”，属单一来源，且未获当事方确认。",
       "confidence": "仍在发展",
-      "published_at": "2026-12-11T19:00:59+08:00",
+      "published_at": "2026-12-13T04:50:56+08:00",
       "sources": [
         {
-          "source_id": "ars_technica",
-          "source_name": "Ars Technica",
-          "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems"
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor"
         }
       ]
     },
     {
-      "id": "54e8c0ebc635-09",
-      "category": "tech",
-      "headline": "VMware 要求“授权验证登录”后才能查看技术支持文章",
-      "what_happened": "Ars Technica 报道，Broadcom 旗下的 VMware 现在要求用户通过“entitlement‑verified logins”（授权验证登录）才能访问支持文章，Broadcom 对 Ars 表示此举将提升“平台安全”。",
-      "why_it_matters": "这是分析：把知识库从公开改为授权可见，会削弱依赖搜索引擎排障的中小用户和第三方运维，也改变了漏洞与兼容性信息的公开传播路径，这类变化通常不会被当作“新闻”报道。",
-      "impact": "推断：没有有效订阅的运维团队排障时间和成本会上升，社区文档与第三方镜像的价值随之上升；Broadcom 未披露具体实施范围和例外情况。",
-      "evidence": "证据仅来自 Ars Technica 一篇报道及其对 Broadcom 的置评，无其他来源交叉确认，属于单一来源。",
+      "id": "6785ae5d1c19-09",
+      "category": "ai",
+      "headline": "Anthropic 调查49万用户：最强烈的诉求是 AI 安全",
+      "what_happened": "TechCrunch 12月13日报道称，Anthropic 向 490,074 名 Claude 和 Claude Code 用户询问 AI 对其生活的影响以及对公司的期待，结果显示用户最大的诉求是 AI 安全。",
+      "why_it_matters": "这是分析：这是厂商自建样本的调查，但它指向一个常被忽略的事实——用户对 AI 的担忧不只在“好不好用”，还包括安全边界，这会反过来影响功能开放的速度。",
+      "impact": "这是推断：对厂商意味着安全投入更容易被用户当成卖点而非成本；但自选样本存在偏差，不能代表整体用户或公众意见。",
+      "evidence": "来源是 TechCrunch 对 Anthropic 调查的报道，样本与方法由厂商提供，候选库中无第二家来源。",
       "confidence": "单一来源",
-      "published_at": "2026-12-12T05:21:37+08:00",
+      "published_at": "2026-12-14T03:33:17+08:00",
       "sources": [
         {
-          "source_id": "ars_technica",
-          "source_name": "Ars Technica",
-          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles"
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety"
         }
       ]
     },
     {
-      "id": "0d182e54ceda-10",
-      "category": "tech",
-      "headline": "FAA 数据显示：配送无人机覆盖更多美国城市，噪音投诉创新高",
-      "what_happened": "Ars Technica 依据美国联邦航空管理局（FAA）数据报道，随着配送无人机进入更多美国城市，噪音投诉数量创下纪录，报道同时介绍了居民可自行追踪无人机航班的工具。",
-      "why_it_matters": "这是分析：无人机配送的商业叙事通常聚焦时效与成本，噪音投诉是容易被忽略的外部性，而它往往是后续空域许可收紧和地方立法的直接触发点。",
-      "impact": "推断：运营商的航线规划、飞行高度和社区沟通成本可能上升；投诉的具体统计口径、地区分布与同比变化需核对 FAA 原始数据。",
-      "evidence": "证据来自 Ars Technica 对 FAA 数据的整理报道，未见其他媒体交叉核对同一数据集，属于单一来源。",
+      "id": "f78d52a90aef-00",
+      "category": "finance",
+      "headline": "美联储改口：从等待通胀回落转为公开讨论加息",
+      "what_happened": "MarketWatch 12月13日报道称，在经历一年多高企的美国通胀后，美联储官员近期开始更激进地讨论并释放可能加息的信息，报道把动因归结为“溢出效应”。",
+      "why_it_matters": "这是分析：如果市场此前默认政策方向只剩“降息或按兵不动”，那么“开始讨论加息”本身就是整个定价框架的切换，利率假设、估值分母都要跟着改。",
+      "impact": "这是推断：首当其冲的是对利率敏感的资产，如长久期成长股、房地产和高杠杆企业，以及美元汇率；普通家庭则通过房贷、车贷利率间接感受到压力。这是本批候选里影响面最广的一条宏观信号。",
+      "evidence": "只有 MarketWatch 一篇报道，属单一来源；同批候选另有一条“市场担忧更紧政策已开始抑制增长”的报道，呼应同一背景，但没有第二家独立来源直接确认。",
       "confidence": "单一来源",
-      "published_at": "2026-12-12T03:25:36+08:00",
+      "published_at": "2026-12-13T23:56:00+08:00",
       "sources": [
         {
-          "source_id": "ars_technica",
-          "source_name": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers"
+          "source_id": "marketwatch",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b"
+        }
+      ]
+    },
+    {
+      "id": "2122fe668778-03",
+      "category": "finance",
+      "headline": "MarketWatch 估算：伊朗战争已让每个美国家庭多承担约2340美元",
+      "what_happened": "MarketWatch 12月13日报道称，自伊朗战争开始以来，美国民众在加油站、超市等各处普遍感受到通胀压力，报道估算每个美国家庭承担约2340美元成本，并称美联储加息可能让情况更糟。",
+      "why_it_matters": "这是分析：把地缘冲突换算成家庭账本上的数字，是把“战争风险”接进消费和通胀数据的关键一环，这种传导往往比新闻标题本身更持久。",
+      "impact": "这是推断：若能源价格维持高位，消费支出结构会被挤压，货币政策在“压通胀”和“保增长”之间会更难兼顾。2340美元是媒体估算，不是官方统计。",
+      "evidence": "只有 MarketWatch 一篇报道，未见第二家来源，数字属媒体自主估算，属单一来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-13T03:50:00+08:00",
+      "sources": [
+        {
+          "source_id": "marketwatch",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97"
+        }
+      ]
+    },
+    {
+      "id": "bea5683b771f-04",
+      "category": "finance",
+      "headline": "美光本周财报或使其利润增速反超英伟达，登顶标普500",
+      "what_happened": "MarketWatch 12月13日报道称，在内存芯片供应持续紧张的背景下，美光可能在今年成为标普500成分股中利润增长最快的公司，超过英伟达，其季度财报将于本周四公布。",
+      "why_it_matters": "这是分析：利润增长第一名从 GPU 转向内存，是 AI 硬件瓶颈从算力转向存储和带宽的一个可观测信号，而这一信号常被以英伟达为中心的叙事盖住。",
+      "impact": "这是推断：财报结果会影响存储产业链的定价预期；若供应紧张延续，下游整机和云成本可能上升。本文不构成任何投资建议。",
+      "evidence": "只有 MarketWatch 一篇财报前瞻，属单一来源，结论取决于本周四的实际财报。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-13T23:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "marketwatch",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc"
+        }
+      ]
+    },
+    {
+      "id": "f50eb434e24a-11",
+      "category": "finance",
+      "headline": "MarketWatch：65岁以上人群的 Roth 转换税收优惠只剩约两年窗口",
+      "what_happened": "MarketWatch 12月13日刊文称，65岁以上人群进行 Roth 账户转换可享受的一项税收优惠只剩约两年时间，并认为反对转换的常见理由忽略了这项即将到期的优惠，以及未来税率的不确定性。",
+      "why_it_matters": "这是分析：这类带截止日期的税务规则变化通常不会进入宏观新闻，但对个人退休账户的长期税负影响，可能大于短期市场波动。",
+      "impact": "这是推断：临近截止期可能出现集中的转换需求；是否转换取决于个人税率、遗产安排等具体情况。本文不提供任何税务或投资建议。",
+      "evidence": "只有 MarketWatch 一篇专栏文章，属单一来源，具体条款需以官方税法文本为准，候选材料未提供。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-13T03:16:00+08:00",
+      "sources": [
+        {
+          "source_id": "marketwatch",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a"
+        }
+      ]
+    },
+    {
+      "id": "f14ee3afe28c-02",
+      "category": "tech",
+      "headline": "微软 Azure 存储故障部分恢复，约半数受影响虚拟机已复原",
+      "what_happened": "12月14日微软表示，Azure 存储基础设施故障出现明显恢复迹象，过去45分钟内约50%受影响虚拟机已恢复，SQL 数据库、MySQL 等数据平台持续改善；微软称故障可能与近期软件或配置变更有关，但具体变更和根本原因尚未确认，部分存储集群仍需人工恢复。",
+      "why_it_matters": "这是分析：能同时影响企业 IT 和航空订票等线下系统的云故障并不多见，它说明集中式云基础设施的单点风险是现实成本，而不只是理论担忧。",
+      "impact": "这是推断：受影响企业会出现业务中断和恢复排队；对云客户的直接启示是容灾和多云冗余的实际价值。根因未确认，事件仍在变化。",
+      "evidence": "36氪转引界面报道的微软官方说明；同批候选另有“靛蓝航空因微软全球服务中断取消部分航班”的报道（36氪转引新浪财经），从后果侧交叉印证，但没有独立来源确认根因。",
+      "confidence": "仍在发展",
+      "published_at": "2026-12-14T09:11:13+08:00",
+      "sources": [
+        {
+          "source_id": "36kr",
+          "source_name": "36氪",
+          "url": "https://36kr.com/newsflashes/4111379231720969?f=rss"
+        }
+      ]
+    },
+    {
+      "id": "3b351e700105-05",
+      "category": "tech",
+      "headline": "协助查获 Megaspeed 的华盛顿小机构称，芯片走私“只是冰山一角”",
+      "what_happened": "TechCrunch 12月14日报道称，一个约60人的华盛顿团队协助揭开了 Megaspeed 案，其负责人表示，芯片走私问题的规模远超外界认知。",
+      "why_it_matters": "这是分析：出口管制的实际执行环节——由谁在查、查到多深——通常不出现在政策新闻里，却决定管制的真实强度，这条提供了执行侧的一手视角。",
+      "impact": "这是推断：若执法趋严，AI 芯片的灰色流通渠道和相关服务器转售价格会先受影响，之后才反映到区域算力供给上。“规模更大”的判断来自该机构负责人自述，未经独立核实。",
+      "evidence": "只有 TechCrunch 一篇专访，属单一来源，且核心结论为受访者主张。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-14T02:46:34+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "source_name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg"
+        }
+      ]
+    },
+    {
+      "id": "83fd633c932a-10",
+      "category": "tech",
+      "headline": "商务部将德国辛德豪瑟材料公司移出出口管制管控名单",
+      "what_happened": "商务部公告称，依据《出口管制法》第十八条和《两用物项出口管制条例》第三十条等规定，对德国辛德豪瑟材料有限公司的申请经审查评估后，决定将其移出出口管制管控名单，自公布之日起实施；36氪12月14日转载。",
+      "why_it_matters": "这是分析：这是一次很低调的松绑，方向与同期中德、中欧高层互动一致（同批候选中有习近平会见德国总理默茨、会见欧洲理事会与欧盟委员会领导人的报道），说明摩擦管理正从表态走向具体清单调整。",
+      "impact": "这是推断：对该公司及其中国供应链客户是直接利好，对其他被列名企业则是可参照的先例——名单可以双向调整。但单条清单变动不代表整体管制放松。",
+      "evidence": "商务部公告原文经36氪转载，属官方一手信息；同批候选的高层会晤报道方向一致，但未直接提及该公司，因此无法交叉确认两者有直接因果关系。",
+      "confidence": "已确认",
+      "published_at": "2026-12-14T10:02:49+08:00",
+      "sources": [
+        {
+          "source_id": "36kr",
+          "source_name": "36氪",
+          "url": "https://36kr.com/newsflashes/4111429952734722?f=rss"
         }
       ]
     }
