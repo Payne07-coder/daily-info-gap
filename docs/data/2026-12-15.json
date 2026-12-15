@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T16:24:20.063374+08:00",
+  "window_start": "2026-12-14T04:21:12.426499+08:00",
+  "status": "partial",
+  "source_health": {
+    "ok": 22,
+    "failed": 3,
+    "failed_sources": [
+      "Hugging Face",
+      "VentureBeat AI",
+      "美国劳工统计局"
+    ]
+  },
+  "items": [
+    {
+      "id": "efb8f6dd0b65-02",
+      "category": "ai",
+      "headline": "OpenAI推出让ChatGPT操作Mac的Skydive",
+      "what_happened": "OpenAI发布Skydive，并称其可让ChatGPT实时查看和操作Mac，用户可通过键入或语音指令引导其工作；TechCrunch也报道了其语音控制电脑功能。",
+      "why_it_matters": "分析：电脑操作能力把AI助手的用途从回答问题扩展到直接完成任务。",
+      "impact": "影响推断：若能够稳定运行，权限管理、误操作责任和人工接管能力将成为实际采用的前提。",
+      "evidence": "OpenAI官方发布与TechCrunch报道对Skydive的推出及电脑操作能力形成交叉确认。",
+      "confidence": "已确认",
+      "published_at": "2026-12-15T02:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "openai_news",
+          "source_name": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive"
+        }
+      ]
+    },
+    {
+      "id": "bfcc9eeae18a-03",
+      "category": "ai",
+      "headline": "谷歌向多国用户推出新的Gemini代理",
+      "what_happened": "TechCrunch报道，谷歌新的Gemini代理已向美国、加拿大、澳大利亚和韩国用户开放；Ars Technica报道，免费Gemini Agent当日起在应用中分阶段推出，并可在移动端、网页、macOS和Windows之间使用连续对话。",
+      "why_it_matters": "分析：代理进入消费级助手入口后，竞争重点会从回答质量转向跨设备和跨应用执行任务的能力。",
+      "impact": "影响推断：采用范围扩大也可能放大对应用权限、隐私和误操作控制的需求。",
+      "evidence": "TechCrunch AI与Ars Technica分别报道了Gemini代理的开放和分阶段推出，形成交叉确认；地区与平台细节分别来自两家报道。",
+      "confidence": "已确认",
+      "published_at": "2026-12-15T01:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct"
+        }
+      ]
+    },
+    {
+      "id": "89cf0b7b92c5-04",
+      "category": "ai",
+      "headline": "DeepSeek更新开放模型，增加电脑操作与并行工具调用",
+      "what_happened": "MarkTechPost报道，DeepSeek发布MIT许可的V4.1-Flash-1214，新增桌面电脑使用和并行工具调用，Terminal-Bench 4.1得分由39.2升至61.1，API价格不变。",
+      "why_it_matters": "分析：若报道所述能力与价格维持，开放模型将在代理任务上对闭源产品形成更强的价格与能力竞争。",
+      "impact": "影响推断：企业可采用低成本模型处理更多自动化任务，但实际部署效果仍取决于独立复现和可靠性数据。",
+      "evidence": "证据来自MarkTechPost单一来源报道，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-15T02:23:33+08:00",
+      "sources": [
+        {
+          "source_id": "marktechpost",
+          "source_name": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use"
+        }
+      ]
+    },
+    {
+      "id": "f8433a991779-06",
+      "category": "ai",
+      "headline": "Perplexity以350亿美元估值融资，英伟达参与",
+      "what_happened": "TechCrunch报道，Perplexity以350亿美元估值完成融资，英伟达参与，并称其转向企业AI的策略正在奏效。",
+      "why_it_matters": "分析：估值与英伟达参与是资本市场对企业AI需求及搜索产品转型的可见信号。",
+      "impact": "影响推断：新增资本可能支持企业产品扩张，使搜索与AI代理市场的竞争更激烈；融资金额和资金用途未披露。",
+      "evidence": "证据来自TechCrunch单一来源报道，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-15T04:41:52+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia"
+        }
+      ]
+    },
+    {
+      "id": "7152342eedcb-11",
+      "category": "ai",
+      "headline": "OpenAI称将以人类指导约束AI研究，不追求完全递归自我改进",
+      "what_happened": "OpenAI发布文章，概述其计划让AI研究继续接受人类指导，并表示不会追求完全递归自我改进。",
+      "why_it_matters": "分析：这是前沿模型公司对研究自主边界的公开承诺，涉及AI能力提升由谁控制。",
+      "impact": "影响推断：若承诺转化为可检查的研发约束，可能影响其模型演进节奏；仅凭公司自述尚不足以验证执行情况。",
+      "evidence": "证据来自OpenAI官方文章单一来源，候选材料中没有独立来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-14T20:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "openai_news",
+          "source_name": "OpenAI",
+          "url": "https://openai.com/index/preserving-human-understanding"
+        }
+      ]
+    },
+    {
+      "id": "6cbc663f4f99-00",
+      "category": "finance",
+      "headline": "中国11月关键经济指标低于预期，投资下滑延续",
+      "what_happened": "CNBC报道，中国11月多项关键经济指标低于预期，投资下滑延续。",
+      "why_it_matters": "分析：投资与内需偏弱若持续，可能拖累企业营收、就业和整体增长动能。",
+      "impact": "影响推断：政策进一步加码的必要性可能上升，但候选材料未提供具体政策安排。",
+      "evidence": "证据来自CNBC单一来源报道，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-15T11:30:00+08:00",
+      "sources": [
+        {
+          "source_id": "cnbc_finance",
+          "source_name": "CNBC 金融",
+          "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+        }
+      ]
+    },
+    {
+      "id": "fbc3352b2249-01",
+      "category": "finance",
+      "headline": "甲骨文业绩超预期，并获谷歌、Meta新云合同",
+      "what_happened": "MarketWatch报道，甲骨文业绩超出预期并宣布与谷歌、Meta达成新的云合同后，股价上涨。",
+      "why_it_matters": "分析：云合同和业绩表现比单纯扩建计划更能检验AI基础设施需求是否已转化为订单。",
+      "impact": "影响推断：若合同顺利转化为收入，可能支撑甲骨文继续扩建AI基础设施；候选未披露合同金额，现金回收节奏仍不明确。",
+      "evidence": "MarketWatch单一来源报道了股价反应和谷歌、Meta合同细节；TechCrunch也报道了甲骨文业绩及AI扩建资金安排，但未确认上述合同细节。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-15T05:30:00+08:00",
+      "sources": [
+        {
+          "source_id": "marketwatch",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981"
+        }
+      ]
+    },
+    {
+      "id": "3b5a0aeda3a1-08",
+      "category": "finance",
+      "headline": "圣路易斯联储主席称可能还需“几次”加息",
+      "what_happened": "CNBC报道，圣路易斯联储主席Musalem表示，为控制通胀可能还需要“几次”加息。",
+      "why_it_matters": "分析：地区联储主席的公开立场会影响市场对利率路径的讨论，但个人观点不等于货币政策委员会决议。",
+      "impact": "影响推断：若更多官员表达类似立场，市场对进一步加息的预期可能上升，并推高融资成本；候选未显示其他官员确认。",
+      "evidence": "证据来自CNBC单一来源采访报道，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-14T22:31:33+08:00",
+      "sources": [
+        {
+          "source_id": "cnbc_finance",
+          "source_name": "CNBC 金融",
+          "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+        }
+      ]
+    },
+    {
+      "id": "cfd1d93912b2-09",
+      "category": "finance",
+      "headline": "美国24州寻求阻止CFTC预测市场新规",
+      "what_happened": "CNBC报道，由24个州组成的联盟寻求阻止联邦监管机构针对预测市场的新规；美国商品期货交易委员会本月早些时候完成了该规则。",
+      "why_it_matters": "分析：联邦与州围绕预测市场权限的冲突，会增加运营者和用户面临的监管不确定性。",
+      "impact": "影响推断：若诉讼推进，预测市场可能面临不同州规则并行或业务受阻；结果尚不可知。",
+      "evidence": "证据来自CNBC单一来源报道，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-15T08:06:26+08:00",
+      "sources": [
+        {
+          "source_id": "cnbc_finance",
+          "source_name": "CNBC 金融",
+          "url": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html"
+        }
+      ]
+    },
+    {
+      "id": "00e33d7f79f0-05",
+      "category": "tech",
+      "headline": "新一轮攻击波及数十个美国政府网站",
+      "what_happened": "TechCrunch报道，新一轮网络攻击波及数十个美国政府网站；报道援引研究人员称，微软网页服务器中新发现的漏洞使易受攻击的站点可被入侵，并有数百套系统暴露。",
+      "why_it_matters": "分析：政府网站的公网漏洞会直接影响公共服务和敏感信息保护；报道标题所称AI主导的具体作用在候选中没有展开。",
+      "impact": "影响推断：若漏洞继续被利用，未及时修补的机构可能面临网站篡改、服务中断或数据暴露；候选未确认已发生数据泄露。",
+      "evidence": "证据来自TechCrunch单一来源报道，候选材料中没有其他来源交叉确认，且事件仍在发展。",
+      "confidence": "仍在发展",
+      "published_at": "2026-12-15T00:38:52+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "source_name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites"
+        }
+      ]
+    },
+    {
+      "id": "954000fdffb6-07",
+      "category": "tech",
+      "headline": "Kodiak在得州公共高速开展无安全员商业货运",
+      "what_happened": "TechCrunch报道，Kodiak AI的无人驾驶重型卡车正在得克萨斯州一段公共高速公路上每天为宜家运输货物，车内没有人类安全员。",
+      "why_it_matters": "分析：在公共道路上无安全员运输商业货物，意味着自动驾驶卡车从测试迈向了实际运营。",
+      "impact": "影响推断：若运营能够持续并扩大，可能改变物流成本和卡车运输岗位；候选未提供规模、事故记录及长期运行数据。",
+      "evidence": "证据来自TechCrunch单一来源报道，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-15T07:13:28+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "source_name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways"
+        }
+      ]
+    },
+    {
+      "id": "0ef542086609-10",
+      "category": "tech",
+      "headline": "LG Innotek投资逾1万亿韩元扩建服务器用FC-BGA基板产能",
+      "what_happened": "据36氪援引韩国交易所公告，LG Innotek董事会批准投资1.0492万亿韩元，扩建FC-BGA生产设施，以提升服务器和网络设备用高性能基板产能。",
+      "why_it_matters": "分析：FC-BGA是高性能芯片的重要封装材料，上游扩产会影响未来服务器基板的供给能力。",
+      "impact": "影响推断：若项目按期投产，可能缓解高性能基板供应紧张；候选未披露开工和投产时间。",
+      "evidence": "证据来自36氪对交易所公告的单一来源转述，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-15T16:17:10+08:00",
+      "sources": [
+        {
+          "source_id": "36kr",
+          "source_name": "36氪",
+          "url": "https://36kr.com/newsflashes/4113213531227913?f=rss"
+        }
+      ]
+    }
+  ]
+}
