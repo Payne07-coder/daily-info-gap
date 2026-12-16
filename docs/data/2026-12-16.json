@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T11:03:52.851328+08:00",
+  "window_start": "2026-12-14T22:59:48.873700+08:00",
+  "status": "partial",
+  "source_health": {
+    "ok": 22,
+    "failed": 3,
+    "failed_sources": [
+      "Hugging Face",
+      "VentureBeat AI",
+      "美国劳工统计局"
+    ]
+  },
+  "items": [
+    {
+      "id": "02e16a99eaab-02",
+      "category": "ai",
+      "headline": "Allstate称大规模技术故障由AI驱动的网络攻击造成",
+      "what_happened": "据TechCrunch报道，Allstate表示，其大规模技术故障由AI驱动的网络攻击造成；公司仍在调查事件范围和影响，并称预计不会造成重大财务影响。",
+      "why_it_matters": "分析：若调查确认这一归因，说明AI相关网络攻击可能已从生成恶意内容延伸到破坏企业核心运营，具体技术机制仍需核验。",
+      "impact": "推断：保险公司可能面临更高的网络防护、服务连续性和监管审查压力；公司目前预计财务冲击不重大，最终范围仍未确定。",
+      "evidence": "证据仅来自TechCrunch的单一报道，公司调查仍在进行，属于仍在发展，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-16T07:48:41+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks"
+        }
+      ]
+    },
+    {
+      "id": "54469d6b7d1c-07",
+      "category": "ai",
+      "headline": "英国CMA要求WhatsApp在调查期间允许竞争对手AI代理接入",
+      "what_happened": "据TechCrunch报道，英国竞争与市场管理局表示，在调查继续期间，Meta必须允许竞争对手的AI代理接入WhatsApp；此前WhatsApp阻止了Instinct。",
+      "why_it_matters": "分析：即时通信平台可能成为AI代理触达用户的重要入口，允许或阻止第三方代理直接关系到竞争与平台控制权。",
+      "impact": "推断：若这一要求持续，可能为第三方AI助手打开分发渠道，并促使其他平台面对类似互操作要求；最终措施仍可能变化。",
+      "evidence": "证据仅来自TechCrunch的单一报道，调查仍在进行，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-15T20:41:58+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct"
+        }
+      ]
+    },
+    {
+      "id": "cad76d201c17-08",
+      "category": "ai",
+      "headline": "OpenAI称GPT-6 Cyber评估发现部分NGINX HTTP/2漏洞可能更易被稳定利用",
+      "what_happened": "据OpenAI官方文章，其使用GPT-6 Cyber和动态怪异机编程评估NGINX的HTTP/2漏洞，并称部分漏洞可能比此前认为的更可靠地被利用。",
+      "why_it_matters": "分析：如果AI能更系统地找到可重复利用的漏洞，攻击者的研究成本可能下降，防守方按过去经验判断风险可能低估更新优先级。",
+      "impact": "推断：漏洞严重性评估和补丁优先级可能更需要独立复现及实际利用条件验证；这仍是模型厂商自述，不能视为已获外部确认的利用结果。",
+      "evidence": "证据来自OpenAI官方文章，属于厂商自述，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-16T02:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "openai_news",
+          "source_name": "OpenAI",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming"
+        }
+      ]
+    },
+    {
+      "id": "31ec30bee427-09",
+      "category": "ai",
+      "headline": "报道称新型攻击针对编程智能体，通过篡改配置文件运作",
+      "what_happened": "据TechCrunch报道，一种新的网络攻击以编程智能体为目标：这种病毒通过篡改目标的配置文件运作，而这些文件会在智能体每次启动会话时被读取。",
+      "why_it_matters": "分析：由于配置文件会在每次会话时被读取，一次篡改可能在后续会话反复生效，风险不限于单次代码建议。",
+      "impact": "推断：开发团队可能需要把智能体配置纳入安全管理、审查其改动并隔离高权限会话；现有材料未披露影响范围或是否已有受害者。",
+      "evidence": "证据仅来自TechCrunch的单一报道，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-16T04:49:47+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents"
+        }
+      ]
+    },
+    {
+      "id": "4c8f3b9ab7b2-11",
+      "category": "ai",
+      "headline": "OpenAI案例称Meesho用AI放行低风险拉取请求，高风险改动仍交人工",
+      "what_happened": "OpenAI官方客户案例称，Meesho使用GPT-6.1 Sol和Codex SDK构建代码审查系统，用于清理低风险拉取请求、检查已证实的缺陷，并把更高风险的改动交给人工审查。",
+      "why_it_matters": "分析：这比代码补全更接近把部分审查决定权交给AI：低风险改动自动放行，人工集中处理高风险异常，可能改变软件团队的审查分工。",
+      "impact": "推断：在高频提交的团队中，这类系统可能缩短低风险改动的等待时间，但收益取决于误放行率和审计可追溯性；供应商案例未提供独立效果数据。",
+      "evidence": "证据仅来自OpenAI官方客户案例文章，属于供应商自述，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-15T16:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "openai_news",
+          "source_name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+        }
+      ]
+    },
+    {
+      "id": "59aca0e6b167-00",
+      "category": "finance",
+      "headline": "纽约联储主席威廉姆斯称通胀料继续回落，但央行仍需加息",
+      "what_happened": "据CNBC金融报道，威廉姆斯表示，他有信心通胀将继续回落，但认为央行需要继续加息；报道标题还称，他提到了AI的影响。",
+      "why_it_matters": "分析：如果这一表态代表政策讨论方向，利率可能在更长时间内维持高位，AI对通胀和生产率的影响也会进入货币政策争论。",
+      "impact": "推断：更高的利率路径预期可能推升融资成本、压制高估值资产；实际结果仍取决于后续政策决定，报道也没有量化AI的作用。",
+      "evidence": "证据仅来自CNBC金融的单一报道，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-16T04:34:26+08:00",
+      "sources": [
+        {
+          "source_id": "cnbc_finance",
+          "source_name": "CNBC 金融",
+          "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+        }
+      ]
+    },
+    {
+      "id": "6492b9805ff2-01",
+      "category": "finance",
+      "headline": "报道称英伟达股价不到50个交易日累计腰斩",
+      "what_happened": "据MarketWatch报道，英伟达股价在不到50个交易日内累计下跌50%；报道同时称，分析师认为未来一段时间可能仍然艰难。",
+      "why_it_matters": "分析：如此幅度的回撤可能反映市场正在重估AI相关盈利、资本开支和风险偏好，其影响可能不限于一家公司。",
+      "impact": "推断：若跌势持续，估值压力可能通过融资条件和资本开支预期向更广泛的科技与金融市场传导。",
+      "evidence": "证据仅来自MarketWatch的单一报道，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-16T09:35:00+08:00",
+      "sources": [
+        {
+          "source_id": "marketwatch",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437"
+        }
+      ]
+    },
+    {
+      "id": "cfd1d93912b2-05",
+      "category": "finance",
+      "headline": "24州寻求阻止CFTC预测市场规则，州方指其越权监管体育博彩",
+      "what_happened": "据CNBC金融和Ars Technica分别报道，美国24个州组成联盟，寻求阻止CFTC本月早些时候最终确定的预测市场规则；州方认为该机构不能借规则接管体育博彩监管。",
+      "why_it_matters": "分析：争议涉及联邦预测市场监管权与州体育博彩监管的边界，结果将影响预测市场能否在统一联邦框架下提供体育类合约。",
+      "impact": "推断：若州方成功阻止规则，相关业务将面临更大的州级合规不确定性；若规则维持，州博彩监管的范围可能被重新划定。",
+      "evidence": "CNBC金融与Ars Technica分别报道了24州挑战CFTC预测市场规则，二者构成跨来源确认，但案件结果尚未确定。",
+      "confidence": "仍在发展",
+      "published_at": "2026-12-15T08:06:26+08:00",
+      "sources": [
+        {
+          "source_id": "cnbc_finance",
+          "source_name": "CNBC 金融",
+          "url": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html"
+        }
+      ]
+    },
+    {
+      "id": "d13dcb3e4c8f-06",
+      "category": "finance",
+      "headline": "英国央行发布英镑计价系统性稳定币最终政策声明与行为准则",
+      "what_happened": "英国央行发布了针对英镑计价系统性稳定币的最终政策声明及行为准则，候选摘要未列出具体门槛。",
+      "why_it_matters": "分析：最终政策文本为这类稳定币提供了更明确的监管框架，相关项目的合规路径和运营边界因此更清楚。",
+      "impact": "推断：准备发行或使用此类稳定币的机构将需要按最终规则调整产品设计和运营流程，合规成本可能成为竞争门槛。",
+      "evidence": "证据来自英国央行发布的官方文件，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-15T17:30:00+08:00",
+      "sources": [
+        {
+          "source_id": "boe_publications",
+          "source_name": "英国央行发布",
+          "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice"
+        }
+      ]
+    },
+    {
+      "id": "efa7d11baad2-03",
+      "category": "tech",
+      "headline": "MetLife确认11月网络攻击后发生数据泄露",
+      "what_happened": "据TechCrunch报道，MetLife确认其在11月遭遇网络攻击后发生数据泄露；报道介绍该福利公司全球客户超过1亿，但没有给出此次泄露的受影响人数。",
+      "why_it_matters": "分析：大型福利服务机构的客户基数大，数据泄露可能带来身份盗用、欺诈和信任损失风险，严重程度取决于泄露的数据类型和人数。",
+      "impact": "推断：事件可能引发客户通知、监管问询和网络安全投入增加；目前不能据候选材料判断泄露规模及其实际损害。",
+      "evidence": "证据仅来自TechCrunch的单一报道，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-15T22:28:43+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "source_name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack"
+        }
+      ]
+    },
+    {
+      "id": "dcb69ebfa9fc-04",
+      "category": "tech",
+      "headline": "FDA批准多癌种血液检测，报道同时提及专家对误判风险的担忧",
+      "what_happened": "据Ars Technica报道，FDA批准了一款售价800美元的多种癌症血液检测；报道称专家担忧假阳性和假阴性，并质疑其证据是否充分。",
+      "why_it_matters": "分析：多癌种血液检测若能在准确性和可及性之间取得平衡，可能改变筛查路径；假阳性会带来额外检查，假阴性可能延误诊断。",
+      "impact": "推断：这款检测能否被临床和支付方广泛接受，将取决于后续证据与使用规范，审批本身不等于误判风险已经解决。",
+      "evidence": "证据仅来自Ars Technica的单一报道，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-16T07:33:33+08:00",
+      "sources": [
+        {
+          "source_id": "ars_technica",
+          "source_name": "Ars Technica",
+          "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary"
+        }
+      ]
+    },
+    {
+      "id": "6bc81d578549-10",
+      "category": "tech",
+      "headline": "报道称AI硬件需求令维基媒体服务器成本增至三倍，AI抓取同时加重压力",
+      "what_happened": "据Ars Technica报道，在AI数据中心带动的硬件需求下，Wikimedia Foundation运营其2500台自有服务器的成本已增至原来的三倍，同时AI抓取正在加重服务器压力。",
+      "why_it_matters": "分析：AI抓取带来算力压力，硬件涨价又推高运营成本，两者叠加可能让公益知识项目的可持续性更依赖外部筹资。",
+      "impact": "推断：若成本压力和抓取负载持续，基金会可能需要在容量投入、访问策略和募资之间做取舍，进而影响公共知识服务的可负担性与开放性。",
+      "evidence": "证据仅来自Ars Technica的单一报道，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-16T02:49:20+08:00",
+      "sources": [
+        {
+          "source_id": "ars_technica",
+          "source_name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices"
+        }
+      ]
+    }
+  ]
+}
