@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T18:16:33.091332+08:00",
+  "window_start": "2026-12-18T06:13:35.869456+08:00",
+  "status": "partial",
+  "source_health": {
+    "ok": 22,
+    "failed": 3,
+    "failed_sources": [
+      "Hugging Face",
+      "VentureBeat AI",
+      "美国劳工统计局"
+    ]
+  },
+  "items": [
+    {
+      "id": "9759a7ab2970-03",
+      "category": "ai",
+      "headline": "OpenAI推出支持实时视频的GPT-Live-1.2",
+      "what_happened": "OpenAI宣布推出GPT-Live-1.2，为ChatGPT和OpenAI API带来全双工视频能力，可在观看用户分享内容的同时聆听并实时回应；TechCrunch另行报道了ChatGPT通过手机摄像头进行实时视频交流。",
+      "why_it_matters": "分析：实时视频让模型从处理用户提交的文字或图片，转向持续读取用户所处的现场，交互方式更接近实时助手。",
+      "impact": "推断：实时辅导、设备排障等场景可能受益，但持续摄像头输入也会扩大个人信息的采集范围，实际部署取决于隐私控制。",
+      "evidence": "OpenAI官方公告与TechCrunch报道交叉确认产品发布及手机摄像头实时视频功能，API等实现细节只见于该官方公告。",
+      "confidence": "已确认",
+      "published_at": "2026-12-18T16:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "openai_news",
+          "source_name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        }
+      ]
+    },
+    {
+      "id": "d62a4fdc5f0d-08",
+      "category": "ai",
+      "headline": "EFF推动可关闭搜索AI，并推出移除AI摘要的浏览器扩展",
+      "what_happened": "电子前哨基金会呼吁Google允许用户关闭搜索中的AI功能，并发布免费浏览器扩展，用于移除Google和Bing的AI生成摘要。",
+      "why_it_matters": "分析：争议正从AI答案是否准确，扩展到用户能否选择不接受AI生成内容，影响搜索产品设计和用户自主控制。",
+      "impact": "推断：扩展为不愿使用AI摘要的用户提供临时绕行方案，但若平台改变网页结构，扩展可能需要持续维护，平台自觉提供开关才更稳定。",
+      "evidence": "单一来源：仅来自TechCrunch报道，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-19T06:19:44+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension"
+        }
+      ]
+    },
+    {
+      "id": "f037f57860f1-09",
+      "category": "ai",
+      "headline": "OpenAI公布衡量人类能否识别AI研究决策的方法",
+      "what_happened": "OpenAI发布关于AI研究中人类监督的研究，追踪Codex在设计实验时作出的决定，以及研究人员识别这些决定的频率。",
+      "why_it_matters": "分析：研究人员能否分辨哪些实验决定来自模型，关系到AI参与科研时的责任归属、复核质量和错误发现能力。",
+      "impact": "推断：这类测量可为科研机构设计审查流程提供依据，但候选材料没有给出具体结果，尚不能据标题判断监督是否充分。",
+      "evidence": "单一来源：仅来自OpenAI官方发布，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-18T19:30:00+08:00",
+      "sources": [
+        {
+          "source_id": "openai_news",
+          "source_name": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
+        }
+      ]
+    },
+    {
+      "id": "90f4503ce367-10",
+      "category": "ai",
+      "headline": "Mistral发布两款开放权重混合专家模型预览版",
+      "what_happened": "据MarkTechPost报道，Mistral AI发布Mistral 5 Flash和Mistral 5 Nano开放权重混合专家模型预览版，总参数分别为422B和95B，激活参数分别为24B和6.7B，支持100万token上下文，并与英伟达共同预训练。",
+      "why_it_matters": "分析：开放权重、百万级上下文和不高的激活参数组合，为需要自部署或长文档处理的团队提供了额外选择。",
+      "impact": "推断：这可能加剧开放模型竞争并降低部分长上下文应用成本，但预览版的实际性能、许可和部署成本仍需验证。",
+      "evidence": "单一来源：候选材料仅有MarkTechPost的转述，未提供可交叉确认的原始发布或独立评测。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-18T16:24:50+08:00",
+      "sources": [
+        {
+          "source_id": "marktechpost",
+          "source_name": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe"
+        }
+      ]
+    },
+    {
+      "id": "761d25d7bf75-11",
+      "category": "ai",
+      "headline": "OpenAI称模型在Etched芯片上实现推理加速",
+      "what_happened": "OpenAI发文称，其模型在Etched芯片上实现推理加速；相关团队在28小时内构建并优化了Kimi-K3内核，使其达到估算性能上限的97%。",
+      "why_it_matters": "分析：推理效率直接影响模型调用成本。若优化能在不同模型和负载上复现，专用芯片与内核优化可能削弱对单一硬件路线的依赖。",
+      "impact": "推断：这可能降低部分推理服务的单位成本，但97%是相对估算上限的指标，且当前证据来自合作方自述，不能等同于实际服务已普遍降本。",
+      "evidence": "单一来源：仅来自OpenAI官方发布，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-18T08:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "openai_news",
+          "source_name": "OpenAI",
+          "url": "https://openai.com/index/faster-inference-with-etched"
+        }
+      ]
+    },
+    {
+      "id": "813364fc76f8-00",
+      "category": "finance",
+      "headline": "SEC撤销两项全国市场系统交易规则",
+      "what_happened": "美国证券交易委员会（SEC）宣布通过修订，撤销《全国市场系统条例》第611条和第610(e)条；候选材料说明，第611条限制所有全国市场系统股票的成交穿越。",
+      "why_it_matters": "分析：成交通常不得劣于公开报价的规则可能改变订单如何选择交易场所，影响撮合竞争、执行成本和市场流动性。",
+      "impact": "推断：做市商、经纪商和交易场所可能调整订单路由与报价策略，但实际受益方和影响程度取决于最终规则文本及执行细节，不能只凭撤销决定判断。",
+      "evidence": "单一来源：仅来自美国SEC新闻稿，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-19T05:12:39+08:00",
+      "sources": [
+        {
+          "source_id": "sec_press",
+          "source_name": "美国 SEC",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
+        }
+      ]
+    },
+    {
+      "id": "7eac7908ed66-02",
+      "category": "finance",
+      "headline": "欧洲理事会确认Hernández de Cos出任欧洲央行行长",
+      "what_happened": "国际清算银行董事会主席Fabio Panetta发表声明称，欧洲理事会已确认Pablo Hernández de Cos出任欧洲央行下一任行长。",
+      "why_it_matters": "分析：央行行长更替关系到利率决策、通胀目标和沟通方式，是欧元区金融政策连续性的关键人事变化。",
+      "impact": "推断：市场可能重新评估欧洲央行未来的政策反应和沟通风格，但仅凭任命本身无法判断利率方向。",
+      "evidence": "单一来源：仅来自国际清算银行声明，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-18T08:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "bis_press",
+          "source_name": "国际清算银行",
+          "url": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central"
+        }
+      ]
+    },
+    {
+      "id": "e5537a38d1f9-06",
+      "category": "finance",
+      "headline": "纽约联储威廉姆斯称AI带来的通胀可能需要更高利率",
+      "what_happened": "纽约联储主席威廉姆斯在CNBC直播采访中表示，人工智能正在创造推高价格的需求，并称由此带来的通胀可能需要更高的利率。",
+      "why_it_matters": "分析：这是官员对AI需求如何影响通胀判断的公开表态，可能影响市场对未来利率路径的预期。",
+      "impact": "推断：若更多政策制定者接受这一判断，利率预期、借贷成本和资产估值可能承压；这仍是个人观点，并非美联储已经作出的政策决定。",
+      "evidence": "单一来源：仅来自CNBC对威廉姆斯直播采访的报道，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-19T03:54:20+08:00",
+      "sources": [
+        {
+          "source_id": "cnbc_finance",
+          "source_name": "CNBC 金融",
+          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+        }
+      ]
+    },
+    {
+      "id": "7aa17949641e-07",
+      "category": "finance",
+      "headline": "欧洲央行工资追踪指标显示2027年工资增速为2.7%",
+      "what_happened": "欧洲央行公布的工资追踪指标显示，2027年工资增速为2.7%。",
+      "why_it_matters": "分析：工资是服务业通胀的重要成本来源，这一前瞻指标可帮助判断通胀回落的持续性，而不能直接当作整体通胀预测。",
+      "impact": "推断：若工资增速与通胀目标不匹配，可能影响货币政策讨论；候选材料未提供分项、修订值或央行解读，无法据此判断政策方向。",
+      "evidence": "单一来源：仅来自欧洲央行发布页面，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-18T17:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "ecb",
+          "source_name": "欧洲央行",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+        }
+      ]
+    },
+    {
+      "id": "6188453e2428-01",
+      "category": "tech",
+      "headline": "AdvancedMD因安全问题下线，约6.5万家医疗服务提供者受影响",
+      "what_happened": "TechCrunch报道，AdvancedMD因“安全问题”将软件下线，故障已进入第二天；其服务覆盖约6.5万家医疗服务提供者，受影响功能包括病历访问、电子处方、远程医疗、预约和计费。",
+      "why_it_matters": "分析：单一医疗软件故障可以同时中断临床记录、开药和收费，显示医疗数字化对少数平台的集中依赖。",
+      "impact": "推断：依赖该系统的机构可能延迟诊疗、改用人工流程并面临收入入账延误，具体是否涉及数据泄露仍未知。",
+      "evidence": "单一来源且仍在发展：目前仅TechCrunch报道，候选材料中没有其他来源交叉确认。",
+      "confidence": "仍在发展",
+      "published_at": "2026-12-19T01:04:15+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch",
+          "source_name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern"
+        }
+      ]
+    },
+    {
+      "id": "afb4b7eef5da-04",
+      "category": "tech",
+      "headline": "支付卡盗刷攻击回潮，逾百个网站近期遭感染",
+      "what_happened": "Ars Technica汇总多份报告称，近期已有超过100个网站遭感染，新一波支付卡盗刷攻击更隐蔽、危害更大。",
+      "why_it_matters": "分析：攻击发生在日常零售网站的支付环节，消费者即使没有下载恶意软件，也可能在正常结账时暴露支付信息。",
+      "impact": "推断：更多电商平台需要排查支付页面脚本并加强第三方代码监控，否则可能面临客户资金损失和信任下降。",
+      "evidence": "单一来源且仍在发展：候选材料仅提供Ars Technica的汇总报道，没有列出可独立核对的报告来源或其他交叉确认。",
+      "confidence": "仍在发展",
+      "published_at": "2026-12-19T01:23:52+08:00",
+      "sources": [
+        {
+          "source_id": "ars_technica",
+          "source_name": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way"
+        }
+      ]
+    },
+    {
+      "id": "78e0ea7f23dd-05",
+      "category": "tech",
+      "headline": "美国国务院在网络安全调查期间下线系统",
+      "what_happened": "Ars Technica报道，美国国务院在网络安全调查期间将系统下线；报道同时提到，一个关键Windows漏洞正被积极利用。",
+      "why_it_matters": "分析：政府机构主动断网可能意味着调查、遏制或恢复措施正在进行，反映关键漏洞对公共部门运行的风险。",
+      "impact": "推断：若调查确认入侵，可能带来数据泄露处置和系统恢复压力，但现有材料没有确认漏洞利用与下线之间的因果关系。",
+      "evidence": "单一来源且仍在发展：目前仅Ars Technica报道，候选材料中没有其他来源交叉确认。",
+      "confidence": "仍在发展",
+      "published_at": "2026-12-19T04:48:59+08:00",
+      "sources": [
+        {
+          "source_id": "ars_technica",
+          "source_name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation"
+        }
+      ]
+    }
+  ]
+}

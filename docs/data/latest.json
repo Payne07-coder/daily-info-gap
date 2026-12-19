@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T00:26:35.472191+08:00",
-  "window_start": "2026-12-16T12:22:26.986684+08:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T18:16:33.091332+08:00",
+  "window_start": "2026-12-18T06:13:35.869456+08:00",
   "status": "partial",
   "source_health": {
     "ok": 22,
@@ -15,218 +15,218 @@
   },
   "items": [
     {
-      "id": "29579d43872b-01",
+      "id": "9759a7ab2970-03",
       "category": "ai",
-      "headline": "美国商务部长就推迟处理 Megaspeed 作证，议员追问先进 AI 芯片监管责任",
-      "what_happened": "TechCrunch 报道，美国商务部长 Lutnick 就 Megaspeed 问题在参议院银行委员会作证，议员追问为何在四个机构均促请行动后，商务部仍推迟将 Megaspeed 列入黑名单；MarketWatch 另报道，这场关于英伟达先进芯片的听证会遭到两党反弹。",
-      "why_it_matters": "分析认为，这件事的焦点已不只是出口管制规则本身，还包括跨部门执行速度和政治问责。若国会持续追问，先进 AI 芯片流向的审查可能更重视机构是否及时采取行动，而不只是最终是否行动。",
-      "impact": "推断：涉及先进芯片贸易、转口或算力服务的企业可能面对更密集的问询和更不确定的审批环境；MarketWatch 还报道 Lutnick 称前 Megaspeed 高管可能很快被起诉，但起诉尚未在这批候选中得到证实。",
-      "evidence": "TechCrunch 提供了听证会及四个机构促请行动的细节，候选池内 MarketWatch 也报道同一场听证及两党反弹，但四个机构促请行动这一点只见于 TechCrunch。",
-      "confidence": "仍在发展",
-      "published_at": "2026-12-17T22:30:22+08:00",
+      "headline": "OpenAI推出支持实时视频的GPT-Live-1.2",
+      "what_happened": "OpenAI宣布推出GPT-Live-1.2，为ChatGPT和OpenAI API带来全双工视频能力，可在观看用户分享内容的同时聆听并实时回应；TechCrunch另行报道了ChatGPT通过手机摄像头进行实时视频交流。",
+      "why_it_matters": "分析：实时视频让模型从处理用户提交的文字或图片，转向持续读取用户所处的现场，交互方式更接近实时助手。",
+      "impact": "推断：实时辅导、设备排障等场景可能受益，但持续摄像头输入也会扩大个人信息的采集范围，实际部署取决于隐私控制。",
+      "evidence": "OpenAI官方公告与TechCrunch报道交叉确认产品发布及手机摄像头实时视频功能，API等实现细节只见于该官方公告。",
+      "confidence": "已确认",
+      "published_at": "2026-12-18T16:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "openai_news",
+          "source_name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        }
+      ]
+    },
+    {
+      "id": "d62a4fdc5f0d-08",
+      "category": "ai",
+      "headline": "EFF推动可关闭搜索AI，并推出移除AI摘要的浏览器扩展",
+      "what_happened": "电子前哨基金会呼吁Google允许用户关闭搜索中的AI功能，并发布免费浏览器扩展，用于移除Google和Bing的AI生成摘要。",
+      "why_it_matters": "分析：争议正从AI答案是否准确，扩展到用户能否选择不接受AI生成内容，影响搜索产品设计和用户自主控制。",
+      "impact": "推断：扩展为不愿使用AI摘要的用户提供临时绕行方案，但若平台改变网页结构，扩展可能需要持续维护，平台自觉提供开关才更稳定。",
+      "evidence": "单一来源：仅来自TechCrunch报道，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-19T06:19:44+08:00",
       "sources": [
         {
           "source_id": "techcrunch_ai",
           "source_name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when"
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension"
         }
       ]
     },
     {
-      "id": "08b4eabecca7-06",
+      "id": "f037f57860f1-09",
       "category": "ai",
-      "headline": "预印本称：长时运行 AI 代理的成本大头可能是缓存写入，而不是缓存未命中",
-      "what_happened": "一篇 arXiv 预印本的摘要称，其对单一开发者生产工作区在 2026 年 7 月至 11 月的 206,753 次模型调用、14,022 个会话进行了记录分析：89.9% 的提示词 token 由缓存提供，缓存写入虽然只占提示词 token 的 9.3%，却占输入支出的 54% 至 68%。",
-      "why_it_matters": "分析认为，这提醒企业不能把缓存命中率高直接当作成本健康。如果缓存频繁写入或重写，即使大多数 token 都命中了缓存，主要费用仍可能花在维持和替换缓存上，普通监控仪表盘可能看不到这一成本来源。",
-      "impact": "推断：若该模式在更多工作负载中成立，AI 平台和企业可能需要同时监测缓存重写频率、上下文稳定性和每个任务的输入成本；但这是单一工作区的预印本研究，不能直接代表整个行业。",
-      "evidence": "证据仅来自 arXiv cs.AI 的预印本摘要，尚未见同行评审或其他候选来源交叉确认，属单一来源。",
+      "headline": "OpenAI公布衡量人类能否识别AI研究决策的方法",
+      "what_happened": "OpenAI发布关于AI研究中人类监督的研究，追踪Codex在设计实验时作出的决定，以及研究人员识别这些决定的频率。",
+      "why_it_matters": "分析：研究人员能否分辨哪些实验决定来自模型，关系到AI参与科研时的责任归属、复核质量和错误发现能力。",
+      "impact": "推断：这类测量可为科研机构设计审查流程提供依据，但候选材料没有给出具体结果，尚不能据标题判断监督是否充分。",
+      "evidence": "单一来源：仅来自OpenAI官方发布，候选材料中没有其他来源交叉确认。",
       "confidence": "单一来源",
-      "published_at": "2026-12-17T13:00:00+08:00",
+      "published_at": "2026-12-18T19:30:00+08:00",
       "sources": [
         {
-          "source_id": "arxiv_ai",
-          "source_name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.25352"
+          "source_id": "openai_news",
+          "source_name": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
         }
       ]
     },
     {
-      "id": "6ebd8af38c52-07",
+      "id": "90f4503ce367-10",
       "category": "ai",
-      "headline": "AI 安全研究者称，缺少前沿实验室访问权限，无法判断聊天机器人是否保护用户心理健康",
-      "what_happened": "TechCrunch AI 报道，AI 安全研究者表示，除非前沿实验室提供更多系统访问权限，否则他们无法判断聊天机器人对用户心理健康是否安全。",
-      "why_it_matters": "分析认为，聊天机器人的心理健康风险可能主要出现在长期、多轮、依赖性的互动中。外部研究者如果只能测试公开界面，而不能检查真实系统行为和使用情境，问题可能先发生在用户身上、后被研究者发现，平台自评也难以获得独立验证。",
-      "impact": "推断：随着陪伴型和情感型聊天机器人普及，测试访问权、日志透明度和独立审计可能成为监管与产品准入的争议焦点；候选没有提供实验室回应、具体拒绝情形或安全测试数据，因此不能判断障碍的程度。",
-      "evidence": "证据仅来自 TechCrunch AI 的候选报道，未见相关实验室或研究论文交叉确认，属单一来源。",
+      "headline": "Mistral发布两款开放权重混合专家模型预览版",
+      "what_happened": "据MarkTechPost报道，Mistral AI发布Mistral 5 Flash和Mistral 5 Nano开放权重混合专家模型预览版，总参数分别为422B和95B，激活参数分别为24B和6.7B，支持100万token上下文，并与英伟达共同预训练。",
+      "why_it_matters": "分析：开放权重、百万级上下文和不高的激活参数组合，为需要自部署或长文档处理的团队提供了额外选择。",
+      "impact": "推断：这可能加剧开放模型竞争并降低部分长上下文应用成本，但预览版的实际性能、许可和部署成本仍需验证。",
+      "evidence": "单一来源：候选材料仅有MarkTechPost的转述，未提供可交叉确认的原始发布或独立评测。",
       "confidence": "单一来源",
-      "published_at": "2026-12-17T23:21:16+08:00",
+      "published_at": "2026-12-18T16:24:50+08:00",
       "sources": [
         {
-          "source_id": "techcrunch_ai",
-          "source_name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing"
+          "source_id": "marktechpost",
+          "source_name": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe"
         }
       ]
     },
     {
-      "id": "908b41b7e83f-10",
+      "id": "761d25d7bf75-11",
       "category": "ai",
-      "headline": "预印本报告：多代理 AI 闭环设计出可拉伸性提高至 8 倍的电子互连结构",
-      "what_happened": "一篇 arXiv 预印本的摘要报告，AIDE 框架由大语言模型和视觉语言模型驱动，把推理、有限元仿真和主动学习优化连成闭环；摘要称，在一个供胸部电子纹身使用的蛇形互连设计上，实测可拉伸性达到 121.6%，是用户初始设计的 8 倍，与仿真预测相差不到 1%。",
-      "why_it_matters": "分析认为，这是 AI 从文字和代码任务进入物理结构设计闭环的具体信号。如果结果能够复现，AI 可能帮助缩短可拉伸电子器件反复建模、仿真和试制的周期，并减少对少数专家经验的依赖。",
-      "impact": "推断：电子皮肤、可穿戴传感器等领域可能受益于更快的自动设计迭代；但目前证据只有论文作者摘要，没有独立复现，也不能据此判断规模化制造、长期可靠性或医疗应用是否可行。",
-      "evidence": "证据仅来自 arXiv cs.AI 的预印本摘要，未见同行评审或其他候选来源交叉确认，属单一来源。",
+      "headline": "OpenAI称模型在Etched芯片上实现推理加速",
+      "what_happened": "OpenAI发文称，其模型在Etched芯片上实现推理加速；相关团队在28小时内构建并优化了Kimi-K3内核，使其达到估算性能上限的97%。",
+      "why_it_matters": "分析：推理效率直接影响模型调用成本。若优化能在不同模型和负载上复现，专用芯片与内核优化可能削弱对单一硬件路线的依赖。",
+      "impact": "推断：这可能降低部分推理服务的单位成本，但97%是相对估算上限的指标，且当前证据来自合作方自述，不能等同于实际服务已普遍降本。",
+      "evidence": "单一来源：仅来自OpenAI官方发布，候选材料中没有其他来源交叉确认。",
       "confidence": "单一来源",
-      "published_at": "2026-12-17T13:00:00+08:00",
+      "published_at": "2026-12-18T08:00:00+08:00",
       "sources": [
         {
-          "source_id": "arxiv_ai",
-          "source_name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.25217"
+          "source_id": "openai_news",
+          "source_name": "OpenAI",
+          "url": "https://openai.com/index/faster-inference-with-etched"
         }
       ]
     },
     {
-      "id": "1700015d250a-11",
-      "category": "ai",
-      "headline": "预印本发现：数学能力弱的教育 AI 在数据稀缺时需要约 2.5 倍数据才能追平",
-      "what_happened": "arXiv 预印本提出 GradeDescent，通过逐步移除预训练模型的不同年级数学能力进行对照；摘要称，在知识追踪、答案评分和学生模拟三类任务中，数学能力较弱的模型在少样本时需要约 2.5 倍任务数据才能匹配较强模型，但充分微调后各模型表现趋同，且无需恢复被移除的数学能力。",
-      "why_it_matters": "分析认为，这说明通用数学能力对教育 AI 的价值可能取决于任务数据是否充足。数据很少时，选择能力更强的模型可能比收集大量标注更省成本；数据充足后，针对具体任务微调可能比继续追求更强的通用数学能力更重要。",
-      "impact": "推断：教育科技团队可据此重新权衡基础模型选择和领域数据投入；但结论来自单一预印本，是否适用于其他模型规模、学科和真实教学场景尚未得到独立验证。",
-      "evidence": "证据仅来自 arXiv cs.AI 的预印本摘要，未见同行评审或其他候选来源交叉确认，属单一来源。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-17T13:00:00+08:00",
-      "sources": [
-        {
-          "source_id": "arxiv_ai",
-          "source_name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.25177"
-        }
-      ]
-    },
-    {
-      "id": "cdfe1aefebcb-02",
+      "id": "813364fc76f8-00",
       "category": "finance",
-      "headline": "英国央行将基准利率维持在 4%",
-      "what_happened": "英国央行公布 2026 年 12 月货币政策摘要与会议纪要，货币政策委员会将 Bank Rate 维持在 4%。",
-      "why_it_matters": "分析认为，维持利率不变意味着与政策利率直接挂钩的按揭、企业贷款和储蓄定价所参考的短期利率不变；后续的利率预期仍可能影响债券收益率和英镑汇率，市场关注点会转向未来调整的条件。",
-      "impact": "推断：对英国浮动利率借款人而言，此次决定没有带来新的直接还款压力，但未来利率预期变化仍可能通过固定利率产品、企业融资成本和资产价格传导；候选未提供投票分歧或完整经济预测，无法判断下一次调整方向。",
-      "evidence": "证据来自英国央行官网的货币政策摘要与纪要，候选池未见其他来源独立报道，属单一来源。",
+      "headline": "SEC撤销两项全国市场系统交易规则",
+      "what_happened": "美国证券交易委员会（SEC）宣布通过修订，撤销《全国市场系统条例》第611条和第610(e)条；候选材料说明，第611条限制所有全国市场系统股票的成交穿越。",
+      "why_it_matters": "分析：成交通常不得劣于公开报价的规则可能改变订单如何选择交易场所，影响撮合竞争、执行成本和市场流动性。",
+      "impact": "推断：做市商、经纪商和交易场所可能调整订单路由与报价策略，但实际受益方和影响程度取决于最终规则文本及执行细节，不能只凭撤销决定判断。",
+      "evidence": "单一来源：仅来自美国SEC新闻稿，候选材料中没有其他来源交叉确认。",
       "confidence": "单一来源",
-      "published_at": "2026-12-17T20:00:00+08:00",
-      "sources": [
-        {
-          "source_id": "boe_news",
-          "source_name": "英国央行新闻",
-          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
-        }
-      ]
-    },
-    {
-      "id": "f417d7551a1b-03",
-      "category": "finance",
-      "headline": "美联储将银行准备金利率 IORB 上调 0.25 个百分点至 4.15%",
-      "what_happened": "美国联邦公报刊载的美联储最终修订显示，美联储理事会修改了 Regulation D，将符合条件的机构存放在美联储的余额利率 IORB 定为 4.15%，较此前提高 0.25 个百分点；文件称这是为了强化 IORB 在维持联邦基金利率目标区间方面的作用。",
-      "why_it_matters": "分析认为，这是一项影响银行准备金收益和短期资金定价的技术性利率调整，并直接等同于 FOMC 改变整体政策立场，因此容易被只看政策利率标题的读者忽略。",
-      "impact": "推断：在美联储持有准备金的存款机构会获得更高利息收入，货币市场利率也可能向新的 IORB 水平调整；普通存款和贷款利率是否变化，不能仅由该文件判断。",
-      "evidence": "证据来自美国联邦公报刊载的美联储最终修订原文，候选池未见独立交叉报道，属单一来源。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-17T13:00:00+08:00",
-      "sources": [
-        {
-          "source_id": "federal_register_fed",
-          "source_name": "美国联邦公报·美联储",
-          "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25722/regulation-d-reserve-requirements-of-depository-institutions"
-        }
-      ]
-    },
-    {
-      "id": "dfeed6ddefc9-05",
-      "category": "finance",
-      "headline": "摩根大通为近 1.1 万名财富顾问配置人均超过 25 个 AI 代理",
-      "what_happened": "CNBC 金融报道，摩根大通将为近 1.1 万名财富顾问各配置超过 25 个 AI 代理，这套系统旨在模仿顶尖银行家的行为。",
-      "why_it_matters": "分析认为，这显示金融机构正从给员工一个通用聊天助手，转向部署大量承担不同角色的 AI 代理，用来准备研究、处理客户信息和辅助服务。若效果成立，顾问的生产能力与服务成本结构可能改变，但权限管理、错误纠正和审计也会更复杂。",
-      "impact": "推断：财富管理行业的服务覆盖和顾问产能可能被重新比较，其他机构可能加快类似部署；候选没有提供效率提升、错误率或客户结果数据，实际收益和风险仍需验证，也不构成对相关公司的投资判断。",
-      "evidence": "证据仅来自 CNBC 金融的单一报道，候选池未见摩根大通原始公告或独立确认。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-17T22:30:01+08:00",
-      "sources": [
-        {
-          "source_id": "cnbc_finance",
-          "source_name": "CNBC 金融",
-          "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
-        }
-      ]
-    },
-    {
-      "id": "9ac66564a715-09",
-      "category": "finance",
-      "headline": "美国 SEC 指控投资顾问 RTW 在 Masimo 董事争夺期重复违反实益持股披露义务",
-      "what_happened": "美国 SEC 宣布对注册投资顾问 RTW Investments 提出已和解的指控，指其在 Masimo 公司有争议的董事选举期间，重复未披露其为特定目的取得的重要实益持股。",
-      "why_it_matters": "分析认为，实益持股披露是其他股东判断公司控制权变化的重要信息。在董事选举这样的敏感时期，披露缺失会削弱其他股东的判断基础；SEC 把“重复违规”写进指控名称，显示该机构的关注点可能不只在一次迟报。",
-      "impact": "推断：投资顾问在接近重要持股门槛或参与董事争夺时，可能更重视披露时点、交易目的变化和内部合规留痕；候选未提供罚款金额、和解义务或 RTW 的回应，无法判断个案成本。",
-      "evidence": "证据来自美国 SEC 的官方新闻稿，候选池未见独立报道交叉确认，属单一来源。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-16T22:30:24+08:00",
+      "published_at": "2026-12-19T05:12:39+08:00",
       "sources": [
         {
           "source_id": "sec_press",
           "source_name": "美国 SEC",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested"
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
         }
       ]
     },
     {
-      "id": "5075c1148497-00",
+      "id": "7eac7908ed66-02",
+      "category": "finance",
+      "headline": "欧洲理事会确认Hernández de Cos出任欧洲央行行长",
+      "what_happened": "国际清算银行董事会主席Fabio Panetta发表声明称，欧洲理事会已确认Pablo Hernández de Cos出任欧洲央行下一任行长。",
+      "why_it_matters": "分析：央行行长更替关系到利率决策、通胀目标和沟通方式，是欧元区金融政策连续性的关键人事变化。",
+      "impact": "推断：市场可能重新评估欧洲央行未来的政策反应和沟通风格，但仅凭任命本身无法判断利率方向。",
+      "evidence": "单一来源：仅来自国际清算银行声明，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-18T08:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "bis_press",
+          "source_name": "国际清算银行",
+          "url": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central"
+        }
+      ]
+    },
+    {
+      "id": "e5537a38d1f9-06",
+      "category": "finance",
+      "headline": "纽约联储威廉姆斯称AI带来的通胀可能需要更高利率",
+      "what_happened": "纽约联储主席威廉姆斯在CNBC直播采访中表示，人工智能正在创造推高价格的需求，并称由此带来的通胀可能需要更高的利率。",
+      "why_it_matters": "分析：这是官员对AI需求如何影响通胀判断的公开表态，可能影响市场对未来利率路径的预期。",
+      "impact": "推断：若更多政策制定者接受这一判断，利率预期、借贷成本和资产估值可能承压；这仍是个人观点，并非美联储已经作出的政策决定。",
+      "evidence": "单一来源：仅来自CNBC对威廉姆斯直播采访的报道，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-19T03:54:20+08:00",
+      "sources": [
+        {
+          "source_id": "cnbc_finance",
+          "source_name": "CNBC 金融",
+          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+        }
+      ]
+    },
+    {
+      "id": "7aa17949641e-07",
+      "category": "finance",
+      "headline": "欧洲央行工资追踪指标显示2027年工资增速为2.7%",
+      "what_happened": "欧洲央行公布的工资追踪指标显示，2027年工资增速为2.7%。",
+      "why_it_matters": "分析：工资是服务业通胀的重要成本来源，这一前瞻指标可帮助判断通胀回落的持续性，而不能直接当作整体通胀预测。",
+      "impact": "推断：若工资增速与通胀目标不匹配，可能影响货币政策讨论；候选材料未提供分项、修订值或央行解读，无法据此判断政策方向。",
+      "evidence": "单一来源：仅来自欧洲央行发布页面，候选材料中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-18T17:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "ecb",
+          "source_name": "欧洲央行",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+        }
+      ]
+    },
+    {
+      "id": "6188453e2428-01",
       "category": "tech",
-      "headline": "欧盟因“成瘾性设计”对 TikTok 罚款 20 亿美元，并要求修改自动播放和无限滚动",
-      "what_happened": "TechCrunch 报道，欧盟对 TikTok 处以 20 亿美元罚款，并要求其修改无限滚动、自动播放等功能；报道指出，监管机构认为这些设计会导致用户“过度且强迫性使用”。",
-      "why_it_matters": "分析认为，监管关注点正从平台展示什么内容，扩展到平台如何设计推荐和默认交互。若这类要求执行，受影响的不只是 TikTok，其他采用无限滚动或自动播放的平台也可能需要重新审查产品设计。",
-      "impact": "推断：平台可能增加默认关闭、使用提醒或年龄差异化设置等改动，欧洲市场的产品设计和合规成本可能上升；具体整改期限、是否上诉及对其他平台的影响，仅凭候选材料无法确定。",
-      "evidence": "TechCrunch 是直接来源，候选池内 WIRED 与 MarketWatch 也分别报道同一笔罚款，构成跨来源确认。",
-      "confidence": "已确认",
-      "published_at": "2026-12-17T23:14:50+08:00",
+      "headline": "AdvancedMD因安全问题下线，约6.5万家医疗服务提供者受影响",
+      "what_happened": "TechCrunch报道，AdvancedMD因“安全问题”将软件下线，故障已进入第二天；其服务覆盖约6.5万家医疗服务提供者，受影响功能包括病历访问、电子处方、远程医疗、预约和计费。",
+      "why_it_matters": "分析：单一医疗软件故障可以同时中断临床记录、开药和收费，显示医疗数字化对少数平台的集中依赖。",
+      "impact": "推断：依赖该系统的机构可能延迟诊疗、改用人工流程并面临收入入账延误，具体是否涉及数据泄露仍未知。",
+      "evidence": "单一来源且仍在发展：目前仅TechCrunch报道，候选材料中没有其他来源交叉确认。",
+      "confidence": "仍在发展",
+      "published_at": "2026-12-19T01:04:15+08:00",
       "sources": [
         {
           "source_id": "techcrunch",
           "source_name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design"
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern"
         }
       ]
     },
     {
-      "id": "8a2c424b1c34-04",
+      "id": "afb4b7eef5da-04",
       "category": "tech",
-      "headline": "谷歌据报以 10 亿美元和解 FTC 相关争议，并允许学童退出校园 AI 搜索",
-      "what_happened": "Ars Technica 报道，谷歌在一项由美国联邦贸易委员会推动的和解中同意支付 10 亿美元，并允许学童退出学校场景中的 AI 搜索；报道将该结果描述为谷歌回应家长诉求。",
-      "why_it_matters": "分析认为，若相关条款执行，商业 AI 搜索进入校园时的默认权限和家长同意问题将被重新划定。对教育科技企业而言，影响可能不只在罚款金额，还在于产品能否默认开启以及如何证明已经获得适当同意。",
-      "impact": "推断：向学区提供 AI 搜索或学习工具的厂商可能增加年龄识别、家长通知和退出控制等设计，销售周期与合规成本可能上升；具体适用地区、执法期限和谷歌是否承认不当行为，候选材料没有说明。",
-      "evidence": "证据仅来自 Ars Technica 的候选报道，未见 FTC 原始文件或其他候选报道交叉确认，属单一来源。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-17T01:49:10+08:00",
+      "headline": "支付卡盗刷攻击回潮，逾百个网站近期遭感染",
+      "what_happened": "Ars Technica汇总多份报告称，近期已有超过100个网站遭感染，新一波支付卡盗刷攻击更隐蔽、危害更大。",
+      "why_it_matters": "分析：攻击发生在日常零售网站的支付环节，消费者即使没有下载恶意软件，也可能在正常结账时暴露支付信息。",
+      "impact": "推断：更多电商平台需要排查支付页面脚本并加强第三方代码监控，否则可能面临客户资金损失和信任下降。",
+      "evidence": "单一来源且仍在发展：候选材料仅提供Ars Technica的汇总报道，没有列出可独立核对的报告来源或其他交叉确认。",
+      "confidence": "仍在发展",
+      "published_at": "2026-12-19T01:23:52+08:00",
       "sources": [
         {
           "source_id": "ars_technica",
           "source_name": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools"
+          "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way"
         }
       ]
     },
     {
-      "id": "bf25069542d7-08",
+      "id": "78e0ea7f23dd-05",
       "category": "tech",
-      "headline": "报道称俄方招募者利用美国科技公司的 AI 与社交工具吸引外国人赴乌参战",
-      "what_happened": "Ars Technica 报道，美国科技公司发现俄方招募者正在使用它们的 AI 和社交媒体工具，吸引外国人赴乌克兰参战。",
-      "why_it_matters": "分析认为，通用 AI 工具被滥用的风险不只在网络攻击或诈骗，也可能用于降低跨境招募中的内容生产、翻译和定向投放成本。平台治理若只检查明显违法内容，可能难以识别分散在不同账号和工具中的协同招募行为。",
-      "impact": "推断：模型提供方和社交平台可能面临更严格的协同行为检测、跨境威胁情报共享与地缘政治风险审查；候选没有说明涉及哪些具体模型、招募规模或平台采取了什么措施，影响范围无法量化。",
-      "evidence": "证据仅来自 Ars Technica 的候选报道，未见美国科技公司原始报告或其他候选来源交叉确认，属单一来源。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-17T02:47:34+08:00",
+      "headline": "美国国务院在网络安全调查期间下线系统",
+      "what_happened": "Ars Technica报道，美国国务院在网络安全调查期间将系统下线；报道同时提到，一个关键Windows漏洞正被积极利用。",
+      "why_it_matters": "分析：政府机构主动断网可能意味着调查、遏制或恢复措施正在进行，反映关键漏洞对公共部门运行的风险。",
+      "impact": "推断：若调查确认入侵，可能带来数据泄露处置和系统恢复压力，但现有材料没有确认漏洞利用与下线之间的因果关系。",
+      "evidence": "单一来源且仍在发展：目前仅Ars Technica报道，候选材料中没有其他来源交叉确认。",
+      "confidence": "仍在发展",
+      "published_at": "2026-12-19T04:48:59+08:00",
       "sources": [
         {
           "source_id": "ars_technica",
           "source_name": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war"
+          "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation"
         }
       ]
     }
