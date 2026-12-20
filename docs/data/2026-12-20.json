@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T18:56:52.053654+08:00",
+  "window_start": "2026-12-19T06:53:33.950953+08:00",
+  "status": "partial",
+  "source_health": {
+    "ok": 21,
+    "failed": 4,
+    "failed_sources": [
+      "Microsoft AI",
+      "Hugging Face",
+      "VentureBeat AI",
+      "美国劳工统计局"
+    ]
+  },
+  "items": [
+    {
+      "id": "d235a63c68cc-00",
+      "category": "ai",
+      "headline": "FAA空管人员称AI工具仓促上线，令同事困惑和沮丧",
+      "what_happened": "TechCrunch报道，一名美国联邦航空管理局空管人员称，名为SMART的AI工具被“仓促整合”，使他的同事“困惑且沮丧”。",
+      "why_it_matters": "分析：使用者对工具的困惑可能影响空管操作的一致性并增加培训负担，也会让高后果场景中的AI部署受到更严格审查；现有信息不足以断言已经发生运行事故。",
+      "impact": "推断：若更多一线人员或监管方证实这些担忧，FAA可能面临暂缓扩展、加强培训或重新评估人机流程的压力。",
+      "evidence": "证据仅来自TechCrunch AI对该空管人员说法的单一报道，候选未列其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-20T04:43:28+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated"
+        }
+      ]
+    },
+    {
+      "id": "6d00794f11be-01",
+      "category": "ai",
+      "headline": "Anthropic限制预训练研究引争议，开源社区推出排除Claude的许可证",
+      "what_happened": "TechCrunch报道，Anthropic表示“我们预计这种做法不受欢迎”。另一条候选消息称，Anthropic将在下一代Opus中限制用户开展大语言模型预训练研究，开源社区为此推出MITNC许可证，禁止Anthropic及其相关产品使用有关代码、论文、数据集和模型权重进行训练、微调或评估。",
+      "why_it_matters": "分析：限制模型被用于预训练，触及前沿实验室如何控制研究成果用途的边界；若开发者采取反制，安全理由与竞争壁垒的界线将成为生态争议。",
+      "impact": "推断：这可能促使AI工具、代码和数据的许可条款按厂商分阵营，并增加使用这些资产的合规成本；MITNC的采用范围和法律效果仍未证实。",
+      "evidence": "TechCrunch AI报道了Anthropic的回应，另一条36氪转载财联社的候选消息报道了研究限制和MITNC；二者相互呼应，但未见政策原文或独立核实。",
+      "confidence": "仍在发展",
+      "published_at": "2026-12-20T04:05:57+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+        }
+      ]
+    },
+    {
+      "id": "3ac84ca94197-06",
+      "category": "ai",
+      "headline": "Meta发布Muse实时语音模型，报道称每分钟收费0.02美元",
+      "what_happened": "MarkTechPost报道，Meta已在Meta Model API发布Muse Realtime Voice语音到语音模型；它可在Muse模型或用户自有智能体于后台工作时对话，报道称收费为每分钟0.02美元，AA指数得分为87。",
+      "why_it_matters": "分析：如果报道中的价格与性能可以复现，实时语音交互的调用成本会更低，“边对话、边在后台执行任务”也可能成为语音智能体的常见形态，而不只是语音问答。",
+      "impact": "推断：这可能压低语音智能体接口的价格预期并加剧同类服务竞争；实际延迟、可用范围和独立基准结果尚未在候选中给出，不能直接外推至生产体验。",
+      "evidence": "证据仅来自MarkTechPost对发布与定价的单一报道，候选未列Meta原始公告或独立测试。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-19T09:33:27+08:00",
+      "sources": [
+        {
+          "source_id": "marktechpost",
+          "source_name": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech"
+        }
+      ]
+    },
+    {
+      "id": "67b3db3f25d5-04",
+      "category": "finance",
+      "headline": "美国军人因Polymarket马杜罗突袭相关押注案被判电汇欺诈罪",
+      "what_happened": "CNBC报道，美国军人Gannon Ken Van Dyke在一起与马杜罗突袭有关的Polymarket押注案中被判电汇欺诈罪成立，涉及他被指进行的交易的另外四项指控被判无罪。",
+      "why_it_matters": "分析：案件把预测市场中的交易行为带入刑事追责视野；电汇欺诈罪成立而另外四项指控被判无罪，也说明法院并未对整个押注案作出一面倒认定，具体界线值得关注。",
+      "impact": "推断：判决可能增加预测市场对敏感事件合约的合规与监测压力，但其对同类交易的约束范围仍待后续司法材料说明。",
+      "evidence": "证据仅来自CNBC金融对该判决的单一报道，候选未列其他来源或法院文书交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-19T12:28:46+08:00",
+      "sources": [
+        {
+          "source_id": "cnbc_finance",
+          "source_name": "CNBC 金融",
+          "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
+        }
+      ]
+    },
+    {
+      "id": "00b620c5c044-02",
+      "category": "tech",
+      "headline": "OpenAI论文声称证明BSD猜想核心命题，仍待数学界独立审查",
+      "what_happened": "界面新闻消息称，OpenAI于当地时间12月19日把一篇修订论文合并进其主代码库，篇幅由893页增至896页；论文声称证明了有理数域上椭圆曲线的有理点群秩等于其L函数在1处的零点阶数，并推广至所有秩。消息同时指出，该证明仍需数学界独立审查和验证。",
+      "why_it_matters": "分析：BSD猜想是克莱数学研究所七大千禧年难题之一；若核心秩等式经独立验证，将改变对AI机构参与基础数学研究能力的判断，但目前仍只是论文作者的声明。",
+      "impact": "推断：独立审查结果将决定这项声明的分量；在验证完成前，传播和产业评价都不应把“声称证明”写成“已经证明”。",
+      "evidence": "证据来自36氪转载的界面新闻单一消息，候选未列数学家或第三方机构的验证确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-20T12:58:55+08:00",
+      "sources": [
+        {
+          "source_id": "36kr",
+          "source_name": "36氪",
+          "url": "https://36kr.com/newsflashes/4120096536006918?f=rss"
+        }
+      ]
+    },
+    {
+      "id": "2f901a88e6da-03",
+      "category": "tech",
+      "headline": "国家安全部称178家机构官网被注入恶意代码，入口在第三方服务",
+      "what_happened": "国家安全部微信公众号发文称，攻击者利用网站优化平台Optimizely的漏洞，向BBC、CNN、汇丰银行、Zoom、宜家等178家机构的官网注入恶意代码；这些网站的服务器未被攻破，恶意脚本随正常调用的第三方服务进入用户浏览器。文章称，有多少银行卡号和登录凭据流向攻击者服务器仍不得而知。",
+      "why_it_matters": "分析：官网即使未被攻破，也可能因第三方服务被利用而把风险带给访客，这是普通用户难以单凭网址判断的软件供应链风险。",
+      "impact": "推断：直接暴露发生在浏览器端，泄露数据的规模和性质尚未明确，后续披露和监管关注可能继续变化。",
+      "evidence": "证据来自36氪转载的界面报道，其内容引述国家安全部微信公众号发文，候选未见另一独立来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-20T09:02:20+08:00",
+      "sources": [
+        {
+          "source_id": "36kr",
+          "source_name": "36氪",
+          "url": "https://36kr.com/newsflashes/4119863955738887?f=rss"
+        }
+      ]
+    },
+    {
+      "id": "811ecfa007ea-05",
+      "category": "tech",
+      "headline": "国家数据局就数据基础设施建设行动计划征求意见，提出2030年更广覆盖、按需互联",
+      "what_happened": "12月20日，国家数据局综合司就《国家数据基础设施建设行动计划（公开征求意见稿）》公开征求意见。稿中把“十五五”分为两阶段：到2028年开展试点试验、完善技术标准并率先覆盖重点行业领域；到2030年推动更广覆盖和按需互联，提升技术应用、公共服务和运营能力。",
+      "why_it_matters": "分析：这仍是征求意见稿，但已经给出2028年和2030年的阶段节点，可能把分散的数据平台、标准和公共服务纳入更长期的基础设施建设议程。",
+      "impact": "推断：若按稿推进，试点、标准和互联互通需求可能先于全国覆盖落地，相关技术服务与合规工作会随最终规则调整；当前不能把征求意见稿视为已生效政策。",
+      "evidence": "证据来自36氪转载的界面新闻对征求意见稿的单一报道，候选未列国家数据局原始网页或其他交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-20T15:19:58+08:00",
+      "sources": [
+        {
+          "source_id": "36kr",
+          "source_name": "36氪",
+          "url": "https://36kr.com/newsflashes/4120235192799234?f=rss"
+        }
+      ]
+    }
+  ]
+}
