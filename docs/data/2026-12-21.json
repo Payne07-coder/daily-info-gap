@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T13:19:38.688258+08:00",
+  "window_start": "2026-12-20T01:16:27.511145+08:00",
+  "status": "partial",
+  "source_health": {
+    "ok": 21,
+    "failed": 4,
+    "failed_sources": [
+      "Microsoft AI",
+      "Hugging Face",
+      "VentureBeat AI",
+      "美国劳工统计局"
+    ]
+  },
+  "items": [
+    {
+      "id": "f38f0506967f-00",
+      "category": "ai",
+      "headline": "美国参议院通过新的芯片出口管制法案",
+      "what_happened": "TechCrunch AI报道，美国参议院通过一项新的芯片出口管制法案，并称众议院可能在周一审议。",
+      "why_it_matters": "分析：如果法案最终成为法律，可能改变芯片企业及相关客户的出口路径与合规安排；但候选未披露管制范围、受限对象或生效时间，影响尚不能量化。",
+      "impact": "推断：后续影响取决于众议院是否通过、最终条款和执行方式，相关企业目前仍面对立法不确定性。",
+      "evidence": "证据仅来自TechCrunch AI的报道，候选的also_reported_by为空，属单一来源且立法程序仍在发展。",
+      "confidence": "仍在发展",
+      "published_at": "2026-12-21T05:05:06+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls"
+        }
+      ]
+    },
+    {
+      "id": "d235a63c68cc-01",
+      "category": "ai",
+      "headline": "FAA空管人员指称AI工具部署仓促，造成困惑和挫败",
+      "what_happened": "TechCrunch AI报道，一名美国联邦航空管理局空管人员指称，AI工具SMART的仓促整合令其同事“困惑和挫败”。",
+      "why_it_matters": "分析：空管属于对差错敏感的运行环境，一线人员对工具可用性的反馈值得进入部署评估；但这是单一人员的指称，候选没有提供故障事件或监管调查结果，不能据此认定系统不安全。",
+      "impact": "推断：若类似反馈具有普遍性，可能增加培训、监督和系统验证成本，并影响一线人员对新工具的接受程度。",
+      "evidence": "证据仅来自TechCrunch AI对一名FAA空管人员指称的报道，候选未列其他确认报道，属单一来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-20T04:43:28+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated"
+        }
+      ]
+    },
+    {
+      "id": "a5d8cd638ec6-03",
+      "category": "ai",
+      "headline": "Prime Intellect发布2840亿参数开放权重智能体模型",
+      "what_happened": "MarkTechPost报道，Prime Intellect发布INTELLECT-4，称其为2840亿参数的开放权重混合专家模型，并按递归语言模型训练；报道称其在APEX-Agents 1.1上领先六款开放模型，但在DeepSWE上落后于Inkling 2 Small。",
+      "why_it_matters": "分析：开放权重便于外部团队自行部署和测试，可能降低智能体模型的试验门槛；但候选列出的排名只针对特定评测，不能证明模型在所有任务上都更强。",
+      "impact": "推断：若权重和评测结果经独立复核，开发团队可多一个可自行运行的模型选择，并可能压低部分部署成本。",
+      "evidence": "证据仅来自MarkTechPost的发布报道，性能比较也出自该报道，候选未列其他确认来源，属单一来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-21T12:24:45+08:00",
+      "sources": [
+        {
+          "source_id": "marktechpost",
+          "source_name": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release"
+        }
+      ]
+    },
+    {
+      "id": "d4b3ed47134b-06",
+      "category": "ai",
+      "headline": "Inworld发布低延迟、低报价的实时语音转文字模型",
+      "what_happened": "MarkTechPost报道，Inworld AI发布面向语音智能体的流式语音转文字模型Realtime STT-1.5，报道列出的指标包括58毫秒延迟、英语对话错误率降低34%，以及每个音频小时0.10美元的报价。",
+      "why_it_matters": "分析：更低延迟和更低按小时报价可能改善实时语音智能体的响应体验与经济性；这些是报道中的发布指标和报价，尚不能视为独立测试结论或实际账单。",
+      "impact": "推断：若指标在真实负载下成立，部署客服、助手等实时语音应用的技术和成本门槛可能下降，但网络、模型调用等其他费用未包含在候选中。",
+      "evidence": "证据仅来自MarkTechPost对该模型发布信息和指标的报道，候选未列其他确认来源，属单一来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-20T02:34:00+08:00",
+      "sources": [
+        {
+          "source_id": "marktechpost",
+          "source_name": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text"
+        }
+      ]
+    },
+    {
+      "id": "499af2ffe40b-07",
+      "category": "ai",
+      "headline": "印度占星应用下载增长超过一倍，约会应用同期下降",
+      "what_happened": "TechCrunch AI报道，1月至11月印度占星应用下载量同比增长超过100%，同期约会应用下载量下降15%；报道将占星应用的增长与AI推动联系起来。",
+      "why_it_matters": "分析：这可能说明AI消费应用的机会也出现在娱乐和占星等非工作场景，而不只在办公工具中；但下载量不等于付费收入、留存率或用户满意度，候选也没有给出AI推动增长的具体证据。",
+      "impact": "推断：若增长能够转化为持续使用和付费，可能促使更多开发者将AI用于个性化消费服务；目前不能据此判断商业价值或增长能否持续。",
+      "evidence": "证据仅来自TechCrunch AI的报道，候选未列其他报道，也未注明下载数据的采集来源，属单一来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-21T09:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai"
+        }
+      ]
+    },
+    {
+      "id": "e3a94115b7a2-08",
+      "category": "finance",
+      "headline": "美联储在联邦公报发布银行控制权变更通知",
+      "what_happened": "美国联邦公报·美联储发布了题为“Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company”的公告；候选未提供摘要、涉及机构或交易规模。",
+      "why_it_matters": "分析：该公告属于银行或银行控股公司股权收购及控制权变更相关监管信息，可作为发现银行业所有权交易线索的官方入口；但仅凭标题无法判断是否涉及具体交易、是否需要批准或交易金额。",
+      "impact": "推断：后续可能涉及银行控制权或股权变化，但对象、规模和审批结果均未在候选中披露，实际影响需要查阅原始公告后再评估。",
+      "evidence": "证据来自美国联邦公报·美联储的官方公告条目，但候选未列摘要或其他报道，按单一来源处理。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-21T13:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "federal_register_fed",
+          "source_name": "美国联邦公报·美联储",
+          "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25938/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company"
+        }
+      ]
+    },
+    {
+      "id": "3ac29c0e72cf-02",
+      "category": "tech",
+      "headline": "11月中国绿证价格指数环比上涨21.8%",
+      "what_happened": "36氪援引国家能源局数据称，2026年11月中国绿证价格指数收于226.7点，以2025年1月为100点，环比上涨21.8%，同比上涨76.5%。",
+      "why_it_matters": "分析：官方指数显示当月绿证价格明显上行，可能改变绿证买卖双方的成本或收益预期；指数变化不能直接等同于所有具体合同的成交价变化。",
+      "impact": "推断：若价格水平持续，采购绿证的企业可能面临更高支出，出售方则可能获得更高收入，实际影响还取决于合同期限和交易条件。",
+      "evidence": "证据来自36氪转引的国家能源局数据，候选未列其他报道或原始发布链接供交叉核对，属单一来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-21T10:51:41+08:00",
+      "sources": [
+        {
+          "source_id": "36kr",
+          "source_name": "36氪",
+          "url": "https://36kr.com/newsflashes/4121387029483521?f=rss"
+        }
+      ]
+    },
+    {
+      "id": "c980241e2203-04",
+      "category": "tech",
+      "headline": "恺望数据在亦庄启用物理AI实体数据商店",
+      "what_happened": "36氪获悉，恺望数据的AI数据商店在北京亦庄启用，报道称其为面向物理AI市场开放交易的实体数据商店；报道介绍，单价约50至200元每小时，恺望已累计采集约89万小时真实场景数据，并计划于2027年开源万小时核心数据集。",
+      "why_it_matters": "分析：实体交易场所把物理AI所需的数据库存和价格放到可询价的市场中，可能让机器人等开发团队更容易比较和采购数据；相关规模、价格及“全球首个”的说法均需以独立核验为准。",
+      "impact": "推断：若数据质量和授权条款可核查，可能降低中小团队获取真实场景数据的门槛；开源承诺能否兑现及对价格的影响仍是变量。",
+      "evidence": "证据仅来自36氪对企业及门店信息的报道，候选未列其他独立报道，属单一来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-21T13:01:14+08:00",
+      "sources": [
+        {
+          "source_id": "36kr",
+          "source_name": "36氪",
+          "url": "https://36kr.com/newsflashes/4121514389393415?f=rss"
+        }
+      ]
+    },
+    {
+      "id": "2b510f6b1ac4-05",
+      "category": "tech",
+      "headline": "三星电子外资持股比例降至约17年半低点",
+      "what_happened": "36氪援引第一财经报道，截至12月18日，三星电子外资持股比例为45.61%，为2009年6月24日以来最低，较年初52.40%的峰值下降6.79个百分点；SK海力士截至12月17日的外资持股比例为49.07%，较2月24日峰值下降5.57个百分点，报道并称外国投资者今年在韩国证券市场抛售额接近230万亿韩元。",
+      "why_it_matters": "分析：韩国两大存储芯片企业的外资持股比例同时下降，可能反映外资配置意愿变化并影响股东结构和交易波动；持股比例下降不能单独证明企业基本面恶化。",
+      "impact": "推断：若外资减持持续，可能影响两家公司股票的流动性和估值定价，也会改变市场对韩国半导体资产的资金配置判断。",
+      "evidence": "证据来自36氪转引第一财经的报道及其中列示的持股数据，候选未列其他确认来源，属单一来源。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-21T13:03:31+08:00",
+      "sources": [
+        {
+          "source_id": "36kr",
+          "source_name": "36氪",
+          "url": "https://36kr.com/newsflashes/4121516636475392?f=rss"
+        }
+      ]
+    }
+  ]
+}
