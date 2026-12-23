@@ -1,14 +1,13 @@
 {
   "schema_version": 1,
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T19:15:27.750872+08:00",
-  "window_start": "2026-12-21T07:11:50.471615+08:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T18:28:22.506049+08:00",
+  "window_start": "2026-12-22T06:25:06.683693+08:00",
   "status": "partial",
   "source_health": {
-    "ok": 21,
-    "failed": 4,
+    "ok": 22,
+    "failed": 3,
     "failed_sources": [
-      "Microsoft AI",
       "Hugging Face",
       "VentureBeat AI",
       "美国劳工统计局"
@@ -16,139 +15,103 @@
   },
   "items": [
     {
-      "id": "2131418db5b6-01",
+      "id": "576453041908-04",
       "category": "ai",
-      "headline": "OpenAI 发布 GPT-6.2 Cyber，开放早期访问",
-      "what_happened": "OpenAI 发布 GPT-6.2 Cyber，并推出 Daybreak 中的网络安全关键模型；官方称其面向漏洞研究和二进制逆向工程，通过 Daybreak Red 提供早期访问。",
-      "why_it_matters": "分析：漏洞研究和二进制逆向依赖稀缺安全专家，模型若能可靠辅助，可能同时提高防守方查找和修复漏洞的速度，也会降低攻击方的分析门槛。",
-      "impact": "推断：实际影响取决于漏洞发现准确率、误报率及早期访问条件；候选材料没有独立评测，不能判断净安全效果。",
-      "evidence": "证据来自 OpenAI 官方发布，候选材料未列出其他报道者，属单一来源。",
+      "headline": "研究称现有思维链可控性测试低估模型规避监督的能力",
+      "what_happened": "一篇 arXiv 论文报告，现有思维链控制能力评估存在“启发不足”：在其测试的八个推理模型中，七个模型通过更优的 GEPA 提示优化或少样本提示，在优化过的推理形式约束上表现出更高可控性；其中四个模型在未参与优化的约束上也有提升。",
+      "why_it_matters": "分析：若依赖思维链进行安全监督，而测试没有充分激发模型遵循或改变推理形式的能力，就可能高估监督手段的可靠性；关键问题不只是模型是否会产生有害推理，也包括它是否能按外部要求改变思维链形式。",
+      "impact": "推断：在把思维链用作监控或审计信号前，应评估模型在更强提示和训练条件下的可控性，而不能只依赖现有基准结果。",
+      "evidence": "单一来源：一篇 arXiv 预印本论文，候选材料未提供独立来源交叉确认。",
       "confidence": "单一来源",
-      "published_at": "2026-12-21T08:00:00+08:00",
+      "published_at": "2026-12-23T13:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "arxiv_ai",
+          "source_name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.35873"
+        }
+      ]
+    },
+    {
+      "id": "068a40b436d9-05",
+      "category": "ai",
+      "headline": "FinMAS 基准测试金融多智能体系统的间接提示注入风险",
+      "what_happened": "一篇 arXiv 论文介绍 FinMAS 金融多智能体系统安全基准，覆盖五个金融领域的57个现实代理任务，每个任务配有注入攻击，并以环境状态的确定性变化评分；测试同时覆盖单智能体和三种多智能体拓扑。",
+      "why_it_matters": "分析：当低权限智能体读取外部数据、高权限智能体执行操作时，攻击者可能通过被读取内容中的指令影响实际动作；多智能体分工是否增加风险，需要用可复现的攻击测试衡量。",
+      "impact": "推断：部署金融智能体的组织应重点审查外部数据进入高权限执行环节的路径，并把权限隔离、注入测试和动作前校验纳入设计。",
+      "evidence": "单一来源：一篇 arXiv 预印本论文，候选材料未提供其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-23T13:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "arxiv_ai",
+          "source_name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.35728"
+        }
+      ]
+    },
+    {
+      "id": "d997f95db262-06",
+      "category": "ai",
+      "headline": "OpenAI 说明如何用安全案例决定训练是否启动或暂停",
+      "what_happened": "OpenAI 发布说明，介绍其如何使用安全案例决定启动或暂停一次训练运行，以及团队如何评估对齐、控制和监控。",
+      "why_it_matters": "分析：安全案例把风险判断与训练启动、暂停等操作节点联系起来，意味着安全评估不再只是发布前说明，也可能成为训练过程中的管理条件。",
+      "impact": "推断：其他模型开发者和采购方可能关注安全案例的评估标准、证据要求及暂停条件；公告本身不足以验证这些机制在实际训练中的严格程度。",
+      "evidence": "单一来源：OpenAI 官方说明，候选材料未提供其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-22T20:00:00+08:00",
       "sources": [
         {
           "source_id": "openai_news",
           "source_name": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+          "url": "https://openai.com/index/openai-safety-cases-update"
         }
       ]
     },
     {
-      "id": "db0cb6ba787c-03",
+      "id": "04b74ad4571d-07",
       "category": "ai",
-      "headline": "OpenAI 称 GPT-Ada 帮助物理学家推进长期难题",
-      "what_happened": "OpenAI 的发布材料称，在两篇预印本中，物理学家描述了 GPT-Ada 如何帮助他们建立加速膨胀宇宙的模型，并更接近实时模拟标准模型。",
-      "why_it_matters": "分析：如果进展成立，AI 的价值可能从写代码、做问答延伸到参与物理建模，特别是传统计算代价高的模拟任务。",
-      "impact": "推断：现阶段证据是 OpenAI 对两篇预印本的介绍，候选材料未给出同行评议状态或独立复现，应视作早期研究信号，尚不能判断提速幅度或可推广性。",
-      "evidence": "证据来自 OpenAI 官方发布，候选材料未列出其他报道者，属单一来源。",
+      "headline": "Google DeepMind 发布 AI 智能体实时安全监督方案的早期评估",
+      "what_happened": "Google DeepMind 发布对内置安全监督智能体的早期评估，介绍为 AI 智能体提供实时安全监督的方向。",
+      "why_it_matters": "分析：智能体一旦能够调用工具并执行多步操作，仅在部署前检查模型可能不足，运行过程中的持续监督会成为重要补充；但这是早期评估，尚不等于成熟产品或普遍有效的防护。",
+      "impact": "推断：相关思路可能影响企业部署智能体时的运行时监控、异常处置和审计设计，实际效果仍需独立测试。",
+      "evidence": "单一来源：Google DeepMind 官方博客，候选材料未提供其他来源交叉确认。",
       "confidence": "单一来源",
-      "published_at": "2026-12-21T14:00:00+08:00",
+      "published_at": "2026-12-22T22:02:46+08:00",
+      "sources": [
+        {
+          "source_id": "deepmind",
+          "source_name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+        }
+      ]
+    },
+    {
+      "id": "75e7bc20b028-08",
+      "category": "ai",
+      "headline": "OpenAI 为金融服务版 ChatGPT 加入 GPT-6.3 Astra 等更新",
+      "what_happened": "OpenAI 发布金融服务版 ChatGPT 更新，称其采用 GPT-6.3 Astra，并增强金融推理、金融搜索、公司筛选工具和金融数据覆盖范围。",
+      "why_it_matters": "分析：金融研究、公司筛选和报告检索是重复性较高的专业工作，模型与专业数据工具结合可能改变分析人员的工作流程；不过当前信息主要是厂商披露，尚不足以证明能力提升在真实业务中稳定可用。",
+      "impact": "推断：金融机构可能在小范围任务中评估效率与准确性，同时需要检查数据权限、引用依据、输出复核和敏感信息处理。",
+      "evidence": "单一来源：OpenAI 官方公告，候选材料未提供其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-23T03:00:00+08:00",
       "sources": [
         {
           "source_id": "openai_news",
           "source_name": "OpenAI",
-          "url": "https://openai.com/index/gpt-ada-physics"
+          "url": "https://openai.com/index/chatgpt-financial-services-updates"
         }
       ]
     },
     {
-      "id": "4dee61526e6f-05",
-      "category": "ai",
-      "headline": "研究：部分提示注入攻击在智能体恢复后仍能造成危害",
-      "what_happened": "一篇 arXiv 论文研究能针对恢复机制设计的提示注入：攻击者把危害放到给定恢复手段触及不到的地方，例如休眠的定时效果、再感染载体、被劫持的修复过程以及用户自身状态之外的效应；研究把 AgentDojo 扩展了40项此类任务，并在三个模型上评估。",
-      "why_it_matters": "分析：智能体出错后，清空对话、修复动作或回滚快照常被当作恢复手段；论文指出的盲区是，定时任务、外部系统和再感染可能绕过这些手段。",
-      "impact": "推断：部署带定时任务或外部写入能力的智能体时，只恢复对话和本地状态可能不够，还要处理外部副作用与延迟触发；这是单一预印本，候选摘要末尾被截断，具体残留率和触发条件无法核实。",
-      "evidence": "证据来自 arXiv 论文摘要，候选材料未列出其他来源，属单一来源。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-22T13:00:00+08:00",
-      "sources": [
-        {
-          "source_id": "arxiv_ai",
-          "source_name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.31782"
-        }
-      ]
-    },
-    {
-      "id": "0c052d2be017-06",
-      "category": "ai",
-      "headline": "研究：AI 审稿可能既提高报告质量，又加重领域主席负担",
-      "what_happened": "一篇 arXiv 论文建立贝叶斯框架，把 AI 辅助审稿报告与领域主席的后续工作量联系起来，并将工作量定义为在固定可靠性目标下估算论文质量所需的最低额外评估成本；模型显示，AI 可同时提高单份报告准确性和评审组总体评估，却增加领域主席的工作量，即使领域主席能自适应、最优地安排评估。",
-      "why_it_matters": "分析：AI 审稿的收益不能只看报告是否更准或更便宜，还要看谁承担核对、整合和补查的成本；节省可能从审稿人转移到领域主席。",
-      "impact": "推断：会议和期刊若引入 AI 辅助审稿，需要同时度量下游评估负担并保留必要的独立判断；这是理论模型和单一预印本，不能直接外推到所有评审流程。",
-      "evidence": "证据来自 arXiv 论文摘要，候选材料未列出其他来源，属单一来源。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-22T13:00:00+08:00",
-      "sources": [
-        {
-          "source_id": "arxiv_ai",
-          "source_name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.31382"
-        }
-      ]
-    },
-    {
-      "id": "5d537683f846-07",
-      "category": "ai",
-      "headline": "研究：限制推理长度并允许弃答，可提高医疗问答的选择性准确率",
-      "what_happened": "一篇 arXiv 论文评估一种在生成过程中监测词元、推理超过固定预算就弃答的门控，覆盖两个开放权重模型和1100道题。在预先指定的400题 Qwen4 MedXpertQA 队列中，400词元门控使选择性准确率从45.4%升至57.3%，覆盖率为39.2%，同时推理词元数减少80.2%、耗时减少76.7%。",
-      "why_it_matters": "分析：选择性准确率只统计模型愿意回答的题，39.2%的覆盖率意味着提升伴随大量弃答；只看准确率会忽略没有回答的问题。",
-      "impact": "推断：按推理预算弃答可能同时减少算力消耗和自信错答，代价是更多问题没有答案；结果仅针对论文测试的模型、任务和预算，不能视为临床安全性证据。",
-      "evidence": "证据来自 arXiv 论文摘要，候选材料未列出其他来源，属单一来源。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-22T13:00:00+08:00",
-      "sources": [
-        {
-          "source_id": "arxiv_ai",
-          "source_name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.31769"
-        }
-      ]
-    },
-    {
-      "id": "6a4adfa1fcfa-00",
+      "id": "5d2217b743e5-02",
       "category": "finance",
-      "headline": "美联储把大银行附加资本要求维持到2027年底",
-      "what_happened": "美联储宣布，针对规模最大、结构最复杂银行的附加资本要求将维持在2026年水平，持续至2027年12月31日，直至修订该要求的最终规则生效。",
-      "why_it_matters": "分析：这为受该要求约束的大银行提供了更长的规则过渡窗口，短期不必按尚待最终确定的修订方案调整这一项资本要求。",
-      "impact": "推断：大型银行的资本规划多了一个明确的时间锚点，但公告只涉及该附加要求，不能据此判断其他资本规则或分红、回购空间。",
-      "evidence": "证据来自美联储官方新闻稿，候选材料未列出其他报道者，属单一来源。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-22T05:00:00+08:00",
-      "sources": [
-        {
-          "source_id": "federal_reserve",
-          "source_name": "美联储",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
-        }
-      ]
-    },
-    {
-      "id": "9c3e31c67702-02",
-      "category": "finance",
-      "headline": "欧洲央行调整银行业宏观审慎战略，强调可释放的资本缓冲",
-      "what_happened": "欧洲央行宣布更新银行业宏观审慎政策战略，重点放在可释放资本缓冲的积累。",
-      "why_it_matters": "分析：政策关注点不只在于平时多留资本，也在于压力时能否释放使用；这关系到缓冲能否真正发挥逆周期作用。",
-      "impact": "推断：方向可能影响银行资本缓冲的构成和释放条件，但候选材料没有给出具体工具、时间表或适用范围，尚不能判断哪些银行会立即受影响。",
-      "evidence": "证据来自欧洲央行官方新闻稿，候选材料未列出其他报道者，属单一来源。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-21T19:00:00+08:00",
-      "sources": [
-        {
-          "source_id": "ecb",
-          "source_name": "欧洲央行",
-          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
-        }
-      ]
-    },
-    {
-      "id": "5d2217b743e5-04",
-      "category": "finance",
-      "headline": "美联储提议按通胀和经济增长调整部分监管金额门槛",
-      "what_happened": "美联储就一项拟议规则征求意见，拟调整存款机构及存款机构控股公司监管中的部分非法定固定美元门槛，使其反映过去通胀和实际经济增长，并为今后调整建立机制；同时拟将部分门槛提高到具体金额。",
-      "why_it_matters": "分析：金额门槛决定规则是否适用于某些机构或交易；美联储认为，若不调整，通胀可能使监管负担随时间扩大，实际覆盖范围也会逐渐移动。",
-      "impact": "推断：若提案最终落地，可能降低单纯由通胀带来的合规负担；具体金额、覆盖范围和生效时间仍待后续程序确定，属于仍在发展的事项。",
-      "evidence": "证据来自美国联邦公报刊登的美联储拟议规则，候选材料未列出其他报道者，属单一来源。",
+      "headline": "美联储拟按通胀和经济增长更新银行监管门槛，并建立后续调整机制",
+      "what_happened": "美联储理事会就一项拟议规则征求意见，计划按过去通胀和实际经济增长上调存款机构及其控股公司的若干非法定固定美元门槛，并提供未来调整机制；同时拟将若干门槛提高到特定金额，以对齐相关监管要求。",
+      "why_it_matters": "分析：固定金额门槛长期不调整，会因通胀和经济增长自动覆盖更多机构；此次规则是在重新校准监管适用边界，而非只修改单一申报要求。",
+      "impact": "推断：银行及控股公司可能需要重新判断哪些机构、交易或申报会跨过适用门槛；最终影响取决于公众意见、最终门槛水平及生效时间。",
+      "evidence": "单一来源：美联储在《美国联邦公报》发布的拟议规则说明，候选材料未显示其他交叉报道。",
       "confidence": "单一来源",
       "published_at": "2026-12-22T13:00:00+08:00",
       "sources": [
@@ -160,74 +123,56 @@
       ]
     },
     {
-      "id": "f395d9be4531-08",
-      "category": "finance",
-      "headline": "美国 SEC 指控多家机构及负责人涉6800万美元欺诈",
-      "what_happened": "美国 SEC 对 Broad Street Capital Markets、其创始人兼首席执行官 Andrew Adderly、交易负责人，以及 SRN Advisors 及其联合创始人提出指控，涉及一项6800万美元的欺诈计划。",
-      "why_it_matters": "分析：若指控获得支持，案件释放的信号是合规责任可能同时落到资本市场机构、负责人和投资顾问环节，而不只由机构承担。",
-      "impact": "推断：直接影响目前限于被指控主体及后续法律程序；SEC 的指控不等于法院认定，候选材料也未给出最终处罚或投资者实际损失。",
-      "evidence": "证据来自美国 SEC 官方新闻稿，候选材料未列出其他报道者，属单一来源。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-22T00:52:41+08:00",
+      "id": "7d635d4e37aa-00",
+      "category": "tech",
+      "headline": "美国国会通过出口管制方案，中美贸易与芯片政策摩擦升温",
+      "what_happened": "Ars Technica 报道，美国国会通过一套被其称为“史上最强”的出口管制方案，中国方面称之为“胁迫”；MarketWatch 另报称该法案为 Match Act，其通过后英伟达等芯片股下跌。",
+      "why_it_matters": "分析：出口管制直接影响先进芯片及相关技术的供给与合规成本，也会压缩中美通过贸易让步稳定关系的政策空间；市场已对法案通过作出反应，但具体执行范围和反制措施尚不明确。",
+      "impact": "推断：若管制范围涉及先进芯片或设备，相关企业可能需要调整客户结构、供应链和合规安排；中国后续回应将决定政策摩擦是否升级。",
+      "evidence": "证据来自 Ars Technica 与 MarketWatch 两条候选报道，两者均涉及国会出口管制法案及其市场影响，但细节来自各自单篇报道。",
+      "confidence": "仍在发展",
+      "published_at": "2026-12-23T01:20:26+08:00",
       "sources": [
         {
-          "source_id": "sec_press",
-          "source_name": "美国 SEC",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million"
+          "source_id": "ars_technica",
+          "source_name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china"
         }
       ]
     },
     {
-      "id": "f2e275b3da8e-09",
+      "id": "a426a1accdef-01",
       "category": "tech",
-      "headline": "美国约43州总检察长从 AT&T 获得5900万美元，涉两起客户数据泄露",
-      "what_happened": "据 TechCrunch 报道，约43位美国州总检察长在2024年两起 AT&T 数据泄露事件后，为消费者从该公司获得5900万美元；报道称，这与其对其中一起泄露事件的调查报道有关。",
-      "why_it_matters": "分析：数百万客户数据遭暴露，说明泄露的后续成本不止技术修复，还包括州级执法和为消费者追偿；赔付金额也可视为数据保护不足的一种事后成本。",
-      "impact": "推断：处理大量用户数据的公司可能面临类似追责压力，但单一案例和单一报道不足以证明赔付会改变行业整体安全投入，也不能据此推算每位消费者的获赔金额。",
-      "evidence": "证据来自 TechCrunch 报道，候选材料未列出其他独立报道者，属单一来源。",
+      "headline": "存在八年的 Linux 内核提权漏洞可令攻击者获得 root 权限",
+      "what_happened": "Ars Technica 报道，一项可令攻击者获得 root 权限的 Linux 内核提权漏洞已存在八年，其问题可追溯至2018年12月。",
+      "why_it_matters": "分析：内核级 root 权限漏洞可能跨越普通应用隔离，影响服务器、云主机和终端设备；漏洞长期存在意味着部分系统可能并未按最低风险处理。",
+      "impact": "推断：运维团队需要核查受影响内核版本和补丁状态；候选信息未给出利用是否已在野外发生，不能据此判断实际受害规模。",
+      "evidence": "单一来源：Ars Technica 报道，候选材料未提供其他来源交叉确认。",
       "confidence": "单一来源",
-      "published_at": "2026-12-21T22:56:40+08:00",
+      "published_at": "2026-12-23T04:30:45+08:00",
+      "sources": [
+        {
+          "source_id": "ars_technica",
+          "source_name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities"
+        }
+      ]
+    },
+    {
+      "id": "1d671756f6a0-03",
+      "category": "tech",
+      "headline": "美国 FTC 起诉 Roblox，指其误导家长关于儿童安全防护的能力",
+      "what_happened": "TechCrunch 报道，FTC 在犹他州联邦法院起诉 Roblox，指控其误导家长，使其误以为平台能够阻止儿童与成年人及性侵害者建立联系。",
+      "why_it_matters": "分析：争议焦点不只是单一安全事件，而是平台向家长展示的安全控制和实际效果是否一致；这类诉讼可能影响平台如何描述未成年人保护功能。",
+      "impact": "推断：若诉讼推进，Roblox 可能面临产品设计、家长控制说明和儿童安全披露方面的调整压力，其他面向未成年人的平台也会关注相关监管标准。",
+      "evidence": "单一来源：TechCrunch 报道，候选材料未提供其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-23T00:36:21+08:00",
       "sources": [
         {
           "source_id": "techcrunch",
           "source_name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data"
-        }
-      ]
-    },
-    {
-      "id": "33cd558dfa82-10",
-      "category": "tech",
-      "headline": "报道：机器人参与建设美国太阳能电站，应对安装劳动力短缺",
-      "what_happened": "Ars Technica 报道，一类机器人可与一名人类同事配合，每天安装600块太阳能板；报道把这一应用放在美国太阳能发展面临劳动力短缺的背景下。",
-      "why_it_matters": "分析：太阳能项目扩产不仅受组件和电网约束，也受现场安装人力约束；能承担重复重体力工作的机器人，可能成为建设速度的另一个瓶颈突破口。",
-      "impact": "推断：若每天600块的速度能在真实工地稳定复现，自动化或降低每块面板的安装人工；候选材料没有给出成本、故障率、适用地形或规模部署数据，不能据此断定就业和项目经济性影响。",
-      "evidence": "证据来自 Ars Technica 报道，候选材料未列出其他报道者，属单一来源。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-22T04:29:59+08:00",
-      "sources": [
-        {
-          "source_id": "ars_technica",
-          "source_name": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage"
-        }
-      ]
-    },
-    {
-      "id": "3c4f7ee380dc-11",
-      "category": "tech",
-      "headline": "EFF 推出浏览器扩展，把谷歌和必应搜索还原为链接列表",
-      "what_happened": "EFF 推出新的浏览器扩展，把 Google 和 Bing 的搜索结果精简为“Just the Links”，去掉 AI 摘要，同时保留有用的搜索工具。",
-      "why_it_matters": "分析：它提供了一种不依赖搜索平台自愿改变的小工具，让用户自行关闭 AI 摘要；采用情况也可视为用户是否看重先看原始链接的信号。",
-      "impact": "推断：影响取决于下载量、持续使用情况及搜索平台是否改变页面结构；候选材料没有采用数据，短期更像一个小众选择工具，而非搜索市场格局已经改变的证据。",
-      "evidence": "证据来自 Ars Technica 报道，候选材料未列出其他报道者，属单一来源。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-22T06:11:56+08:00",
-      "sources": [
-        {
-          "source_id": "ars_technica",
-          "source_name": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links"
+          "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety"
         }
       ]
     }
