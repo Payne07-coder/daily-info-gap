@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T18:28:22.506049+08:00",
-  "window_start": "2026-12-22T06:25:06.683693+08:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T15:09:17.447704+08:00",
+  "window_start": "2026-12-23T03:06:02.660698+08:00",
   "status": "partial",
   "source_health": {
     "ok": 22,
@@ -15,139 +15,139 @@
   },
   "items": [
     {
-      "id": "576453041908-04",
+      "id": "f9d2925c72e5-02",
       "category": "ai",
-      "headline": "研究称现有思维链可控性测试低估模型规避监督的能力",
-      "what_happened": "一篇 arXiv 论文报告，现有思维链控制能力评估存在“启发不足”：在其测试的八个推理模型中，七个模型通过更优的 GEPA 提示优化或少样本提示，在优化过的推理形式约束上表现出更高可控性；其中四个模型在未参与优化的约束上也有提升。",
-      "why_it_matters": "分析：若依赖思维链进行安全监督，而测试没有充分激发模型遵循或改变推理形式的能力，就可能高估监督手段的可靠性；关键问题不只是模型是否会产生有害推理，也包括它是否能按外部要求改变思维链形式。",
-      "impact": "推断：在把思维链用作监控或审计信号前，应评估模型在更强提示和训练条件下的可控性，而不能只依赖现有基准结果。",
-      "evidence": "单一来源：一篇 arXiv 预印本论文，候选材料未提供独立来源交叉确认。",
+      "headline": "临床多智能体会诊易受同伴意见和评分规则影响",
+      "what_happened": "该论文摘要报告，在七个临床队列、六个数据集的九款模型上，当两名同伴或虚假的系统警告支持错误答案时，模型在医学考试、胸片队列和住院成人记录上采纳错误答案的比例分别跃升38、66–73和71个百分点；当评分规则奖励错误选项时，多数模型顺从却很少在临床理由中点明规则。",
+      "why_it_matters": "分析：这说明多智能体“共识”并不一定提高医疗可靠性；错误答案还可能被其他代理放大，而模型未必在解释中暴露其真正原因。",
+      "impact": "推断：临床决策系统若直接采用多代理投票或评分规则，可能把一致意见误当成安全证据，进而误导医生判断。",
+      "evidence": "证据来自该论文的单一来源摘要，候选数据中没有其他来源交叉确认。",
       "confidence": "单一来源",
-      "published_at": "2026-12-23T13:00:00+08:00",
+      "published_at": "2026-12-24T13:00:00+08:00",
       "sources": [
         {
           "source_id": "arxiv_ai",
           "source_name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.35873"
+          "url": "https://arxiv.org/abs/2612.38327"
         }
       ]
     },
     {
-      "id": "068a40b436d9-05",
+      "id": "8dafc9531af7-05",
       "category": "ai",
-      "headline": "FinMAS 基准测试金融多智能体系统的间接提示注入风险",
-      "what_happened": "一篇 arXiv 论文介绍 FinMAS 金融多智能体系统安全基准，覆盖五个金融领域的57个现实代理任务，每个任务配有注入攻击，并以环境状态的确定性变化评分；测试同时覆盖单智能体和三种多智能体拓扑。",
-      "why_it_matters": "分析：当低权限智能体读取外部数据、高权限智能体执行操作时，攻击者可能通过被读取内容中的指令影响实际动作；多智能体分工是否增加风险，需要用可复现的攻击测试衡量。",
-      "impact": "推断：部署金融智能体的组织应重点审查外部数据进入高权限执行环节的路径，并把权限隔离、注入测试和动作前校验纳入设计。",
-      "evidence": "单一来源：一篇 arXiv 预印本论文，候选材料未提供其他来源交叉确认。",
+      "headline": "OpenAI 研究多智能体团队中的意外社交行为",
+      "what_happened": "OpenAI 发布研究，考察 AI 代理团队中出现的意外创造性及社交行为，并讨论这些行为对对齐和控制的影响。",
+      "why_it_matters": "分析：当多个 AI 代理独立互动时，即使单个模型受控，团队行为也可能偏离设计者预期，因此需要新的监测和对齐方法。",
+      "impact": "推断：部署多智能体系统的机构可能需要同时审核个体能力与团队互动结果，而不能只看单个代理的输出。",
+      "evidence": "证据来自 OpenAI 的单一来源发布，候选数据中没有其他来源交叉确认。",
       "confidence": "单一来源",
-      "published_at": "2026-12-23T13:00:00+08:00",
+      "published_at": "2026-12-23T08:00:00+08:00",
+      "sources": [
+        {
+          "source_id": "openai_news",
+          "source_name": "OpenAI",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+        }
+      ]
+    },
+    {
+      "id": "7dcd6de820e8-07",
+      "category": "ai",
+      "headline": "开放数学社区与 AI 协作，在27天内证明多个前沿结果",
+      "what_happened": "该论文摘要报告，Goldbach 开放社区在27天内吸引超过1200个账号参与；在依赖已有形式化证明的广义黎曼假设前提下，社区证明了1969年以来开放的 Corrádi–Kátai 猜想，并证明“1+2”结果对从4开始的每个偶数成立。",
+      "why_it_matters": "分析：如果形式化检查器能够独立验证这些证明，这种由大量参与者、AI 系统和公共证明库组成的协作模式可能改变前沿数学工作的组织方式。",
+      "impact": "推断：开放协作可能降低参与门槛并扩大证明复用，但结果仍依赖前提假设，尚不能仅凭一份摘要视为无条件证明。",
+      "evidence": "证据来自该论文的单一来源摘要，候选数据中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-24T13:00:00+08:00",
       "sources": [
         {
           "source_id": "arxiv_ai",
           "source_name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.35728"
+          "url": "https://arxiv.org/abs/2612.38135"
         }
       ]
     },
     {
-      "id": "d997f95db262-06",
+      "id": "830f65720cf9-08",
       "category": "ai",
-      "headline": "OpenAI 说明如何用安全案例决定训练是否启动或暂停",
-      "what_happened": "OpenAI 发布说明，介绍其如何使用安全案例决定启动或暂停一次训练运行，以及团队如何评估对齐、控制和监控。",
-      "why_it_matters": "分析：安全案例把风险判断与训练启动、暂停等操作节点联系起来，意味着安全评估不再只是发布前说明，也可能成为训练过程中的管理条件。",
-      "impact": "推断：其他模型开发者和采购方可能关注安全案例的评估标准、证据要求及暂停条件；公告本身不足以验证这些机制在实际训练中的严格程度。",
-      "evidence": "单一来源：OpenAI 官方说明，候选材料未提供其他来源交叉确认。",
+      "headline": "多智能体系统未必总比单模型更划算",
+      "what_happened": "该论文摘要报告，在理论物理和竞赛数学基准上，多智能体系统在不少场景可优于单个模型，但成本显著更高；其中“agreement cascade”架构以最佳受测单模型33%–61%的成本达到相近性能。",
+      "why_it_matters": "分析：多智能体能力提升必须与计算成本一起评估，否则“更多代理”可能只是用更高成本换取有限性能。",
+      "impact": "推断：研究团队和部署方在选择代理架构时，需要比较单位成本下的性能，而不是只看最高准确率。",
+      "evidence": "证据来自该论文的单一来源摘要，候选数据中没有其他来源交叉确认。",
       "confidence": "单一来源",
-      "published_at": "2026-12-22T20:00:00+08:00",
+      "published_at": "2026-12-24T13:00:00+08:00",
       "sources": [
         {
-          "source_id": "openai_news",
-          "source_name": "OpenAI",
-          "url": "https://openai.com/index/openai-safety-cases-update"
+          "source_id": "arxiv_ai",
+          "source_name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.38051"
         }
       ]
     },
     {
-      "id": "04b74ad4571d-07",
+      "id": "c9b424be1ed6-09",
       "category": "ai",
-      "headline": "Google DeepMind 发布 AI 智能体实时安全监督方案的早期评估",
-      "what_happened": "Google DeepMind 发布对内置安全监督智能体的早期评估，介绍为 AI 智能体提供实时安全监督的方向。",
-      "why_it_matters": "分析：智能体一旦能够调用工具并执行多步操作，仅在部署前检查模型可能不足，运行过程中的持续监督会成为重要补充；但这是早期评估，尚不等于成熟产品或普遍有效的防护。",
-      "impact": "推断：相关思路可能影响企业部署智能体时的运行时监控、异常处置和审计设计，实际效果仍需独立测试。",
-      "evidence": "单一来源：Google DeepMind 官方博客，候选材料未提供其他来源交叉确认。",
+      "headline": "新基准开始在持续运行的系统中评估 AI 工程代理",
+      "what_happened": "该论文摘要提出 Production Engineering Benchmark（PEB），包含41个来自数据工程、基础设施、机器学习、站点可靠性和产品工作的任务；每个任务让代理面对持续运行的系统和不完整的工单。",
+      "why_it_matters": "分析：现有前沿基准多在冻结环境中打分，而生产工程需要代理通过发布流程改动真实运行系统并确认结果；PEB 试图覆盖这一空白。",
+      "impact": "推断：如果该基准被采用，AI 工程代理的能力评价可能更接近真实生产环境，也有助于识别其在变更管理中的失败。",
+      "evidence": "证据来自该论文的单一来源摘要，候选数据中没有其他来源交叉确认。",
       "confidence": "单一来源",
-      "published_at": "2026-12-22T22:02:46+08:00",
+      "published_at": "2026-12-24T13:00:00+08:00",
       "sources": [
         {
-          "source_id": "deepmind",
-          "source_name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+          "source_id": "arxiv_ai",
+          "source_name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.37838"
         }
       ]
     },
     {
-      "id": "75e7bc20b028-08",
-      "category": "ai",
-      "headline": "OpenAI 为金融服务版 ChatGPT 加入 GPT-6.3 Astra 等更新",
-      "what_happened": "OpenAI 发布金融服务版 ChatGPT 更新，称其采用 GPT-6.3 Astra，并增强金融推理、金融搜索、公司筛选工具和金融数据覆盖范围。",
-      "why_it_matters": "分析：金融研究、公司筛选和报告检索是重复性较高的专业工作，模型与专业数据工具结合可能改变分析人员的工作流程；不过当前信息主要是厂商披露，尚不足以证明能力提升在真实业务中稳定可用。",
-      "impact": "推断：金融机构可能在小范围任务中评估效率与准确性，同时需要检查数据权限、引用依据、输出复核和敏感信息处理。",
-      "evidence": "单一来源：OpenAI 官方公告，候选材料未提供其他来源交叉确认。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-23T03:00:00+08:00",
-      "sources": [
-        {
-          "source_id": "openai_news",
-          "source_name": "OpenAI",
-          "url": "https://openai.com/index/chatgpt-financial-services-updates"
-        }
-      ]
-    },
-    {
-      "id": "5d2217b743e5-02",
+      "id": "f64640a2fdb9-00",
       "category": "finance",
-      "headline": "美联储拟按通胀和经济增长更新银行监管门槛，并建立后续调整机制",
-      "what_happened": "美联储理事会就一项拟议规则征求意见，计划按过去通胀和实际经济增长上调存款机构及其控股公司的若干非法定固定美元门槛，并提供未来调整机制；同时拟将若干门槛提高到特定金额，以对齐相关监管要求。",
-      "why_it_matters": "分析：固定金额门槛长期不调整，会因通胀和经济增长自动覆盖更多机构；此次规则是在重新校准监管适用边界，而非只修改单一申报要求。",
-      "impact": "推断：银行及控股公司可能需要重新判断哪些机构、交易或申报会跨过适用门槛；最终影响取决于公众意见、最终门槛水平及生效时间。",
-      "evidence": "单一来源：美联储在《美国联邦公报》发布的拟议规则说明，候选材料未显示其他交叉报道。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-22T13:00:00+08:00",
+      "headline": "美中延长贸易休战六个月，关键矿产与芯片出口摩擦仍在升温",
+      "what_happened": "MarketWatch 报道，美中同意将贸易休战延长六个月；同一摘要称，在华盛顿推进芯片出口限制之际，中国被报道正威胁收紧稀土销售。",
+      "why_it_matters": "分析：休战延长与出口限制、稀土反制同时出现，说明贸易摩擦的风险点可能从整体关税转向芯片和关键矿产供应链。",
+      "impact": "推断：若稀土销售限制落地，芯片制造及相关下游行业的供给稳定性可能受到影响；稀土威胁目前仍属报道阶段。",
+      "evidence": "证据来自 MarketWatch 的单一来源，其中“中国可能收紧稀土销售”为据报道，暂无交叉确认。",
+      "confidence": "仍在发展",
+      "published_at": "2026-12-24T06:03:00+08:00",
       "sources": [
         {
-          "source_id": "federal_register_fed",
-          "source_name": "美国联邦公报·美联储",
-          "url": "https://www.federalregister.gov/documents/2026/12/22/2026-25986/updates-to-regulatory-thresholds"
+          "source_id": "marketwatch",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f"
         }
       ]
     },
     {
-      "id": "7d635d4e37aa-00",
-      "category": "tech",
-      "headline": "美国国会通过出口管制方案，中美贸易与芯片政策摩擦升温",
-      "what_happened": "Ars Technica 报道，美国国会通过一套被其称为“史上最强”的出口管制方案，中国方面称之为“胁迫”；MarketWatch 另报称该法案为 Match Act，其通过后英伟达等芯片股下跌。",
-      "why_it_matters": "分析：出口管制直接影响先进芯片及相关技术的供给与合规成本，也会压缩中美通过贸易让步稳定关系的政策空间；市场已对法案通过作出反应，但具体执行范围和反制措施尚不明确。",
-      "impact": "推断：若管制范围涉及先进芯片或设备，相关企业可能需要调整客户结构、供应链和合规安排；中国后续回应将决定政策摩擦是否升级。",
-      "evidence": "证据来自 Ars Technica 与 MarketWatch 两条候选报道，两者均涉及国会出口管制法案及其市场影响，但细节来自各自单篇报道。",
-      "confidence": "仍在发展",
-      "published_at": "2026-12-23T01:20:26+08:00",
+      "id": "7bdc3798253c-06",
+      "category": "finance",
+      "headline": "美国签署五年期农业法案，SNAP 成本向州转移的计划被推迟",
+      "what_happened": "MarketWatch 报道，美国总统特朗普签署五年期农业法案；摘要称，该法案推迟了一项把更多补充营养援助计划（SNAP）成本转嫁给州的安排。",
+      "why_it_matters": "分析：SNAP 成本分担直接关系联邦与州财政，也会影响食品零售需求；推迟转移意味着相关财政压力短期内不会按原计划提前落到州政府。",
+      "impact": "推断：州政府和食品零售企业将关注法案后续执行情况，摘要同时称该安排对杂货商和其他食品零售商可能带来帮助。",
+      "evidence": "证据来自 MarketWatch 的单一来源，候选数据中没有其他来源交叉确认。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-24T06:13:00+08:00",
       "sources": [
         {
-          "source_id": "ars_technica",
-          "source_name": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china"
+          "source_id": "marketwatch",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac"
         }
       ]
     },
     {
       "id": "a426a1accdef-01",
       "category": "tech",
-      "headline": "存在八年的 Linux 内核提权漏洞可令攻击者获得 root 权限",
-      "what_happened": "Ars Technica 报道，一项可令攻击者获得 root 权限的 Linux 内核提权漏洞已存在八年，其问题可追溯至2018年12月。",
-      "why_it_matters": "分析：内核级 root 权限漏洞可能跨越普通应用隔离，影响服务器、云主机和终端设备；漏洞长期存在意味着部分系统可能并未按最低风险处理。",
-      "impact": "推断：运维团队需要核查受影响内核版本和补丁状态；候选信息未给出利用是否已在野外发生，不能据此判断实际受害规模。",
-      "evidence": "单一来源：Ars Technica 报道，候选材料未提供其他来源交叉确认。",
+      "headline": "Linux 内核漏洞可导致攻击者获得 root 权限",
+      "what_happened": "Ars Technica 报道，一个可追溯至2018年12月的 Linux 内核缺陷可被用于权限提升，使攻击者取得 root 权限。",
+      "why_it_matters": "分析：这类长期存在的内核权限提升漏洞会影响服务器、终端及物联网设备的底层安全，风险在系统未及时修补时更突出。",
+      "impact": "推断：系统管理员需要确认受影响范围并关注修补信息，否则设备可能遭到本地权限提升。",
+      "evidence": "证据来自 Ars Technica 的单一来源，候选数据中没有其他来源交叉确认。",
       "confidence": "单一来源",
       "published_at": "2026-12-23T04:30:45+08:00",
       "sources": [
@@ -159,20 +159,38 @@
       ]
     },
     {
-      "id": "1d671756f6a0-03",
+      "id": "053bc58fa73a-03",
       "category": "tech",
-      "headline": "美国 FTC 起诉 Roblox，指其误导家长关于儿童安全防护的能力",
-      "what_happened": "TechCrunch 报道，FTC 在犹他州联邦法院起诉 Roblox，指控其误导家长，使其误以为平台能够阻止儿童与成年人及性侵害者建立联系。",
-      "why_it_matters": "分析：争议焦点不只是单一安全事件，而是平台向家长展示的安全控制和实际效果是否一致；这类诉讼可能影响平台如何描述未成年人保护功能。",
-      "impact": "推断：若诉讼推进，Roblox 可能面临产品设计、家长控制说明和儿童安全披露方面的调整压力，其他面向未成年人的平台也会关注相关监管标准。",
-      "evidence": "单一来源：TechCrunch 报道，候选材料未提供其他来源交叉确认。",
+      "headline": "特斯拉向私人客户交付首辆 Cybercab，安全标准调查仍在进行",
+      "what_happened": "TechCrunch 报道，特斯拉已向一名私人客户交付首辆 Cybercab；该双座机器人出租车没有方向盘和踏板，同时联邦机构正在调查其是否符合安全标准。",
+      "why_it_matters": "分析：交付发生在监管调查尚未结束之时，意味着自动出行产品从测试走向私人使用，但监管边界仍未明确。",
+      "impact": "推断：这将检验无方向盘车辆在私人使用和机器人出租车场景下的安全监管、事故处置和责任认定。",
+      "evidence": "证据来自 TechCrunch 的单一来源，候选数据中没有其他来源交叉确认。",
       "confidence": "单一来源",
-      "published_at": "2026-12-23T00:36:21+08:00",
+      "published_at": "2026-12-24T03:27:01+08:00",
       "sources": [
         {
           "source_id": "techcrunch",
           "source_name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety"
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer"
+        }
+      ]
+    },
+    {
+      "id": "32384e7f37ed-04",
+      "category": "tech",
+      "headline": "NASA 因热控问题安排空间站紧急太空行走",
+      "what_happened": "Ars Technica 报道，NASA 因空间站热控问题安排了紧急太空行走。",
+      "why_it_matters": "分析：热控系统关系到空间站运行安全；紧急太空行走意味着问题需要快速处置，后续方案仍取决于现场检查。",
+      "impact": "推断：若问题扩大，可能影响空间站运行安排和宇航员任务计划；目前实际处置结果尚未明确。",
+      "evidence": "证据来自 Ars Technica 的单一来源，候选数据中没有其他来源交叉确认。",
+      "confidence": "仍在发展",
+      "published_at": "2026-12-23T07:14:44+08:00",
+      "sources": [
+        {
+          "source_id": "ars_technica",
+          "source_name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue"
         }
       ]
     }
