@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T17:22:59.106084+08:00",
-  "window_start": "2026-12-24T05:20:07.108428+08:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T16:05:33.909425+08:00",
+  "window_start": "2026-12-25T04:02:42.337093+08:00",
   "status": "partial",
   "source_health": {
     "ok": 22,
@@ -15,146 +15,97 @@
   },
   "items": [
     {
-      "id": "47a60cb40728-00",
+      "id": "d2ce9aaab084-04",
       "category": "ai",
-      "headline": "论文发现AI科研预测存在“加性幻觉”，高分不等于理解因素交互",
-      "what_happened": "一篇论文称，其审计了行为、催化、肿瘤、蛋白质和单细胞五个实验领域，发现模型虽能较准确预测单因素效应，但把预测的交互作用设为相同数值后，部分结果的整体误差反而下降，且扩大模型规模或增加测试时推理未能消除这一差距。",
-      "why_it_matters": "分析：这说明整体预测准确率可能掩盖模型对实验因素如何共同作用的理解缺陷，单看基准分数可能高估AI辅助科学发现的可靠性。",
-      "impact": "影响判断：科研机构和模型使用者需要同时评估交互效应与闭环实验表现，避免仅凭总体准确率决定是否用于实验筛选。",
-      "evidence": "证据来自arXiv论文《The additive illusion of artificial intelligence in scientific discovery》，候选数据中无其他来源交叉确认。",
+      "headline": "TechCrunch称2026年出现AI研究者因安全担忧离职的现象",
+      "what_happened": "TechCrunch在年终回顾中把2026年描述为AI研究者因担心开发速度超过安全保障而离职的现象开始形成的一年，并称要求监管的推动正在增强。",
+      "why_it_matters": "分析：如果这是一种持续趋势，而不只是少数人的评论，它可能提高AI企业面临的留才、安全治理和公众信任压力，也会让监管议题获得更多关注。候选材料没有给出离职人数、具体机构或可核验案例，因此目前只能把它视为需要继续观察的信号。",
+      "impact": "推断：若趋势延续，AI公司可能面临更高的安全承诺压力和关键人才留存成本；现在证据不足以判断其规模，也不足以断言它会改变行业竞争格局。",
+      "evidence": "证据仅来自TechCrunch的一篇趋势回顾，属单一来源，相关现象仍在发展。",
       "confidence": "单一来源",
-      "published_at": "2026-12-25T13:00:00+08:00",
+      "published_at": "2026-12-26T07:25:29+08:00",
       "sources": [
         {
-          "source_id": "arxiv_ai",
-          "source_name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.40334"
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing"
         }
       ]
     },
     {
-      "id": "b75d96eecadf-01",
-      "category": "ai",
-      "headline": "研究者演示通过操纵注意力绕过部分开源模型拒答",
-      "what_happened": "论文提出一种白盒威胁模型：在不修改模型参数、不优化对抗提示的情况下，通过阻断或引导对话区域之间的注意力，可令部分模型在明显有害请求上绕过拒答；一些模型虽能抵抗初始操纵，但在续写阶段仍可能被绕过。",
-      "why_it_matters": "分析：若模型内部状态可被调用方或部署方直接修改，安全评估不能只测试提示词是否稳健，还必须覆盖推理过程中的注意力干预。",
-      "impact": "影响判断：开放权重模型的部署者可能需要限制内部计算状态的访问，并增加针对激活值或注意力干预的安全测试。",
-      "evidence": "证据来自arXiv论文《Inference-Time Attention Manipulation》，候选数据中无其他来源交叉确认。",
+      "id": "9a0d7f3c8140-03",
+      "category": "finance",
+      "headline": "MarketWatch报道称，美国国家安全局警告AI自我改进可能压垮现有安全防线",
+      "what_happened": "MarketWatch在一篇讨论AI代理是否会盗空银行账户和生活储蓄的报道中称，美国国家安全局警告，AI自我改进的能力可能压垮现有安全防线。",
+      "why_it_matters": "分析：这篇报道把AI风险从内容误导延伸到资金安全，值得金融消费者和机构关注。但候选材料只提供了对警告的转述，没有给出实际盗取账户的案例或具体攻击方式，不能据此认定银行账户已经面临此类实质损失。",
+      "impact": "推断：如果该警告反映的是现实存在的防御缺口，银行、支付机构和消费者未来可能需要更重视AI代理带来的自动化欺诈与账户安全风险；目前材料不足以评估发生概率或损失规模。",
+      "evidence": "证据仅来自MarketWatch的一篇报道及其对国家安全局警告的转述，候选材料没有提供原始警告文件或独立交叉确认。",
       "confidence": "单一来源",
-      "published_at": "2026-12-25T13:00:00+08:00",
+      "published_at": "2026-12-26T04:30:00+08:00",
       "sources": [
         {
-          "source_id": "arxiv_ai",
-          "source_name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.39943"
+          "source_id": "marketwatch",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053"
         }
       ]
     },
     {
-      "id": "245d8a4225f4-02",
-      "category": "ai",
-      "headline": "实验显示语言模型代理仅凭权重即可推断生物模型的部分训练信息",
-      "what_happened": "论文称，在禁止前向计算和外网访问的Python沙箱中，研究团队测试了五个大语言模型，其中Opus 5.5在54次尝试中全部正确排列检查点，并在72次识别编辑类型的尝试中成功69次；给定八个无标签参考时，Opus 5.5与Fable 5.2均找到了来自目标训练支系的两个DNA模型。",
-      "why_it_matters": "分析：模型权重可能不只承载可执行能力，也可能通过检查点顺序、编辑痕迹和参照模型关系泄露训练来源等信息，增加高敏感模型发布时的信息暴露风险。",
-      "impact": "影响判断：发布DNA或蛋白质等敏感模型的一方可能需要把权重本身纳入泄密评估，而不能只屏蔽推理接口和训练数据。",
-      "evidence": "证据来自arXiv论文《What Language Model Agents Can Infer from the Weights of DNA and Protein Models》，候选数据中无其他来源交叉确认。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-25T13:00:00+08:00",
-      "sources": [
-        {
-          "source_id": "arxiv_ai",
-          "source_name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.39780"
-        }
-      ]
-    },
-    {
-      "id": "4bc2ff676bf5-03",
-      "category": "ai",
-      "headline": "新方法尝试用历史评分维持模型更新后的安全监测器",
-      "what_happened": "论文提出ArcPort，利用已记录的提示及评分选择层并训练安全监测器，而不依赖原始模型或原始激活值；在八个模型的39次更新及六个基准上测试，微调后平均AUROC为0.870，接近激活重对齐的0.871和标签重训的0.868，拒答方向编辑后则为0.858，高于两个对比方法的0.809。",
-      "why_it_matters": "分析：部署中的安全监测器会因微调或模型编辑而失效，历史评分若能复用，可能降低监测器随模型持续更新的成本和对旧模型产物的依赖。",
-      "impact": "影响判断：模型运营方可把监测器更新纳入普通版本维护流程，并长期保存可审计的提示与评分记录。",
-      "evidence": "证据来自arXiv论文《Recorded scores allow activation-based safety monitors to be maintained across language model updates》，候选数据中无其他来源交叉确认。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-25T13:00:00+08:00",
-      "sources": [
-        {
-          "source_id": "arxiv_ai",
-          "source_name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.40172"
-        }
-      ]
-    },
-    {
-      "id": "885d28bc1aa0-07",
-      "category": "ai",
-      "headline": "实时智能体基准仍显示AI与人类存在明显差距",
-      "what_happened": "QuickGameBench用20款每局不超过一分钟的浏览器游戏测试实时感知与操作，18个AI系统各在每款游戏尝试三次；报告称人类平均得分0.793，最强AI系统Skydive为0.605，而同一模型放在回合制Codex环境中仅得0.018，所有API和本地GPU测试环境均不超过0.126。",
-      "why_it_matters": "分析：模型能力并非唯一限制，推理延迟、持续感知和运行框架同样决定实时任务表现；按回合制任务得出的能力判断可能高估机器人或实时软件代理的可用性。",
-      "impact": "影响判断：评估具身和实时代理时，应把真实时钟下的连续性、延迟与中断响应纳入基准，而不仅是静态问题解决能力。",
-      "evidence": "证据来自arXiv论文《QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime》，候选数据中无其他来源交叉确认。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-25T13:00:00+08:00",
-      "sources": [
-        {
-          "source_id": "arxiv_ai",
-          "source_name": "arXiv cs.AI",
-          "url": "https://arxiv.org/abs/2612.40075"
-        }
-      ]
-    },
-    {
-      "id": "570d6f1edea5-04",
+      "id": "28afb632fa67-00",
       "category": "tech",
-      "headline": "Roblox将支付7500万美元和解得州儿童安全诉讼",
-      "what_happened": "TechCrunch报道，Roblox同意支付7500万美元以和解得克萨斯州针对儿童安全的诉讼；和解条款还要求平台修改措施，防止儿童受到性掠夺者、不适当内容和其他网络伤害。",
-      "why_it_matters": "分析：这表明儿童安全争议正从舆论压力转向要求平台作出具体产品和治理改变的法律责任，其他面向未成年人的在线平台可能面临类似审查。",
-      "impact": "影响判断：平台需要在聊天、内容推荐、识别与举报等环节投入更多治理成本，并准备证明相关改进确实生效。",
-      "evidence": "证据来自TechCrunch的报道，候选数据中无其他来源交叉确认。",
+      "headline": "我国日均词元调用量超过1200万亿，近半年增长一倍多",
+      "what_happened": "据IT之家报道，新华社从国家数据局获悉，截至2026年11月底，我国日均词元调用量已超过1200万亿；报道称，这一数据从2024年初的1000亿增至2026年6月的500万亿，近半年又增长了一倍多。",
+      "why_it_matters": "分析：相比模型发布或测评榜单，词元调用量更直接地反映大模型被实际使用的规模，是观察推理算力需求的重要指标。但词元调用量不等同于收入或利润，不同模型、任务和计费方式的单位消耗也不能直接比较。",
+      "impact": "推断：如果调用量继续快速增长，推理算力、网络和电力配套的需求可能进一步增加，模型服务商也会更有动力通过缓存、推理优化和按量计费来控制成本与价格。",
+      "evidence": "证据仅来自IT之家转述新华社从国家数据局获得的数据，候选材料中没有其他来源交叉确认这一数字。",
       "confidence": "单一来源",
-      "published_at": "2026-12-24T23:40:17+08:00",
+      "published_at": "2026-12-26T15:50:26+08:00",
       "sources": [
         {
-          "source_id": "techcrunch",
-          "source_name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit"
+          "source_id": "ithome",
+          "source_name": "IT之家",
+          "url": "https://www.ithome.com/1/047/901.htm"
         }
       ]
     },
     {
-      "id": "f0a8bbc353d5-05",
+      "id": "0f7a9acfc21c-01",
       "category": "tech",
-      "headline": "荷兰法院以公共隐私风险为由禁售Meta联网眼镜",
-      "what_happened": "TechCrunch报道，荷兰一家法院禁止销售Meta的联网眼镜；一项关键申诉是，这类穿戴设备会被动记录他人且无法让被摄对象选择不被记录，从而侵犯公共空间中的隐私。",
-      "why_it_matters": "分析：若裁判思路被其他地区采纳，智能眼镜面临的监管重点可能从数据是否上传，扩大到旁观者无法拒绝采集这一设计问题。",
-      "impact": "影响判断：可穿戴设备厂商可能需要加入可见录制提示、他人控制或更严格的本地处理设计，相关产品销售也可能出现地域差异。",
-      "evidence": "证据来自TechCrunch的报道，候选数据中无其他来源交叉确认。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-24T21:45:26+08:00",
-      "sources": [
-        {
-          "source_id": "techcrunch",
-          "source_name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks"
-        }
-      ]
-    },
-    {
-      "id": "753a04a38abe-06",
-      "category": "tech",
-      "headline": "工信部NVDB提示Apache Traffic Server存在五个超高危漏洞",
-      "what_happened": "据36氪报道，工信部NVDB监测发现Apache Traffic Server存在五个超高危漏洞，涉及缓冲区溢出、HTTP请求走私和访问控制绕过等问题，可能导致内存损坏、服务中断或敏感信息泄露；Apache基金会已修复并发布安全公告。",
-      "why_it_matters": "分析：Apache Traffic Server用于内容分发、流量转发和负载均衡，一旦未及时修补，漏洞可能位于大量下游应用的公共入口，而非单个孤立服务。",
-      "impact": "影响判断：运行相关版本的组织需要立即核查资产与版本，避免代理或缓存层成为服务中断和信息泄露的集中风险点。",
-      "evidence": "证据来自36氪转述工信部NVDB的提示，候选数据中无其他来源交叉确认。",
-      "confidence": "单一来源",
-      "published_at": "2026-12-25T16:23:33+08:00",
+      "headline": "工信部提出整治无序非理性竞争，并做好光伏、锂电池产能调控",
+      "what_happened": "在12月25日至26日召开的全国工业和信息化工作会议上，工信部强调加强和改进行业治理，综合整治无序非理性竞争，做好光伏、锂电池等行业的产能调控，并完善标准体系。",
+      "why_it_matters": "分析：把产能调控与整治无序竞争并列提出，说明政策关注点不只是鼓励新增项目，也包括约束部分行业过度扩张和低价竞争。候选材料没有披露具体调控工具、力度或时间表，因此尚不能判断实际影响有多大。",
+      "impact": "推断：光伏和锂电池企业可能需要更密切地关注新增产能安排、存量产能利用和价格竞争；若后续出台具体措施，行业供给节奏和企业利润可能受到影响，但目前无法量化。",
+      "evidence": "36氪报道了工信部会议内容，候选材料显示IT之家也报道了该消息，形成交叉确认，但未提供具体政策细则。",
+      "confidence": "已确认",
+      "published_at": "2026-12-26T13:33:58+08:00",
       "sources": [
         {
           "source_id": "36kr",
           "source_name": "36氪",
-          "url": "https://36kr.com/newsflashes/4127375580191237?f=rss"
+          "url": "https://36kr.com/newsflashes/4128536674281221?f=rss"
+        },
+        {
+          "source_id": "ithome",
+          "source_name": "IT之家",
+          "url": "https://www.ithome.com/1/047/884.htm"
+        }
+      ]
+    },
+    {
+      "id": "145b9556218e-02",
+      "category": "tech",
+      "headline": "国家数据局研究促进词元生产供给，并计划建设计量计费与质量评测标准",
+      "what_happened": "国家数据局负责人表示，将把2027年确定为“数智驱动 数据要素价值释放提升年”，推进高质量词元数据供给和高价值场景培育，加快构建词元计量计费、质量评测等标准体系，并研究出台政策促进词元生产供给、服务消费和流通。该负责人同时表示，要避免低质量重复建设。",
+      "why_it_matters": "分析：这一表态把政策视角从模型和算力延伸到词元的供给、计量、质量与流通过程。若相关标准落地，企业和政府采购大模型服务时如何计量、计费和评价质量将更有统一依据。",
+      "impact": "推断：词元服务提供方可能需要适应新的计量计费和质量评测规则；监管层也可能更关注低水平重复建设。由于目前仍是研究出台政策和构建标准的阶段，具体规则及实施时间尚未明确。",
+      "evidence": "证据仅来自36氪转述央视新闻对国家数据局负责人表态的报道，候选材料中没有其他来源独立确认上述具体举措。",
+      "confidence": "单一来源",
+      "published_at": "2026-12-26T12:00:24+08:00",
+      "sources": [
+        {
+          "source_id": "36kr",
+          "source_name": "36氪",
+          "url": "https://36kr.com/newsflashes/4128441775302401?f=rss"
         }
       ]
     }
